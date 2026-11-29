@@ -1,6 +1,6 @@
 ﻿#EXTM3U
 
-#EXTINF:-1 group-title="🔺 INFO 🔺" tvg-logo="https://i.postimg.cc/50Wp1JKc/433d83f7e481f35245f8c6bb7c7591d8.gif",28.11.2026
+#EXTINF:-1 group-title="🔺 INFO 🔺" tvg-logo="https://i.postimg.cc/50Wp1JKc/433d83f7e481f35245f8c6bb7c7591d8.gif",29.11.2026
 http://194.26.229.213/zastavka/index.m3u8
 #EXTINF:-1 group-title="🔺 INFO 🔺" tvg-logo="https://i.postimg.cc/nrj0J6Dj/1.png",Android TV + Free TV
 http://194.26.229.213/intro/index.m3u8
@@ -4330,343 +4330,385 @@ https://s5.mvzd.ru/content/f7/m6/Jason_i_Argonavty_1963_BDRip_MVO_DVO_1080p.m3u8
 
 
 
-\
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-22/c8/32/c832fedae3011fbe9f6d68466cf011ba.jpg", RPWL — God Has Failed: Live & Personal (2021)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-4-423.rtbcdn.ru/hls-vod/fAI3COVNiwihZU3dRsMp_Q/1796491922/3274/0x5000c500e9cf2bc1/0f8b47d00c584ced942ffd458fd4a83f.mp4.m3u8?i=1920x1080_2710&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-22/31/cb/31cbec9cb30e7451dc4e748b2312a780.jpg", Neil Young — Live at Glastonbury (2025)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-4-439.rtbcdn.ru/hls-vod/QYDbzfmmJ2E8q-BKl4UXZw/1796491922/2642/0x5000039ce83b9da9/d10551a1c6cc44f8b6346752622e5666.mp4.m3u8?i=1920x1080_3849&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-22/5d/2d/5d2d2195a86003d4fd708c48b0ef3d77.jpg", Ariana Grande - 'Problem' Live At The Summertime Ball (2016)
+
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-09/39/f7/39f74292c2a933ad9a50bc2372b056f8.jpg", Lana Del Rey - at Stagecoach (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+https://river-4-479.rtbcdn.ru/hls-vod/IklEfDz7iWXvysvayUJ1QA/1796583787/3324/0x5000c500e9ee1593/c7d30afe2c6b4b708bd4af0b76d517cb.mp4.m3u8?i=1920x1080_3026&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-14/28/e0/28e00e2d57e7b384d60c5b9c725972d1.jpg", Rihanna - Loud Tour Live At The O2 (2012)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-435.rtbcdn.ru/hls-vod/GCQPzR0mB2_eIfcMD_K7Aw/1796583787/3346/0x5000c500e9cc23b4/216a55ce148e4199a50c93f41d6fcd0e.mp4.m3u8?i=1920x1080_5152&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-19/86/ec/86ecafcbd5a5f0e3b92cb881e027babf.jpg", Marilyn Manson - Full Performance Live from Netherlands Amsterdam (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-436.rtbcdn.ru/hls-vod/rMUi5E-9Udaw0gAZm1SeaQ/1796491921/3322/0x5000c500e9cf57c7/2bc6e90b1b9a411cad1c62f8a4e63a31.mp4.m3u8?i=1920x1080_8837&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-23/a4/53/a4532c7de89f269297f6d7b79c01f7ba.jpg", Adele - One Night Only with Adele (2021)
+https://river-4-457.rtbcdn.ru/hls-vod/3IqTk9kCzWgj_xNVqkYyXg/1796583787/3396/0x5000c500fa77656e/e3130c1e34df44fd88bd2f146c70fe02.mp4.m3u8?i=1920x1080_3699&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-20/61/e8/61e8c8ca8edd0792cadf6dfc1c5f5932.jpg", Shakira - Live at Sue os Music Festival (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+https://river-3-343.rtbcdn.ru/hls-vod/kvUEpaUBV_-Rl4Mm5MP5xw/1796583792/3356/0x5000c500fa70b0a3/3d227e8a29d14772aa90672fd66fdabe.mp4.m3u8?i=1280x720_2522&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-20/36/2a/362acbab2c6207a791958682dc15f358.jpg", Ed Sheeran - Fan Fest Euro (2024)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+https://river-4-437.rtbcdn.ru/hls-vod/YSmYp3Cvwc3vuSeK-ZtYrA/1796583793/3350/0x5000c500e9ebfaa3/ff9d57a6f83545a7b3a690d3bf0c17bd.mp4.m3u8?i=1920x1080_8297&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-20/e5/db/e5dbbe94af183917f580a543e7401911.jpg", Alexisonfire - Live at Copps (2016)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+https://river-4-478.rtbcdn.ru/hls-vod/NiALUTkwtKr6_wH72eQrow/1796583795/2658/0x5000039ce868e835/d6b216f563014c998c8e2b9cb7accee9.mp4.m3u8?i=1920x1080_3369&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-20/5e/22/5e2214a77e1687d83fa5c4b513bfd974.jpg", The Legendary Arms Concert Royal Albert Hall (1983)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-475.rtbcdn.ru/hls-vod/VsN7yHYq6duRVF_x4kjlmw/1796583797/3324/0x5000c500e9cfb104/03b7d11a8f77413b961d2dafc949d179.mp4.m3u8?i=640x480_1042&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-20/50/3d/503da24dad8ae9541256f936ae79817e.jpg", Nightwish - End of an era (2006)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-418.rtbcdn.ru/hls-vod/wrTrhHxrPhO1oWUIc03cxA/1796491926/3302/0x5000c500e9cf3b9b/ea356b5f3663459fa68fa11241e3b80f.mp4.m3u8?i=1920x1080_2264&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-23/b7/c3/b7c3c9cb10dda34e9a756ee655541eef.jpg", Thirty Seconds to Mars — Live at Lollapalooza Brazil (2024)
+https://river-4-418.rtbcdn.ru/hls-vod/gS-C8d9_a3MIMSy1sM8pfQ/1796583798/3354/0x5000c500e9cdd2c3/62a0dcd11d8d4eb4b173d6c1cb2ddc21.mp4.m3u8?i=1280x720_3824&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-20/84/ca/84ca583beacba741735948ade7d8b83b.jpg", My Chemical Romance - The Black Parade Is Dead (2008)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+https://river-4-421.rtbcdn.ru/hls-vod/eHDUcGp7XMR1JVvn7PW_Yw/1796583800/3322/0x5000c500e9e5ba7c/55798d39d56d431ea788408027851489.mp4.m3u8?i=848x480_1842&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-20/45/ba/45bad7c2ae30be7b241f93c951b14800.jpg", Miley Cyrus - Corona Capital Festival (2022)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-423.rtbcdn.ru/hls-vod/C_OWzQfRXCOxTSGV0DAhvQ/1796491926/3338/0x5000c500e9ed57b2/e8bcdfe03f4a48119f10895b7c2512ab.mp4.m3u8?i=1920x1080_7180&streams=v1a1
+https://river-4-437.rtbcdn.ru/hls-vod/nPSEqglr25k6GguIMIOvxA/1796583803/3352/0x5000c500e9ebbe5b/eee16f3b64bd4a2bb16949cd9ed53ed5.mp4.m3u8?i=1920x1080_4973&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-22/89/f6/89f62f9a87f7846abfd7efe559104094.jpg", Todd Rundgren's Utopia (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
+https://river-4-418.rtbcdn.ru/hls-vod/RWoOgsr_fYEavL7c5pHMPw/1796583805/3274/0x5000c500e9cf7430/0782af08ab184a0280daec7e5561931a.mp4.m3u8?i=1920x1080_8830&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-22/a0/25/a0256b8cdebb3c98e6fb5da43470e5f5.jpg", Dennis DeYoung — The Music of Styx (2024)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+https://river-4-440.rtbcdn.ru/hls-vod/_I9k1J90WHQfgVuycI8UnQ/1796583806/3270/0x5000c50074475e4e/c5643bafe37b49969aec6d636b96d893.mp4.m3u8?i=1920x1080_9682&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-22/bd/e7/bde7d2d68a8e4780d0d8218fd6708be1.jpg", Jennifer Lopez - Let's Get Loud: Live in Puerto Rico (2001)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+https://river-4-483.rtbcdn.ru/hls-vod/oVoRw9_IzSmXYVy4M-9yKg/1796583812/1859/0x5000c500e5356d38/315f5a6be5384c148f49a52bc2997aed.mp4.m3u8?i=640x480_1805&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-22/16/3c/163ce5f88a4606bf66f61dd9845e09c2.jpg", Phil Collins – Live at Montreux (2004)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+https://river-4-437.rtbcdn.ru/hls-vod/dUsG9ii_ifTSt4QpqDPPHg/1796583812/1887/0x5000c500e539f073/cfd0658953c44b7c8a31e46626a96a35.mp4.m3u8?i=3840x2160_8472&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-22/cd/d7/cdd7af96c81b70eb77800eae12877e2b.jpg", Regina Spektor — Live in London (2010)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+https://river-4-416.rtbcdn.ru/hls-vod/U6l5HYIwUVBORC82VWr3wA/1796583813/2225/0x5000c500f7c1e3a8/e90c88ac17014daca840183384d4547e.mp4.m3u8?i=1920x1080_2299&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-22/c8/32/c832fedae3011fbe9f6d68466cf011ba.jpg", RPWL — God Has Failed: Live & Personal (2021)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-423.rtbcdn.ru/hls-vod/G7L7qnIoKfumIPXjyX3xcQ/1796583813/3274/0x5000c500e9cf2bc1/0f8b47d00c584ced942ffd458fd4a83f.mp4.m3u8?i=1920x1080_2710&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-22/31/cb/31cbec9cb30e7451dc4e748b2312a780.jpg", Neil Young — Live at Glastonbury (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-425.rtbcdn.ru/hls-vod/fpyGVA3QFz_ME1oL6JmzJg/1796583819/2642/0x5000039ce83b9da9/d10551a1c6cc44f8b6346752622e5666.mp4.m3u8?i=1920x1080_3849&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-22/5d/2d/5d2d2195a86003d4fd708c48b0ef3d77.jpg", Ariana Grande - 'Problem' Live At The Summertime Ball (2016)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-436.rtbcdn.ru/hls-vod/92QQAmBeh741r85zyvT4pQ/1796583821/3322/0x5000c500e9cf57c7/2bc6e90b1b9a411cad1c62f8a4e63a31.mp4.m3u8?i=1920x1080_8837&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-23/a4/53/a4532c7de89f269297f6d7b79c01f7ba.jpg", Adele - One Night Only with Adele (2021)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+https://river-4-418.rtbcdn.ru/hls-vod/4qa2CliHoM2E5xRr8E3O0w/1796583821/3302/0x5000c500e9cf3b9b/ea356b5f3663459fa68fa11241e3b80f.mp4.m3u8?i=1920x1080_2264&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-23/b7/c3/b7c3c9cb10dda34e9a756ee655541eef.jpg", Thirty Seconds to Mars — Live at Lollapalooza Brazil (2024)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+https://river-4-423.rtbcdn.ru/hls-vod/aTmx-eN9yjyDaQjeF_tnaw/1796583825/3338/0x5000c500e9ed57b2/e8bcdfe03f4a48119f10895b7c2512ab.mp4.m3u8?i=1920x1080_7180&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-23/ef/d9/efd909096242dad15ce9eba3b0df8454.jpg", An Evening with Dua Lipa (2024)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-4-477.rtbcdn.ru/hls-vod/P_JEkQQ8xFUtlDHrtQlBRg/1796491927/3328/0x5000c500e9cf1f80/c68e3e476ede43018cedba0f20660a21.mp4.m3u8?i=1920x1080_4002&streams=v1a1
+https://river-4-423.rtbcdn.ru/hls-vod/XZkZA9pvVEaoGQSL3GHCig/1796583826/3328/0x5000c500e9cf1f80/c68e3e476ede43018cedba0f20660a21.mp4.m3u8?i=1920x1080_4002&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-26/1e/ba/1eba9c4a5e7462ec1d589fe95faaff39.jpg", Katy Perry - Capital Jingle Bell Ball (2024)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-4-438.rtbcdn.ru/hls-vod/ue-8qCONwLV7qeWq7juiuQ/1796491931/3300/0x5000c500e9dc0ed6/dd61f2505b3246ddac4de45c065e01e6.mp4.m3u8?i=1920x1080_4952&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-422.rtbcdn.ru/hls-vod/gL8sWjUL0sFDyNgkjOIZXA/1796583827/3300/0x5000c500e9dc0ed6/dd61f2505b3246ddac4de45c065e01e6.mp4.m3u8?i=1920x1080_4952&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-26/f6/29/f629f6c0a6f74f05edf8a50d26aa30a1.jpg", Chris Cornell - Rock am Ring (2009)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-4-419.rtbcdn.ru/hls-vod/3h6tPXzS4IZRE2Cvj_C84g/1796491930/3326/0x5000c500e9cc0418/26fbe995ee4d4afcbe8d988847fb1755.mp4.m3u8?i=1920x1080_5285&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+https://river-4-419.rtbcdn.ru/hls-vod/3X81sR3CCNwg11g-5CwpNQ/1796583830/3326/0x5000c500e9cc0418/26fbe995ee4d4afcbe8d988847fb1755.mp4.m3u8?i=1920x1080_5285&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-26/dd/43/dd43c7bfbe9d4eabb8334d1f97e72ac4.jpg", Billy Idol - Idolize Yourself: The Very Best Of Billy Idol (Video Collection) (2008)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-477.rtbcdn.ru/hls-vod/ynCP-Pv0OnhePKN6LPclDw/1796491931/3298/0x5000c500e9ebecc0/2bf457cc3d374ae79cfe5811d9518eb5.mp4.m3u8?i=640x480_1188&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+https://river-4-477.rtbcdn.ru/hls-vod/GQcxNJBb23S2TycjYNHdTw/1796583832/3298/0x5000c500e9ebecc0/2bf457cc3d374ae79cfe5811d9518eb5.mp4.m3u8?i=640x480_1188&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-26/ce/0d/ce0d492d0d70a487f57313baecc5e6e4.jpg", HorrorPops — Live at The Wiltern (2021)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-4-422.rtbcdn.ru/hls-vod/MSiK_iOtFFvNVy7V1wvhug/1796491935/1901/0x5000c500e539f041/25bb392498b54ca1a60f4ee5fa16542d.mp4.m3u8?i=1920x1080_3745&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-26/44/f8/44f8a145b41a47d05041515b5ad74603.jpg", Metallica — Monsters of Rock (1991)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-4-416.rtbcdn.ru/hls-vod/U7FkrWu27R2nJjuS2XKhTQ/1796491935/2468/0x5000c500e882618b/3d1415e4eed945ce99801035d3f2ef70.mp4.m3u8?i=2880x2160_8747&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/4a/e9/4ae9c909ef05652629a9df8b609fa746.jpg", MEGADETH - Live at Resurrection Fest EG (2024)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
-https://river-4-435.rtbcdn.ru/hls-vod/YLKsV2X0f_4PH7ghbY_fIQ/1796491935/2686/0x5000039ce838d0ad/a75dbe552448431f992bf84e436902e9.mp4.m3u8?i=2560x1440_14371&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+https://river-4-422.rtbcdn.ru/hls-vod/sy_xhRQVdutM5HiV8eGetw/1796583833/1901/0x5000c500e539f041/25bb392498b54ca1a60f4ee5fa16542d.mp4.m3u8?i=1920x1080_3745&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/9c/88/9c885e081a43b664c85e96de3a9f6307.jpg", Sonata Arctica — Live In Finland (2011)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-4-438.rtbcdn.ru/hls-vod/K86GN63VAdXnO5LB4ot1Lg/1796491940/3348/0x5000c500fa6e9f7d/5329a2370f2c4be88f9c423f74b144be.mp4.m3u8?i=1920x1080_4093&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+https://river-4-437.rtbcdn.ru/hls-vod/4drlQ81YcGX1WerlQJjafQ/1796583836/3348/0x5000c500fa6e9f7d/5329a2370f2c4be88f9c423f74b144be.mp4.m3u8?i=1920x1080_4093&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/0c/25/0c250fe559301c647e7c821220faa181.jpg", Queen & Paul Rodgers - Return of the Champions (2005)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-424.rtbcdn.ru/hls-vod/grFolW0mKX7F1JR_OLbrNg/1796491941/3298/0x5000c500e9ebf921/d7aad2552ca04c44a24012eea31996f2.mp4.m3u8?i=848x480_2342&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-424.rtbcdn.ru/hls-vod/VCfK0F8Q_TEMD5p5HNx59w/1796583837/3298/0x5000c500e9ebf921/d7aad2552ca04c44a24012eea31996f2.mp4.m3u8?i=848x480_2342&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/98/3a/983ac7a85188b980957397226babfa3b.jpg", Gary Numan – A Perfect Circle: Live (2025)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-456.rtbcdn.ru/hls-vod/hxs7U_bR_e0RNN85S2eHBg/1796491943/3270/0x5000c500744761a5/5482a701125244c5a32a1c7ff2fcdd2a.mp4.m3u8?i=1920x1080_4038&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
+https://river-4-456.rtbcdn.ru/hls-vod/btf1jMDJcLNM-YCDWBTjUA/1796583842/3270/0x5000c500744761a5/5482a701125244c5a32a1c7ff2fcdd2a.mp4.m3u8?i=1920x1080_4038&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/fd/1e/fd1ee52620fa2df996efcf4add74b38f.jpg", CSN - Crosby, Stills & Nash (2012)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-435.rtbcdn.ru/hls-vod/ZTwOr7V7UFBB91zfVu62Nw/1796491945/3320/0x5000c500e9ebbac1/e8549fe7813546c1845dbb03f314602c.mp4.m3u8?i=1920x1080_4255&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-435.rtbcdn.ru/hls-vod/5_uvjKK3atx76PSxVY4eNA/1796583848/3320/0x5000c500e9ebbac1/e8549fe7813546c1845dbb03f314602c.mp4.m3u8?i=1920x1080_4255&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/71/79/7179c486d02efd4cd6d09205acf361aa.jpg", The Cure - Anniversary 1978-2018 Live in Hyde Park London (2018)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-477.rtbcdn.ru/hls-vod/hoGAIbuF1zLKrLgfuf4jwg/1796491947/2562/0x5000039ce868a3a9/9f6de8f4c46f4695b762ab1639d405ec.mp4.m3u8?i=3840x2160_10821&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+https://river-4-457.rtbcdn.ru/hls-vod/tdmjhsD0KfQgTPgUuknpWQ/1796583854/2562/0x5000039ce868a3a9/9f6de8f4c46f4695b762ab1639d405ec.mp4.m3u8?i=3840x2160_10821&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/ff/e5/ffe5ac5c1fec48bda01ae76aeb605f51.jpg", Tribute to Pavarotti - One Amazing Weekend in Petra (2008)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-4-425.rtbcdn.ru/hls-vod/B2DunCggCSCtg5KFtf8h5w/1796491947/3256/0x5000c500e9ebfc77/b28495c7bbbf44e88cf442c991584c6b.mp4.m3u8?i=1920x1080_4539&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+https://river-4-411.rtbcdn.ru/hls-vod/0SldFg20c15WUC7LlyVNrg/1796583856/3256/0x5000c500e9ebfc77/b28495c7bbbf44e88cf442c991584c6b.mp4.m3u8?i=1920x1080_4539&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/5d/4d/5d4d7a6aa234fd77b50e500dade2e7d0.jpg", Ayreon - Electric Castle Live and Other Tales (2020)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
-https://river-4-422.rtbcdn.ru/hls-vod/igYZvJ7hYHkX44PWb_xStg/1796491950/2684/0x5000039ce839b4ed/d5b9bca57ebd410cb36d28676f331aba.mp4.m3u8?i=1920x1080_4631&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/73/bc/73bcb104de487b0f270353946063094d.jpg", Return To Forever: Returns - Live At Montreux (2008)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-4-440.rtbcdn.ru/hls-vod/0NGGtpuD8DyFQOazqSMNjw/1796491952/2205/0x5000c500e6573229/4f669ea26e8347e6a08bec8e52a804b4.mp4.m3u8?i=3840x2160_10539&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/d7/ec/d7ec5796d62e13d0cca84e1510da8850.jpg", Velvet Underground: Velvet Redux Live MCMXCIII (1993)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
-https://river-4-477.rtbcdn.ru/hls-vod/XdPzGcPHNZFCm_zJQ4iSmw/1796491953/3338/0x5000c500e9ebb7a0/3d87bc4d5668427797d39352b64fd999.mp4.m3u8?i=640x480_686&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/aa/1e/aa1e7d15e1d7d16476adbd71c65e439e.jpg", Bon Jovi: The Crush Tour (2000)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-405.rtbcdn.ru/hls-vod/r6LGgOaQWJkz2JJC2J5p6Q/1796491955/3302/0x5000c500e9ea3cc8/4ce2da4b0192485db97e33ef4e7491ac.mp4.m3u8?i=848x480_2428&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/c8/19/c8194b2f1025035338b86a2f9b5e78c8.jpg", Kenny G: An Evening of Rhythm & Romance (2008)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-478.rtbcdn.ru/hls-vod/9WJ4hof3RpQudRFFcoLvTw/1796491957/3296/0x5000c500e9ebbe7d/4113586a0e0649baa720dff0b66a3b23.mp4.m3u8?i=1920x1080_4577&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/fe/09/fe0916d80a04ef47ff6bb2d1ea1bebb2.jpg", Orbital: Live at Glastonbury (1994-2004)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
-https://river-4-478.rtbcdn.ru/hls-vod/bYR0ASgFzpscF5BMBYwCWw/1796491958/3296/0x5000c500e9ebd2f4/cdbb0230ead14bbf943cec562d088743.mp4.m3u8?i=848x480_1715&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/b6/1b/b61b2679d2d86a72a0482632ed0f8b1f.jpg", Pearl Jam: Live at the Garden (2003)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
-https://river-4-478.rtbcdn.ru/hls-vod/WEfcOkCTdIC176l92vMf_A/1796491959/3302/0x5000c500e9d3720c/32503e2fb22749b9b7d5973cedaf953b.mp4.m3u8?i=848x480_1056&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-29/64/da/64dad4d76b6f741a024ed3db2aad7fc6.jpg", DragonForce - «In the Line of Fire Larger Than Live (2014)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-4-422.rtbcdn.ru/hls-vod/4OIVI-fi2OcBKOZ48jgZ8w/1796491961/2608/0x5000039ce83806fd/4eb088bb532a42fa88b2c6384cd64db3.mp4.m3u8?i=1920x1080_6193&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-29/65/61/6561ff4b97475872bbeafa3c38ec6d71.jpg", Caro Emerald - In Concert (2011)
+https://river-4-416.rtbcdn.ru/hls-vod/XrgsbHs25_4GxKcLXtYW2Q/1796583856/2684/0x5000039ce839b4ed/d5b9bca57ebd410cb36d28676f331aba.mp4.m3u8?i=1920x1080_4631&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/73/bc/73bcb104de487b0f270353946063094d.jpg", Return To Forever: Returns - Live At Montreux (2008)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-427.rtbcdn.ru/hls-vod/Xs84iUZgrqxql7dKLRAXZg/1796583856/2205/0x5000c500e6573229/4f669ea26e8347e6a08bec8e52a804b4.mp4.m3u8?i=3840x2160_10539&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/d7/ec/d7ec5796d62e13d0cca84e1510da8850.jpg", Velvet Underground: Velvet Redux Live MCMXCIII (1993)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-424.rtbcdn.ru/hls-vod/V7PvQ1QOc7kZBrPTpFA0-A/1796583857/3338/0x5000c500e9ebb7a0/3d87bc4d5668427797d39352b64fd999.mp4.m3u8?i=640x480_686&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/aa/1e/aa1e7d15e1d7d16476adbd71c65e439e.jpg", Bon Jovi: The Crush Tour (2000)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
-https://river-4-480.rtbcdn.ru/hls-vod/E-FyjtykVjkakXUbabIsgg/1796491962/3314/0x5000c500e9b63672/e8240b0fe8fd4794ae58766223c94bd5.mp4.m3u8?i=1920x1080_5785&streams=v1a1
+https://river-4-442.rtbcdn.ru/hls-vod/x81geZnLQqh436s1WiQlWg/1796583862/3302/0x5000c500e9ea3cc8/4ce2da4b0192485db97e33ef4e7491ac.mp4.m3u8?i=848x480_2428&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/c8/19/c8194b2f1025035338b86a2f9b5e78c8.jpg", Kenny G: An Evening of Rhythm & Romance (2008)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
+https://river-4-451.rtbcdn.ru/hls-vod/1x0Es8XWBZ2ADuMAqnl6AA/1796583866/3296/0x5000c500e9ebbe7d/4113586a0e0649baa720dff0b66a3b23.mp4.m3u8?i=1920x1080_4577&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/fe/09/fe0916d80a04ef47ff6bb2d1ea1bebb2.jpg", Orbital: Live at Glastonbury (1994-2004)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+https://river-4-478.rtbcdn.ru/hls-vod/y7_KTkInXeUNYWocTnamDw/1796583870/3296/0x5000c500e9ebd2f4/cdbb0230ead14bbf943cec562d088743.mp4.m3u8?i=848x480_1715&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/b6/1b/b61b2679d2d86a72a0482632ed0f8b1f.jpg", Pearl Jam: Live at the Garden (2003)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-441.rtbcdn.ru/hls-vod/o27ERwsmUmSm9YqLhYf08A/1796583876/3302/0x5000c500e9d3720c/32503e2fb22749b9b7d5973cedaf953b.mp4.m3u8?i=848x480_1056&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-29/64/da/64dad4d76b6f741a024ed3db2aad7fc6.jpg", DragonForce - «In the Line of Fire Larger Than Live (2014)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+https://river-4-438.rtbcdn.ru/hls-vod/5Ou9pLVlTwIsyWM_aTgfsA/1796583876/2608/0x5000039ce83806fd/4eb088bb532a42fa88b2c6384cd64db3.mp4.m3u8?i=1920x1080_6193&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-29/65/61/6561ff4b97475872bbeafa3c38ec6d71.jpg", Caro Emerald - In Concert (2011)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
+https://river-4-480.rtbcdn.ru/hls-vod/H9cAWCdOLCCL6BcPBpHREw/1796583880/3314/0x5000c500e9b63672/e8240b0fe8fd4794ae58766223c94bd5.mp4.m3u8?i=1920x1080_5785&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-29/c1/d6/c1d6c555ac76ae36f67383143b14d38d.jpg", James - Live at the Acropolis (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
-https://river-4-480.rtbcdn.ru/hls-vod/v9tyQZEp1PenvzvDyZ5Zlg/1796491963/3326/0x5000c500e9cc1d5c/b6432d879b8845769d6c6a8c96cfa66f.mp4.m3u8?i=1920x1080_3917&streams=v1a1
+https://river-4-480.rtbcdn.ru/hls-vod/vJjlicOPucbkZXQK9f_Xrw/1796583885/3326/0x5000c500e9cc1d5c/b6432d879b8845769d6c6a8c96cfa66f.mp4.m3u8?i=1920x1080_3917&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-29/05/8a/058a55947998003dbe9a97976ed8a1cb.jpg", Staind - Live from Mohegan Sun (2011)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-419.rtbcdn.ru/hls-vod/OGvqo8S8w-cDAGcrj7ABmg/1796491966/3274/0x5000c500e9cf2a42/d2f04c562a1043638c62c78e338d2f4a.mp4.m3u8?i=1920x1080_5419&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+https://river-4-428.rtbcdn.ru/hls-vod/j4XQaKuTmU9GB7_G_ZuHSg/1796583885/3274/0x5000c500e9cf2a42/d2f04c562a1043638c62c78e338d2f4a.mp4.m3u8?i=1920x1080_5419&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-29/85/e9/85e9db04cd3e01a2b1cbd2dabfee6fd1.jpg", Jonathan Davis & The SFA — Live at the Union Chapel (2008)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-421.rtbcdn.ru/hls-vod/hxMZNqtAhAxr-cajeeDlJQ/1796491967/3296/0x5000c500e9ebfb83/eced97259c8b44d4a4d434780b1933fc.mp4.m3u8?i=1920x1080_5885&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+https://river-4-421.rtbcdn.ru/hls-vod/QoSgOuiTvgMOw3spBxDCtA/1796583885/3296/0x5000c500e9ebfb83/eced97259c8b44d4a4d434780b1933fc.mp4.m3u8?i=1920x1080_5885&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-29/10/46/10462cdd1da545b4968a103f2c7dd912.jpg", Roger Waters: This Is Not a Drill – Live from Prague (2025)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-4-480.rtbcdn.ru/hls-vod/IBSMbIsUwwmCdYane_Fhng/1796491968/3346/0x5000c500e9cc0bd3/bb418f9e149648ce8f2b6de59c4d1797.mp4.m3u8?i=1920x1080_1891&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-480.rtbcdn.ru/hls-vod/9RyuCDmrsSsGJwoq-9eexw/1796583890/3346/0x5000c500e9cc0bd3/bb418f9e149648ce8f2b6de59c4d1797.mp4.m3u8?i=1920x1080_1891&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-29/6a/62/6a62b714630df98d9765fc1ded523cca.jpg", John Williams: The Berlin Concert (2022)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-478.rtbcdn.ru/hls-vod/YkU4WrVv2cuWVOP3mdxL2w/1796491970/3316/0x5000c500e9d6008c/504e3a6223f1487b9387900101999cf2.mp4.m3u8?i=1920x1080_4005&streams=v1a1
+https://river-4-411.rtbcdn.ru/hls-vod/-xupvefvXRJuwQ10ubJPCQ/1796583890/3316/0x5000c500e9d6008c/504e3a6223f1487b9387900101999cf2.mp4.m3u8?i=1920x1080_4005&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-29/f0/e1/f0e195457f01b95630e934780449c511.jpg", Lynyrd Skynyrd: Celebrating 50 Years — Live At The Ryman (2025)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-4-419.rtbcdn.ru/hls-vod/cKmqrDYecftKwXW3eIXIrA/1796491971/3342/0x5000c500e9ea67a6/8e0bcafe9d754e64947af7c30c80526d.mp4.m3u8?i=1920x1080_4513&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-29/a6/a8/a6a8daa487213585c3e34b2ae98dcc95.jpg", Dirkschneider - Live at Wacken Open Air (2025)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-411.rtbcdn.ru/hls-vod/uhhT9TqtU8Q18cAa_6jckg/1796491972/1865/0x5000c500e5389471/c14b0de3df454ea1ae35722266afd5e4.mp4.m3u8?i=1920x1080_7556&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-29/c3/6b/c36b3491bf246e2bb14d9165819e89eb.jpg", Blues Pills : Lady in Gold Live in Paris (2017)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-4-419.rtbcdn.ru/hls-vod/tEaA8DJWhZGaLclz4zYL4g/1796491975/3302/0x5000c500e9e377c5/4a88de2df7c844d18a93de0a4811127e.mp4.m3u8?i=1920x1080_3845&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-01/a9/98/a998e174e4c6c004636483f41d04821f.jpg", Metal Church - Dynamo Classic Concerts (1991)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-428.rtbcdn.ru/hls-vod/ULa67F-hkU4V9ceYmYcD4g/1796491975/3344/0x5000c500e9cf1dc2/972079eecb7b438fae80fd28209e1fd5.mp4.m3u8?i=640x480_1208&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-01/ae/c8/aec8b35e2a58acf26ad6e668ce061dc5.jpg", Air - Live at La Coupole Oscar Niemeyer Paris (2016)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
-https://river-4-439.rtbcdn.ru/hls-vod/2pWMDppol-Ub9xJv4Aa_lQ/1796491976/3262/0x5000c500e9ebf103/5860f25fce0a44be8075ec3421735212.mp4.m3u8?i=1280x720_2839&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-01/f2/bc/f2bc8c91e44b0085db59bb71e3b852bd.jpg", Lisa Stansfield - Biography: The Greatest Hits (Video Collection) (2003)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-481.rtbcdn.ru/hls-vod/j-1P-LmBnZe3uAgE5bueQA/1796491979/3338/0x5000c500e9ebe6f9/64bf216f6fe4476ca38543bbf76741a8.mp4.m3u8?i=848x480_1140&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-01/16/8c/168c4346d207cdd631d6fbcd903b6d3c.jpg", John McLaughlin & The 4th Dimension 50th Montreux Jazz Festival (2016)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-4-424.rtbcdn.ru/hls-vod/eA4Z9H1O0lWRu7hK87Dttg/1796491979/1792/0x5000c500dc6152a3/422492bcc81a4ed48937604f4cddd3bb.mp4.m3u8?i=1280x720_3376&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-01/d0/95/d095b491992c726f244a13b29614a489.jpg", Thomas Anders: The Gentleman of Music (2009)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-478.rtbcdn.ru/hls-vod/Kut_PeoWiJMWii59hv6cFg/1796491981/3342/0x5000c500e9cc3b61/3a17147863e646fbade3724ec6ad7955.mp4.m3u8?i=848x480_1289&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-01/a2/39/a2398abb9e6ea19caaa6b6ae838d0592.jpg", Tina Turner performing Private Dancer at NEC Birmingham (1985)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-428.rtbcdn.ru/hls-vod/oLf6iiw3G9zOkGVrFoflQw/1796491983/2694/0x5000039ce8703629/60fd20b0ffd34bedb746ec68c4d831d0.mp4.m3u8?i=1920x1080_3679&streams=v1a1
+https://river-4-419.rtbcdn.ru/hls-vod/7Lg8avxCwS6D8xaepCLKiw/1796583890/3342/0x5000c500e9ea67a6/8e0bcafe9d754e64947af7c30c80526d.mp4.m3u8?i=1920x1080_4513&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-29/a6/a8/a6a8daa487213585c3e34b2ae98dcc95.jpg", Dirkschneider - Live at Wacken Open Air (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-411.rtbcdn.ru/hls-vod/GlWSYfk_fzdILryG7xUgBw/1796583896/1865/0x5000c500e5389471/c14b0de3df454ea1ae35722266afd5e4.mp4.m3u8?i=1920x1080_7556&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-29/c3/6b/c36b3491bf246e2bb14d9165819e89eb.jpg", Blues Pills : Lady in Gold Live in Paris (2017)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-419.rtbcdn.ru/hls-vod/fszlS-2NYegeZKDmeAK6NQ/1796583896/3302/0x5000c500e9e377c5/4a88de2df7c844d18a93de0a4811127e.mp4.m3u8?i=1920x1080_3845&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-01/a9/98/a998e174e4c6c004636483f41d04821f.jpg", Metal Church - Dynamo Classic Concerts (1991)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+https://river-4-428.rtbcdn.ru/hls-vod/bfr43elUglsNl4vPmEPcGg/1796583901/3344/0x5000c500e9cf1dc2/972079eecb7b438fae80fd28209e1fd5.mp4.m3u8?i=640x480_1208&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-01/ae/c8/aec8b35e2a58acf26ad6e668ce061dc5.jpg", Air - Live at La Coupole Oscar Niemeyer Paris (2016)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+https://river-4-436.rtbcdn.ru/hls-vod/BxVsQ9gUONoXXSNIfXrGpA/1796583905/3262/0x5000c500e9ebf103/5860f25fce0a44be8075ec3421735212.mp4.m3u8?i=1280x720_2839&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-01/f2/bc/f2bc8c91e44b0085db59bb71e3b852bd.jpg", Lisa Stansfield - Biography: The Greatest Hits (Video Collection) (2003)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
+https://river-4-481.rtbcdn.ru/hls-vod/llFIj4NlOlxcjKUBndFm2w/1796583910/3338/0x5000c500e9ebe6f9/64bf216f6fe4476ca38543bbf76741a8.mp4.m3u8?i=848x480_1140&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-01/16/8c/168c4346d207cdd631d6fbcd903b6d3c.jpg", John McLaughlin & The 4th Dimension 50th Montreux Jazz Festival (2016)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+https://river-4-424.rtbcdn.ru/hls-vod/3ERJsYPM0DSeTB7wZl2CNA/1796583908/1792/0x5000c500dc6152a3/422492bcc81a4ed48937604f4cddd3bb.mp4.m3u8?i=1280x720_3376&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-01/d0/95/d095b491992c726f244a13b29614a489.jpg", Thomas Anders: The Gentleman of Music (2009)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+https://river-4-478.rtbcdn.ru/hls-vod/uqAoty4HTkcSGgLft0iewQ/1796583911/3342/0x5000c500e9cc3b61/3a17147863e646fbade3724ec6ad7955.mp4.m3u8?i=848x480_1289&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-01/a2/39/a2398abb9e6ea19caaa6b6ae838d0592.jpg", Tina Turner performing Private Dancer at NEC Birmingham (1985)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
+https://river-4-428.rtbcdn.ru/hls-vod/1MBPdOooPcxjWxODJ1t7_A/1796583914/2694/0x5000039ce8703629/60fd20b0ffd34bedb746ec68c4d831d0.mp4.m3u8?i=1920x1080_3679&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-01/90/da/90dae303ff3b629a6bc82ff8b0ec9f9d.jpg", Tom Jones - Live at Cardiff Castle (2002)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
-https://river-4-472.rtbcdn.ru/hls-vod/51LbaKm_Nlt_Fwryc3mlcw/1796491984/3322/0x5000c500e9cf57c7/cfc96c411940458a8013802fc5614e2b.mp4.m3u8?i=848x480_1523&streams=v1a1
+https://river-4-472.rtbcdn.ru/hls-vod/zxZjgbpfZbKRWT6ZFItlsQ/1796583916/3322/0x5000c500e9cf57c7/cfc96c411940458a8013802fc5614e2b.mp4.m3u8?i=848x480_1523&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-01/77/23/7723f7636c79aa1cec557617acd3a107.jpg", Richie Kotzen - Live (2015)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-423.rtbcdn.ru/hls-vod/XzfJ7Fq-hk0lCIpbzK3ApA/1796491985/3352/0x5000c500e9cf2920/62d9cdc2a2654651badb8f2fb6818c75.mp4.m3u8?i=1920x1080_3219&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-422.rtbcdn.ru/hls-vod/Yct39rCutFMPmi4ze7Lmqg/1796583916/3352/0x5000c500e9cf2920/62d9cdc2a2654651badb8f2fb6818c75.mp4.m3u8?i=1920x1080_3219&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-01/e5/1e/e51e57c6332e185838e68e9f0cd6f723.jpg", John Fogerty - 50 Year Trip - Live at Red Rocks (2019)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-4-473.rtbcdn.ru/hls-vod/J4CCH3hmmyw9_R7inn-VOA/1796491987/3308/0x5000c500e9cf7e5a/91379362c79748eeb2254773d934f786.mp4.m3u8?i=848x480_1609&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-473.rtbcdn.ru/hls-vod/nyjhBuYpzyvegbOCNTElFQ/1796583920/3308/0x5000c500e9cf7e5a/91379362c79748eeb2254773d934f786.mp4.m3u8?i=848x480_1609&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-02/72/dc/72dc99c7e1120d34c14c60fee979da16.jpg", System of a Down – Rock'n'Heim (2013)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-4-419.rtbcdn.ru/hls-vod/RVtulOphX4Z9kjyJdR54jA/1796491988/3308/0x5000c500e9cf2cd9/066d094dbbd24a5f837abede74951051.mp4.m3u8?i=1280x720_2327&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-419.rtbcdn.ru/hls-vod/z8Pooni4nwgWO0MfjG4hSA/1796583921/3308/0x5000c500e9cf2cd9/066d094dbbd24a5f837abede74951051.mp4.m3u8?i=1280x720_2327&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-02/59/ae/59ae21f3bcde8e8c1b08efc8e5f0740a.jpg", Cypress Hill: Black Sunday - Live at The Royal Albert Hall (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-478.rtbcdn.ru/hls-vod/eVLV-RBqt1e4D1jo6i7JWQ/1796491989/2692/0x5000039ce83bf9d9/f0091c182e014cbfb77a65605c971a93.mp4.m3u8?i=1920x1080_2186&streams=v1a1
+https://river-4-477.rtbcdn.ru/hls-vod/1eFE3JY5b4s75KioLXE0Jw/1796583926/2692/0x5000039ce83bf9d9/f0091c182e014cbfb77a65605c971a93.mp4.m3u8?i=1920x1080_2186&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-02/71/bc/71bc6615c42c079566f55e39ee4d78f5.jpg", Bring Me The Horizon – Reading Festival (2025)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-4-473.rtbcdn.ru/hls-vod/kHARu376GH3U0Z2D4YrvsA/1796491991/1859/0x5000c500e5356ac6/9e7d8a68a5194071a8081cf6a772846d.mp4.m3u8?i=1920x1080_4819&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2024-10-20/b5/58/b558f50e0e9804d507308e4359708ac2.jpg", Dream Theater - Live at Budokan (2004)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-4-442.rtbcdn.ru/hls-vod/_1GCF4kqplSrexXThEGkHQ/1796491992/2466/0x5000c500e88272d9/11afc6d6036e4f7595c438af0a408df7.mp4.m3u8?i=1920x1080_5304&streams=v1a1
+https://river-4-418.rtbcdn.ru/hls-vod/N9bIj4aC0q20MGAZn8ZNBQ/1796583926/2734/0x5000039ce833acb5/9e7d8a68a5194071a8081cf6a772846d.mp4.m3u8?i=1920x1080_4819&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2024-10-20/b5/58/b558f50e0e9804d507308e4359708ac2.jpg", Dream Theater - Live at Budokan (2004)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+https://river-4-425.rtbcdn.ru/hls-vod/UFQK1PCNwurZ_jBCk2KUtg/1796583927/2466/0x5000c500e88272d9/11afc6d6036e4f7595c438af0a408df7.mp4.m3u8?i=1920x1080_5304&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-02/fe/0e/fe0ea3630e5cb997d27fa37eef132041.jpg", Sex Pistols & Frank Carter - Live at Hellfest (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-4-483.rtbcdn.ru/hls-vod/N7JTsjedT7c3OJblh568eg/1796491994/3330/0x5000c500e8e8b435/a4b0298c0f2948d285c7345921ae73b1.mp4.m3u8?i=1920x1080_4505&streams=v1a1
+https://river-4-483.rtbcdn.ru/hls-vod/hYWsqwBIxaP7v3p45z7jFQ/1796583932/3330/0x5000c500e8e8b435/a4b0298c0f2948d285c7345921ae73b1.mp4.m3u8?i=1920x1080_4505&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-17/57/d6/57d6009e241fa7c987d1326cba79037a.jpg", Camila Cabello - Live The Town (2025)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-6-606.rtbcdn.ru/hls-vod/ZIU_-NVLFIqbphbITmxjmg/1796491996/2634/0x5000039ce838384d/0bf4c4652b7d4bc5b0081e95e2a8a17a.mp4.m3u8?i=3840x2160_16306&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+https://river-6-606.rtbcdn.ru/hls-vod/MrFRKEg__7qlmVLvKpeTfw/1796583933/2634/0x5000039ce838384d/0bf4c4652b7d4bc5b0081e95e2a8a17a.mp4.m3u8?i=3840x2160_16306&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-16/ca/dc/cadc9c97f0d526847f69a7816e6df7cb.jpg", Simply Red - Holding Back The Years: 40 Years Of Simply Red, Live In Santiago (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-4-423.rtbcdn.ru/hls-vod/bPBQlZ_nxQ5QpG0JTE-PFA/1796491997/2680/0x5000039ce818dcb5/d4f1e3fe61b1453191afef6f2d1a95ab.mp4.m3u8?i=1920x1080_3412&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-472.rtbcdn.ru/hls-vod/8faHBcfGn51j4d9yjexShw/1796583933/2680/0x5000039ce818dcb5/d4f1e3fe61b1453191afef6f2d1a95ab.mp4.m3u8?i=1920x1080_3412&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-21/af/b0/afb021373789dbc23655f29c343059b8.jpg", Rammstein - Live in Mexico City (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-3-342.rtbcdn.ru/hls-vod/5Lf0hM5qewJuqbpcXV-zvA/1796491997/2464/0x5000c500e8833b45/1fa3d29067d14980bffb3a15a06706ad.mp4.m3u8?i=1920x1080_5712&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
+https://river-m9-comc-d3102.rtbcdn.ru/hls-vod/6zM8s4UzSOP0olpw3xpjTA/1796583934/2464/0x5000c500e8833b45/1fa3d29067d14980bffb3a15a06706ad.mp4.m3u8?i=1920x1080_5712&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-17/b1/8c/b18cc6acfadeab71eb1fb4e6d254d239.jpg", Lionel Richie - The Town (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-4-416.rtbcdn.ru/hls-vod/bmKOr4m47pZROa9Kzcu3UA/1796491999/2207/0x5000c500e7d6657f/78926fdedb5747969da5d2cfd4568e34.mp4.m3u8?i=3840x2160_17370&streams=v1a1
+https://river-4-416.rtbcdn.ru/hls-vod/7r_xvN9vlUICNWaRsVhtbg/1796583940/2207/0x5000c500e7d6657f/78926fdedb5747969da5d2cfd4568e34.mp4.m3u8?i=3840x2160_17370&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-17/54/a0/54a012107202b3f2625ad20953d70262.jpg", Natasha Bedingfield - Live The Town (2025)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-4-477.rtbcdn.ru/hls-vod/k57WFKj9BFlFk2223nQCMQ/1796492000/1897/0x5000c500e5111eee/72bf202c5e474cdf84adb12cacce11cb.mp4.m3u8?i=3840x2160_14638&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-481.rtbcdn.ru/hls-vod/rbrMbXv53mGg1j4mpVITYw/1796583942/1897/0x5000c500e5111eee/72bf202c5e474cdf84adb12cacce11cb.mp4.m3u8?i=3840x2160_14638&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-17/87/05/8705f60602265efadffcf47a9ad34e6e.jpg", Jason Derulo - Live The Town (2025)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-4-424.rtbcdn.ru/hls-vod/R3grbn0R4W4B8ZhQhxd2xQ/1796492001/2199/0x5000c500e662670c/ddad77e46be346bf9b5cf95e54fb8b6a.mp4.m3u8?i=3840x2160_23103&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-424.rtbcdn.ru/hls-vod/g-ck2nkD-P-DXbiQHyFbWw/1796583941/2199/0x5000c500e662670c/ddad77e46be346bf9b5cf95e54fb8b6a.mp4.m3u8?i=3840x2160_23103&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-18/06/b1/06b1b15d47f3ac0d1973ba77bba6a473.jpg", Anastacia - Live Radio 2 in the Park (2025)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
-https://river-4-457.rtbcdn.ru/hls-vod/npne5jECyFNQVEqv56iytg/1796492001/3342/0x5000c500e9ee1e4a/099ba3b9674241df87596bf788e40034.mp4.m3u8?i=1920x1080_6556&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-17/8a/88/8a880ada658d4370594efcb2deb8c3e0.jpg", Backstreet Boys - Live The Town (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-4-452.rtbcdn.ru/hls-vod/58LpoQT187XNCZlkwMjyxg/1796492001/2640/0x5000039ce863f00d/22cbfc15a807438cb7c179cbed631955.mp4.m3u8?i=2560x1440_9258&streams=v1a1
+https://river-4-419.rtbcdn.ru/hls-vod/-rnYiHRwM7-nEzT88CAx6Q/1796583942/3342/0x5000c500e9ee1e4a/099ba3b9674241df87596bf788e40034.mp4.m3u8?i=1920x1080_6556&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-17/8a/88/8a880ada658d4370594efcb2deb8c3e0.jpg", Backstreet Boys - Live The Town (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+https://river-4-481.rtbcdn.ru/hls-vod/gZZX9Hp6BshJ9l13jM0vAw/1796583943/2640/0x5000039ce863f00d/22cbfc15a807438cb7c179cbed631955.mp4.m3u8?i=2560x1440_9258&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-17/2e/3f/2e3fb643af54e6c56aa6572cc6d064e6.jpg", Katy Perry - Live The Town (2025)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
-https://river-4-456.rtbcdn.ru/hls-vod/4eAD1xer1wnwVyWCmbhFow/1796492002/2700/0x5000039ce869aca1/fc528dac156a409a8450af71b600047f.mp4.m3u8?i=2560x1440_9736&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
+https://river-4-483.rtbcdn.ru/hls-vod/0x9IpPAT7VpzQcQpLKJlgA/1796583943/2700/0x5000039ce869aca1/fc528dac156a409a8450af71b600047f.mp4.m3u8?i=2560x1440_9736&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-18/79/3b/793bc91e82cc1e99530f89c93568cfa9.jpg", Jessie J - Live The Town (2025)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-457.rtbcdn.ru/hls-vod/AxGWLzxCENhy5PPAw9hmgw/1796492006/2201/0x5000c5007446bafc/7a237a1e12064c19a42e3862fdb39ea4.mp4.m3u8?i=3840x2160_12712&streams=v1a1
+https://river-4-457.rtbcdn.ru/hls-vod/yNcAXdNMkfO1f2ckmqz3lA/1796583947/2201/0x5000c5007446bafc/7a237a1e12064c19a42e3862fdb39ea4.mp4.m3u8?i=3840x2160_12712&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-19/8e/40/8e402f3276d6eb7af0bd3d471efcfbfd.jpg", Steve Hackett, 2025 - The Lamb Stands Up Live At The Royal Albert Hall (2025)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
-https://river-4-416.rtbcdn.ru/hls-vod/COeG6MZTdj2SN8a6LPRoDg/1796492006/1905/0x5000c500e53969b4/dd8629302f244a68a1a9bc344473b18f.mp4.m3u8?i=1920x1080_3222&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-428.rtbcdn.ru/hls-vod/q3fZysAnOwX_z8JwhwQ90Q/1796583948/1905/0x5000c500e53969b4/dd8629302f244a68a1a9bc344473b18f.mp4.m3u8?i=1920x1080_3222&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-16/20/38/203831642ba1c5735f9a814723f594f5.jpg", Kreator: At The Pulse Of Kapitulation - Live In East Berlin (1990)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-438.rtbcdn.ru/hls-vod/q-ExB3ltdNHqfFeor_8o9g/1796492006/3332/0x5000c500e9cfafd7/cdb23a7df6bc428895c9a4b9470f97c2.mp4.m3u8?i=640x480_1032&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+https://river-4-419.rtbcdn.ru/hls-vod/IIUZ8oghBcTVq8Mvp5TJJA/1796583948/3332/0x5000c500e9cfafd7/cdb23a7df6bc428895c9a4b9470f97c2.mp4.m3u8?i=640x480_1032&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-06-09/79/3e/793e3b7c29434837c2ee052efa9ada56.jpg", KISS - Alive In San Francisco  (1975)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-4-435.rtbcdn.ru/hls-vod/oNDPXlc8BiYyom3Q3pHafw/1796492007/2704/0x5000039ce8402961/6fbd2827a65c41c6845a3b39c1c1082a.mp4.m3u8?i=1280x720_2140&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-435.rtbcdn.ru/hls-vod/JswgG2jlXAkbJ_CfnrZZ6g/1796583948/2704/0x5000039ce8402961/6fbd2827a65c41c6845a3b39c1c1082a.mp4.m3u8?i=1280x720_2140&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/af/a5/afa52f32e7ee71f7bf82ae01885118e8.jpg", KISS - Psycho Circus World Tour at Dodger Stadium (1998)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
-https://river-4-418.rtbcdn.ru/hls-vod/UAONKiXNQM-b-f031jCUrA/1796492010/3338/0x5000c500e9ebdaeb/691ef49eb92e42069f184103fb196864.mp4.m3u8?i=640x480_2319&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-479.rtbcdn.ru/hls-vod/_M4ai41_IDkGX37IqOv7og/1796583953/3338/0x5000c500e9ebdaeb/691ef49eb92e42069f184103fb196864.mp4.m3u8?i=640x480_2319&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-16/4e/24/4e24d483630e0206101e85175916c849.jpg", KISS Me Once Live at the SSE Hydro (2015)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-480.rtbcdn.ru/hls-vod/DpK2ZtXABfQSHflQ32B-_w/1796492010/3264/0x5000c500e9cc1b1d/005376293dfd4fcc95c59771e5cd6d29.mp4.m3u8?i=1920x1080_5703&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-17/94/ac/94acfaef7e27a5cae0b1be63d49ad82c.jpg", KISS - Goodbye (2020)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-4-478.rtbcdn.ru/hls-vod/FJoKF4FmnEArRGFMW4i52g/1796492010/2654/0x5000039ce83824d9/b98505764531429aab0fd36216da2e8c.mp4.m3u8?i=1920x1080_6818&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-19/85/5d/855d26568a18c4c6ce5f709ad558850b.jpg", Caro Emerald - Live in Concert (2010)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-484.rtbcdn.ru/hls-vod/sEU3oKZf3nkne16Y9tu_ww/1796492014/3302/0x5000c500e9d37bac/7ac4fbe7296c49e5b1a6966bcc1a3994.mp4.m3u8?i=1920x1080_4295&streams=v1a1
+https://river-4-451.rtbcdn.ru/hls-vod/pXf967NeuVWw7bn5xZ5YWw/1796583953/3264/0x5000c500e9cc1b1d/005376293dfd4fcc95c59771e5cd6d29.mp4.m3u8?i=1920x1080_5703&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-17/94/ac/94acfaef7e27a5cae0b1be63d49ad82c.jpg", KISS - Goodbye (2020)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+https://river-4-416.rtbcdn.ru/hls-vod/8kJl4juYW3wjbOhcc5FfWw/1796583960/2654/0x5000039ce83824d9/b98505764531429aab0fd36216da2e8c.mp4.m3u8?i=1920x1080_6818&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-19/85/5d/855d26568a18c4c6ce5f709ad558850b.jpg", Caro Emerald - Live in Concert (2010)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+https://river-6-601.rtbcdn.ru/hls-vod/PCa-xgFmnoVw6T8ODzbhbw/1796583965/3368/0x5000c500fa7881c9/7ac4fbe7296c49e5b1a6966bcc1a3994.mp4.m3u8?i=1920x1080_4295&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-23/bd/51/bd51f6eed32c074601a909ab14b97893.jpg", Nickelback - Live At Sturgis (2021)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-480.rtbcdn.ru/hls-vod/cqP4ZZkZ2_hCPkR637e4xw/1796492014/3354/0x5000c500e9cf3d83/daeb508225584989a527cb222de91586.mp4.m3u8?i=1920x1080_5834&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+https://river-4-475.rtbcdn.ru/hls-vod/rBe74Vc1rSF2df_tn-zC_w/1796583968/3354/0x5000c500e9cf3d83/daeb508225584989a527cb222de91586.mp4.m3u8?i=1920x1080_5834&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-23/59/c4/59c49c8f34e0d7a9e088c0053b1d4db6.jpg", Eros Ramazzotti - Stilelibero (2000)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-4-452.rtbcdn.ru/hls-vod/sO6bHL2m0htFryL0AKZ1LA/1796492014/3268/0x5000c500c97df948/a79b44fca33f478694fd2b6e6f650a56.mp4.m3u8?i=848x480_1725&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+https://river-4-452.rtbcdn.ru/hls-vod/V-YNVDtBRgISi_Qw80RPMg/1796583969/3268/0x5000c500c97df948/a79b44fca33f478694fd2b6e6f650a56.mp4.m3u8?i=848x480_1725&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-24/c3/eb/c3eb2d186bec57f394c388351aceed3a.jpg", Alice Cooper: Theatre of Death - Live at Hammersmith (2009)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-6-602.rtbcdn.ru/hls-vod/nPN82mVaOMVi9OZv8Kq3ew/1796492018/3412/0x5000c500fa91859d/d2f0ecd3cca14e6099a3e56830209424.mp4.m3u8?i=1920x1080_4967&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+https://river-6-602.rtbcdn.ru/hls-vod/dS330lAmRkpnZTsAwHlMaQ/1796583971/3412/0x5000c500fa91859d/d2f0ecd3cca14e6099a3e56830209424.mp4.m3u8?i=1920x1080_4967&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-24/ac/cd/accd374c171dd17b2454ab89007f2d04.jpg", Deep Purple - Rock In Rio (2024)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-441.rtbcdn.ru/hls-vod/15RGcXm12Pi_28sYTz-5Tg/1796492018/2682/0x5000039ce83bb899/bcd13bb41c294497b7f5600f35d8223d.mp4.m3u8?i=3840x2160_18541&streams=v1a1
+https://river-4-437.rtbcdn.ru/hls-vod/B7iiH3nOp26rs9ITJEjlwg/1796583974/2682/0x5000039ce83bb899/bcd13bb41c294497b7f5600f35d8223d.mp4.m3u8?i=3840x2160_18541&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-24/cb/f6/cbf682ecc56753897c9a6a95c1019ffc.jpg", BEAT EX-King Crimson - ADRIAN BELEW, TONY LEVIN, STEVE VAI, DANNY CAREY (2024)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-6-602.rtbcdn.ru/hls-vod/73im-FR0Sq4ixBD7g2yC9A/1796492019/1871/0x5000c500e8d21c37/be96981ca2c5421c948ad493c88def1f.mp4.m3u8?i=3840x2160_6917&streams=v1a1
+https://river-6-602.rtbcdn.ru/hls-vod/vjsDXyHcHdi9K-isV-eZyw/1796583975/1871/0x5000c500e8d21c37/be96981ca2c5421c948ad493c88def1f.mp4.m3u8?i=3840x2160_6917&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-24/57/41/5741a640acc1f8d52ef0f94c083d0c35.jpg", The Baseballs - Strings 'n' Stripes Live (2012)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-4-438.rtbcdn.ru/hls-vod/p5uzFQDVjKNeny5h2YJCuA/1796492020/3274/0x5000c500e9cf578a/a6f40e7582c84abbb55dfc84fd4e64d0.mp4.m3u8?i=1920x1080_6318&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-438.rtbcdn.ru/hls-vod/N8BewwwjdNDxu7JYszHXvw/1796583975/3274/0x5000c500e9cf578a/a6f40e7582c84abbb55dfc84fd4e64d0.mp4.m3u8?i=1920x1080_6318&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-10-03/b7/cf/b7cf9cd585324a7b7d81a1023a7bebdd.jpg", Annihilator - Live at Masters of Rock (2009)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-481.rtbcdn.ru/hls-vod/l4PJJ5Q0Q9wa34VeVbtKSQ/1796492022/2616/0x5000039ce868e951/962b397ea9724ff79619255b13a88ef4.mp4.m3u8?i=640x480_1597&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-437.rtbcdn.ru/hls-vod/SFk0GJxs1HcEkZwV-yZzKw/1796583976/2616/0x5000039ce868e951/962b397ea9724ff79619255b13a88ef4.mp4.m3u8?i=640x480_1597&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-10-03/e4/09/e409f0f2e1825c1d6672e3ebaeb4365d.jpg", The Truth About Love Tour. Live From Melbourne (2013)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-6-602.rtbcdn.ru/hls-vod/R3BBIx9mBWo4swJKGc4u4w/1796492026/3398/0x5000c500fa77c23d/f5ded518ff7e4348a33a543e21307feb.mp4.m3u8?i=1920x1080_5595&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+https://river-6-602.rtbcdn.ru/hls-vod/U1HlKSkdHYWS9f09EmnUvA/1796583978/3398/0x5000c500fa77c23d/f5ded518ff7e4348a33a543e21307feb.mp4.m3u8?i=1920x1080_5595&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-06-28/b5/b5/b5b58da47d702cc1f2315e0c2fa61dd6.jpg", Megadeth Blood in the Water: Live in San Diego (2009)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
-https://river-6-602.rtbcdn.ru/hls-vod/NNzMV4VHFwXQ_Rp7NICTfg/1796492026/3506/0x5000c500fae40662/de76294e009e4bb7b69e09cd3b3119e7.mp4.m3u8?i=848x480_2148&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-06/27/94/2794402de56938cd8fbcaa328f9d4bc5.jpg", Arctic Monkeys - Live At Mad Cool Festival (2018)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
-https://river-4-425.rtbcdn.ru/hls-vod/yoxiFatAHyughC3Go_-FcA/1796492027/2642/0x5000039ce868f5f1/f7c3b75699244def90b8cb5ec95edf25.mp4.m3u8?i=1280x720_1819&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-07-10/5b/8c/5b8c7d5c91b502d3d2284cfbf099d07a.jpg", Whitney Houston -The Concert for a New South Africa (1994)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-4-475.rtbcdn.ru/hls-vod/Fw1bfg04FuC0dTUS55QA1g/1796492030/2686/0x5000039ce838cf3d/e9ff43842b514d999aa61fff8fba748c.mp4.m3u8?i=1920x1080_4265&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-21/80/1f/801f3ce4ae6fdc4314b0fd69a6d29a66.jpg", Taylor Swift - LIVE SOFI Stadium (2023)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-4-411.rtbcdn.ru/hls-vod/lHft_D47_w8AgWpKORa7kg/1796492031/2564/0x5000039ce8401cf1/2890e3cb06e9473f856a0ae673d8d0f4.mp4.m3u8?i=3840x1608_10283&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-17/bc/eb/bceb1acdc040aa82c0f003a730a7532b.jpg", Mariah Carey - Live The Town (2025)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-477.rtbcdn.ru/hls-vod/4NULsY4-mQyc23M5H9edpQ/1796492031/2203/0x5000c5007446bbbb/21734c6ea0b2435c874fe93629dd783d.mp4.m3u8?i=3840x2160_16208&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-05-06/c1/eb/c1ebd2352c4aef670e3cdbd5ea12a16d.jpg", Ricchi e Poveri (1970-1980)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-4-428.rtbcdn.ru/hls-vod/t54Gvry9V6RTsBAugfogjA/1796492032/2708/0x5000039ce8380695/e3a6c1e825664f18935bed1f33f1e1df.mp4.m3u8?i=1920x1080_5062&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-05-07/38/d1/38d1db238099bd891dd1a8e712dfdaf5.jpg", Smokie - Golden Hits (1976-1978)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-m9-comc-d3102.rtbcdn.ru/hls-vod/-Cq88ciW2_ecHdc2fbZPyg/1796492033/2566/0x5000039ce869f0f9/bd3d745db5444afc811336e655a87273.mp4.m3u8?i=1280x720_1583&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-22/6e/e4/6ee47c869d35d10672fe7cac2fe62118.jpg", Toto Cutugno: Best Hits (Video Collection) (1970-1990)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-4-480.rtbcdn.ru/hls-vod/KLt5mdNaaMdis3TQs_SCRQ/1796492035/3484/0x5000c500fad94365/9afc19af542f4fb3b02af9c1f5b9969f.mp4.m3u8?i=1280x720_1709&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-22/9e/95/9e9544412bd51bca2405e5d54b0d007b.jpg", Joe Dassin: Best Hits (Video Collection) (1965-1980)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
-https://river-4-435.rtbcdn.ru/hls-vod/sHtJ_DVx2Xm4Ih2199Fmtw/1796492036/3492/0x5000c500fad9db7b/942cfc831b5b4c25b5430c406ad6fb90.mp4.m3u8?i=656x480_552&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-07-10/3c/38/3c38a1417714797992d42d3299800aa0.jpg", Chris Norman – Time Traveller Tour: Live In Concert Germany (2011)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-3-347.rtbcdn.ru/hls-vod/v6VN_uvNSsihQTQd_qGFVQ/1796492037/2648/0x5000039ce838d671/9dc3a11191854782af49cbfab0045df1.mp4.m3u8?i=848x480_1400&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/db/01/db01e89d5daf7c97e362d9397ad9aa7d.jpg", Mireille Mathieu - The Video Hits Collection (2017)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
-https://river-4-441.rtbcdn.ru/hls-vod/QnejYUjTWpkRvMIKhJ882A/1796492038/2562/0x5000039ce8708a61/e7587631b8b44fa0a02a6ed9204c1281.mp4.m3u8?i=848x480_1772&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-01/e0/5b/e05b8b29ef08d3603d359497b66a6752.jpg", Patricia Kaas – Tour de Charme (1993)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-m9-comc-d3102.rtbcdn.ru/hls-vod/0aH7noB70rxfiicNXfjsiQ/1796492040/3300/0x5000c500e9e3764f/ec75507d45514dd1b906e602d65212e1.mp4.m3u8?i=640x480_620&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-23/69/fa/69fa07e2ccc1e25a8c8afeb870d694db.jpg", ABBA - Live at Wembley Arena (1979)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
-https://river-m9-comc-d3102.rtbcdn.ru/hls-vod/-uDVGU9Om3Dfpal0tSE2CA/1796492041/3340/0x5000c500e986f198/24abf75ba2194ff29191e05f13b196e5.mp4.m3u8?i=640x480_1166&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/f9/ed/f9ed12b2976373e9b860febddc1884e4.jpg", JIMI HENDRIX - The Scandinavian Experience (1969)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-4-423.rtbcdn.ru/hls-vod/z8gOtC5v2s2xfh2NV6P-OA/1796492042/3264/0x5000c500e9ec000d/a148f8a54c3c4105b0bf8e305c6cda24.mp4.m3u8?i=1280x720_1004&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-18/f8/27/f827e082c220d10da7247f7ec85a823b.jpg", Glenn Hughes - Live in Australia (2007)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
-https://river-4-457.rtbcdn.ru/hls-vod/0L-BekId2DqWPS1p-JNfQA/1796492047/3340/0x5000c500e986c0d7/ced27900364849e9bf4add396459747d.mp4.m3u8?i=848x480_1804&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-19/25/c1/25c1e2f693bee918e1d0ea627bb1f758.jpg", The Australian Pink Floyd Show – Everything Under The Sun (2017)
+https://river-6-604.rtbcdn.ru/hls-vod/oY3JlioAEG5nAISkOMoyvQ/1796583981/3506/0x5000c500fae40662/de76294e009e4bb7b69e09cd3b3119e7.mp4.m3u8?i=848x480_2148&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-28/4a/e9/4ae9c909ef05652629a9df8b609fa746.jpg", Megadeth - Live at Resurrection Fest EG (2024)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-481.rtbcdn.ru/hls-vod/ZfRreU_csGpM0n2taiVZYg/1796492047/3308/0x5000c500e9d38436/17afe5641eeb42b88b80e802aff6d6a0.mp4.m3u8?i=1920x1080_2320&streams=v1a1
+https://river-4-435.rtbcdn.ru/hls-vod/byjFIREmfG6j1qQ5z8BZUg/1796583983/2686/0x5000039ce838d0ad/a75dbe552448431f992bf84e436902e9.mp4.m3u8?i=2560x1440_14371&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-06/27/94/2794402de56938cd8fbcaa328f9d4bc5.jpg", Arctic Monkeys - Live At Mad Cool Festival (2018)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-451.rtbcdn.ru/hls-vod/C8QHhT-_Yat5XUGykjYCXw/1796583984/1899/0x5000c500e51154a7/f7c3b75699244def90b8cb5ec95edf25.mp4.m3u8?i=1280x720_1819&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-07-10/5b/8c/5b8c7d5c91b502d3d2284cfbf099d07a.jpg", Whitney Houston -The Concert for a New South Africa (1994)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+https://river-4-435.rtbcdn.ru/hls-vod/bGEtkrPdHY_fiQgD6BOxjQ/1796583986/2686/0x5000039ce838cf3d/e9ff43842b514d999aa61fff8fba748c.mp4.m3u8?i=1920x1080_4265&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-21/80/1f/801f3ce4ae6fdc4314b0fd69a6d29a66.jpg", Taylor Swift - LIVE SOFI Stadium (2023)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
+https://river-4-411.rtbcdn.ru/hls-vod/QLlZpa79pxW3W0npiFxUbg/1796583990/2564/0x5000039ce8401cf1/2890e3cb06e9473f856a0ae673d8d0f4.mp4.m3u8?i=3840x1608_10283&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-17/bc/eb/bceb1acdc040aa82c0f003a730a7532b.jpg", Mariah Carey - Live The Town (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+https://river-4-451.rtbcdn.ru/hls-vod/zyy0vsafpFtazAeoDrxOKQ/1796583992/2203/0x5000c5007446bbbb/21734c6ea0b2435c874fe93629dd783d.mp4.m3u8?i=3840x2160_16208&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-05-06/c1/eb/c1ebd2352c4aef670e3cdbd5ea12a16d.jpg", Ricchi e Poveri (1970-1980)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-423.rtbcdn.ru/hls-vod/BPXIoRnLtLbHHaLhAx9LbQ/1796583992/2708/0x5000039ce8380695/e3a6c1e825664f18935bed1f33f1e1df.mp4.m3u8?i=1920x1080_5062&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-05-07/38/d1/38d1db238099bd891dd1a8e712dfdaf5.jpg", Smokie - Golden Hits (1976-1978)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-417.rtbcdn.ru/hls-vod/X2aKbp-LkGQPTM1IQUIeaA/1796583994/2566/0x5000039ce869f0f9/bd3d745db5444afc811336e655a87273.mp4.m3u8?i=1280x720_1583&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-22/6e/e4/6ee47c869d35d10672fe7cac2fe62118.jpg", Toto Cutugno: Best Hits (Video Collection) (1970-1990)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+https://river-4-480.rtbcdn.ru/hls-vod/Zh9l6MYbw06GcWWAGl2qfg/1796583997/3484/0x5000c500fad94365/9afc19af542f4fb3b02af9c1f5b9969f.mp4.m3u8?i=1280x720_1709&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-22/9e/95/9e9544412bd51bca2405e5d54b0d007b.jpg", Joe Dassin: Best Hits (Video Collection) (1965-1980)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-435.rtbcdn.ru/hls-vod/3uyDhigzoayF9DCfsYgSCA/1796583998/3492/0x5000c500fad9db7b/942cfc831b5b4c25b5430c406ad6fb90.mp4.m3u8?i=656x480_552&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-07-10/3c/38/3c38a1417714797992d42d3299800aa0.jpg", Chris Norman – Time Traveller Tour: Live In Concert Germany (2011)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+https://river-3-386.rtbcdn.ru/hls-vod/F5aKHYxyANsEzYB32SZLzQ/1796584002/2648/0x5000039ce838d671/9dc3a11191854782af49cbfab0045df1.mp4.m3u8?i=848x480_1400&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/db/01/db01e89d5daf7c97e362d9397ad9aa7d.jpg", Mireille Mathieu - The Video Hits Collection (2017)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+https://river-4-441.rtbcdn.ru/hls-vod/W8irOVAydfvoNWbzdB6dtQ/1796584002/2562/0x5000039ce8708a61/e7587631b8b44fa0a02a6ed9204c1281.mp4.m3u8?i=848x480_1772&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-01/e0/5b/e05b8b29ef08d3603d359497b66a6752.jpg", Patricia Kaas – Tour de Charme (1993)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
+https://river-4-477.rtbcdn.ru/hls-vod/v4VopyY2e7fmOlP1lAAFNw/1796584005/3300/0x5000c500e9e3764f/ec75507d45514dd1b906e602d65212e1.mp4.m3u8?i=640x480_620&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-23/69/fa/69fa07e2ccc1e25a8c8afeb870d694db.jpg", ABBA - Live at Wembley Arena (1979)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+https://river-m9-comc-d3102.rtbcdn.ru/hls-vod/95snR-O-uUDXamU7SBuNaQ/1796584008/2720/0x5000039ce869e611/24abf75ba2194ff29191e05f13b196e5.mp4.m3u8?i=640x480_1166&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/f9/ed/f9ed12b2976373e9b860febddc1884e4.jpg", JIMI HENDRIX - The Scandinavian Experience (1969)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
+https://river-4-478.rtbcdn.ru/hls-vod/a9kFOCpEAVW4uX62u-mlhQ/1796584010/3264/0x5000c500e9ec000d/a148f8a54c3c4105b0bf8e305c6cda24.mp4.m3u8?i=1280x720_1004&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-18/f8/27/f827e082c220d10da7247f7ec85a823b.jpg", Glenn Hughes - Live in Australia (2007)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-457.rtbcdn.ru/hls-vod/r1MhsvlW4bNqhwCtfuArxA/1796584011/3340/0x5000c500e986c0d7/ced27900364849e9bf4add396459747d.mp4.m3u8?i=848x480_1804&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-19/25/c1/25c1e2f693bee918e1d0ea627bb1f758.jpg", The Australian Pink Floyd Show – Everything Under The Sun (2017)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
+https://river-4-481.rtbcdn.ru/hls-vod/hApXuJIQ64n4OaR71LUKsA/1796584014/3308/0x5000c500e9d38436/17afe5641eeb42b88b80e802aff6d6a0.mp4.m3u8?i=1920x1080_2320&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-07-10/82/d2/82d2f5a60ba25be32fc32c97854d4fcc.jpg", Paul McCartney - The McCartney Years (2007)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-4-481.rtbcdn.ru/hls-vod/h0Qf_YNgKo5ccNLetPUtZQ/1796492048/2640/0x5000039ce8406335/b38cdb4d271047078dea9bc54cf44351.mp4.m3u8?i=848x480_1995&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+https://river-4-422.rtbcdn.ru/hls-vod/tClXYwcuilLf2TPc_yTiZg/1796584016/2640/0x5000039ce8406335/b38cdb4d271047078dea9bc54cf44351.mp4.m3u8?i=848x480_1995&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-06-27/43/a0/43a0171bb988b184258100dd5c532052.jpg", The Rolling Stones - Bridges to Bremen (2019)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-457.rtbcdn.ru/hls-vod/MD8GGXuwe-jcbc22d2fMwA/1796492052/2604/0x5000039ce861bca1/3cef96d7a16a43118eadd4c6b47456f6.mp4.m3u8?i=1920x1080_4494&streams=v1a1
+https://river-4-457.rtbcdn.ru/hls-vod/JEAb_3Vi6tiymxUdXgs7qw/1796584017/2604/0x5000039ce861bca1/3cef96d7a16a43118eadd4c6b47456f6.mp4.m3u8?i=1920x1080_4494&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/e1/80/e1800a3b613efc097ce7e4fc17a9cf40.jpg", Bad Company - Live At Red Rock (2018)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-4-416.rtbcdn.ru/hls-vod/IRWuL2ISqh4NpuTTizVPWA/1796492054/2193/0x5000c500e751a7a7/ba9dd92cea374e39806a25f392adfbad.mp4.m3u8?i=856x480_2514&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-416.rtbcdn.ru/hls-vod/LxtFOlHGtrElT7aqH5i_aQ/1796584020/2193/0x5000c500e751a7a7/ba9dd92cea374e39806a25f392adfbad.mp4.m3u8?i=856x480_2514&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-06-10/e7/d3/e7d36176e67c6469b6b5e8f5216cc782.jpg", Electric Light Orchestra - Zoom Tour Live (2001)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-472.rtbcdn.ru/hls-vod/8-26q39Iih4_Ado74xt1Uw/1796492061/2702/0x5000039ce8401b6d/660cd05f66ac4eccad403468533f01f3.mp4.m3u8?i=1920x1080_4039&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-20/36/7d/367d1ccddd99b0c9c290d5641f68c494.jpg", Chris Rea - Baloise Session (2017)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-6-604.rtbcdn.ru/hls-vod/k0So1wkMYe_kI2P-2ZDQUQ/1796492064/3386/0x5000c500e87b5751/8ef982d827dd4326901581f90a2fe72f.mp4.m3u8?i=1280x720_3289&streams=v1a1
-#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/29/a7/29a72d631ec1bd99a35aa23786339a98.jpg", ZZ Top - Live From Texas (2008)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-4-452.rtbcdn.ru/hls-vod/2LsSnpouTn93_grpVXkyPA/1796492065/2229/0x5000c500e74f3cfb/531edc1491d34c00b830f88ecac6e278.mp4.m3u8?i=1920x1080_7572&streams=v1a1
+https://river-4-403.rtbcdn.ru/hls-vod/e9yufa_1-B9mbMgy13IfvA/1796584023/2702/0x5000039ce8401b6d/660cd05f66ac4eccad403468533f01f3.mp4.m3u8?i=1920x1080_4039&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-20/36/7d/367d1ccddd99b0c9c290d5641f68c494.jpg", Chris Rea - Baloise Session (2017)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-6-602.rtbcdn.ru/hls-vod/OoBj7U2mzxTDyPb9cSF3tA/1796584024/3386/0x5000c500e87b5751/8ef982d827dd4326901581f90a2fe72f.mp4.m3u8?i=1280x720_3289&streams=v1a1
+#EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/29/a7/29a72d631ec1bd99a35aa23786339a98.jpg", ZZ Top - Live From Texas (2008)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+https://river-4-421.rtbcdn.ru/hls-vod/GL4yELsGRDLPGGvk-Ge9cQ/1796584025/2229/0x5000c500e74f3cfb/531edc1491d34c00b830f88ecac6e278.mp4.m3u8?i=1920x1080_7572&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/bb/6f/bb6fb1b85e5a4c26d4b0141f8c1b7d8e.jpg", AC/DC - LIVE AT RIVER PLATE (2011)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-473.rtbcdn.ru/hls-vod/0_9YznxZdY__a_eBeTjPRw/1796492066/2231/0x5000c5007446d16f/fca042392f354fa88dd0092842730ab6.mp4.m3u8?i=1280x720_4618&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-473.rtbcdn.ru/hls-vod/Q7pGTENQsKzxdyHqdDiDEA/1796584029/2231/0x5000c5007446d16f/fca042392f354fa88dd0092842730ab6.mp4.m3u8?i=1280x720_4618&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-18/7a/da/7adac1e5e00b70fa59f89132c9d6ae57.jpg", AC/DC - Live at the Circus Krone (2003)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-4-419.rtbcdn.ru/hls-vod/kvb7Z2Dyekpkftfrev4sog/1796492069/3330/0x5000c500e9cf561d/dd303f56f9f244b7a9751445574ae988.mp4.m3u8?i=848x480_2251&streams=v1a1
+https://river-4-419.rtbcdn.ru/hls-vod/UaA8vrrvSI1I-KulJ2Aulg/1796584030/3330/0x5000c500e9cf561d/dd303f56f9f244b7a9751445574ae988.mp4.m3u8?i=848x480_2251&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-05-31/b1/33/b13328d7240cf64d3727a3fa271494fe.jpg", Metallica - Through the Never (2013)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-452.rtbcdn.ru/hls-vod/MaS8QwqwVOLMNFasYTl1aA/1796492071/3486/0x5000c500fad7a277/f24179f4314c484f8e396eda6a57baef.mp4.m3u8?i=1920x1080_3933&streams=v1a1
+https://river-4-452.rtbcdn.ru/hls-vod/Wl39HE-XXDAtThUpnqtNoA/1796584030/3486/0x5000c500fad7a277/f24179f4314c484f8e396eda6a57baef.mp4.m3u8?i=1920x1080_3933&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-06-21/1f/42/1f422d865f09961c6c3cfddc753161a1.jpg", Metallica at Monsters of Rock in Moscow (1991)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
-https://river-4-472.rtbcdn.ru/hls-vod/_9UMHPhNtA_4La6rlu34QQ/1796492071/3482/0x5000c500fadea60d/de84b938959e41808f079ce69b029024.mp4.m3u8?i=2560x1440_4778&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+https://river-4-475.rtbcdn.ru/hls-vod/LWRYSKQ0iYBoez8vJl1Ysg/1796584034/3482/0x5000c500fadea60d/de84b938959e41808f079ce69b029024.mp4.m3u8?i=2560x1440_4778&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-20/66/40/6640533a5d153d17586b917ad7b15547.jpg", Король И Шут - последний концерт Нашествие (2013)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-4-425.rtbcdn.ru/hls-vod/2uqxY7CMx370FlmMHWPHjQ/1796492075/3588/0x5000c500fae004a0/844ba406e7234d218a4232fd38dc5579.mp4.m3u8?i=1280x720_4777&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
+https://river-4-479.rtbcdn.ru/hls-vod/qnKkhr932NeF1Cvix7nsLQ/1796584034/3588/0x5000c500fae004a0/844ba406e7234d218a4232fd38dc5579.mp4.m3u8?i=1280x720_4777&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-21/9e/74/9e74449911536ad6574f0c0c52eaeba8.jpg", Mylène Farmer Le film (2019)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-423.rtbcdn.ru/hls-vod/i8xU39jQjgQ79idHf-_20g/1796492075/3582/0x5000c500fae06e6c/9bacdcd284b143cb8f6770107fb041b8.mp4.m3u8?i=1920x1080_3858&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
+https://river-4-481.rtbcdn.ru/hls-vod/djFojY16qCnCg9-6WgDCgw/1796584035/3582/0x5000c500fae06e6c/9bacdcd284b143cb8f6770107fb041b8.mp4.m3u8?i=1920x1080_3858&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-22/0d/2c/0d2c84a6336ea1ef2e3e17cd661a39a2.jpg", Michael Jackson - Live In Bucharest (1992)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
-https://river-6-606.rtbcdn.ru/hls-vod/26W-Ir_rtfwhGPl-ZGcOcg/1796492077/2590/0x5000039ce8636595/d610988f44564d87b0a9aed70706f7d1.mp4.m3u8?i=1408x1080_3510&streams=v1a1
+https://river-6-606.rtbcdn.ru/hls-vod/EYqnsVWEH3IzxLuxUw4Sow/1796584039/2590/0x5000039ce8636595/d610988f44564d87b0a9aed70706f7d1.mp4.m3u8?i=1408x1080_3510&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-03/87/cd/87cd48c94cebb39e0d938da72d023944.jpg", АукцЫон - Концерт на Шаболовке (1993)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1
-https://river-4-481.rtbcdn.ru/hls-vod/LSjGQgoqp__5FU-6imtktA/1796492080/3546/0x5000c500faed38ef/1bcc949c83b744b4814e0bf4fa05dd79.mp4.m3u8?i=1920x1080_4260&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-479.rtbcdn.ru/hls-vod/c420-X9ibNQgFajg0fz06w/1796584039/3546/0x5000c500faed38ef/1bcc949c83b744b4814e0bf4fa05dd79.mp4.m3u8?i=1920x1080_4260&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-25/b9/aa/b9aa66106090d4234d33948caa49be7f.jpg", The Prodigy Full Concert Live at Pinkpop (2005)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
-https://river-4-480.rtbcdn.ru/hls-vod/W--yyYJBXWSXvNMs-Z-_ow/1796492081/3312/0x5000c500e9d374bb/ae2189106dc34b8199fdc8ee99058c50.mp4.m3u8?i=1920x1080_4099&streams=v1a1
+https://river-4-425.rtbcdn.ru/hls-vod/hO5nhj2bUB4JXRpJipji7Q/1796584040/3312/0x5000c500e9d374bb/ae2189106dc34b8199fdc8ee99058c50.mp4.m3u8?i=1920x1080_4099&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-06/94/61/9461848f6fc1c42af1bc74a8d81f93ae.jpg", Depeche Mode - VOLT Festival, Sopron, Hungary (2018)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-4-422.rtbcdn.ru/hls-vod/n1--KASBOBUomIavV-8h6g/1796492081/3484/0x5000c500fad89cb1/d5741d1c92e44d0cade659d09d325b39.mp4.m3u8?i=1920x1080_4183&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+https://river-4-422.rtbcdn.ru/hls-vod/w0cQzWLICW_uQpQ4NjrSXA/1796584045/3484/0x5000c500fad89cb1/d5741d1c92e44d0cade659d09d325b39.mp4.m3u8?i=1920x1080_4183&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-21/6b/b8/6bb8b8f3788c342516fd6c5c71205601.jpg", Depeche Mode - 101 Rose Bowl Concert (1988)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-480.rtbcdn.ru/hls-vod/xwRQYLGIXmr2zKChob_zvg/1796492084/3478/0x5000c500fadfd2cb/df8bd7209e2244349442869b98dea52a.mp4.m3u8?i=1920x1080_3119&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-478.rtbcdn.ru/hls-vod/qTaJ_UGXkKZlGss8JV3UVA/1796584047/3478/0x5000c500fadfd2cb/df8bd7209e2244349442869b98dea52a.mp4.m3u8?i=1920x1080_3119&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-31/37/8d/378d4bf85965a86686ca1c1094157f1d.jpg", Scorpions - MTV Unplugged: Live in Athens (2013)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
-https://river-4-472.rtbcdn.ru/hls-vod/-jIz-Qwtf3H4VrIFCg2BPQ/1796492085/2512/0x5000039ce832c19d/cf423900959042b6a71a8291904b2654.mp4.m3u8?i=3840x2160_9938&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0
+https://river-4-472.rtbcdn.ru/hls-vod/ZRPiD98c1Dw8h1SQ9nt8Rw/1796584047/2512/0x5000039ce832c19d/cf423900959042b6a71a8291904b2654.mp4.m3u8?i=3840x2160_9938&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-25/d0/d3/d0d3638137de7d560e513b9baf864fa4.jpg", Dua Lipa - Live From Mexico (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
-https://river-4-435.rtbcdn.ru/hls-vod/YVfctcMWA4cLI5EFoIATDg/1796492086/3590/0x5000c500faec9879/a506a4f72b2748ba99c9612f0f92cd01.mp4.m3u8?i=3840x2160_12193&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-478.rtbcdn.ru/hls-vod/6PyNUDLtFvlE3Iv8XjMTpw/1796584048/3590/0x5000c500faec9879/a506a4f72b2748ba99c9612f0f92cd01.mp4.m3u8?i=3840x2160_12193&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-03/75/fa/75fac04411bb8ad0b6bb3f9eb0403048.jpg", Eagles: Live At The Capital Centre (1977)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-4-456.rtbcdn.ru/hls-vod/HW6jozJ8O9uVOh3pBFj4Ow/1796492086/3492/0x5000c500fad9db7b/43cb0a3c8a1f418e963097c1bcf7351e.mp4.m3u8?i=1512x1080_2679&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+https://river-4-456.rtbcdn.ru/hls-vod/8bzii0Vp0scirW4H4H--Hg/1796584049/3492/0x5000c500fad9db7b/43cb0a3c8a1f418e963097c1bcf7351e.mp4.m3u8?i=1512x1080_2679&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-03/17/27/1727ee6906519446a8da7b81714f6439.jpg", Nirvana: Live At The Paramount (1991)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
-https://river-4-416.rtbcdn.ru/hls-vod/pKw0ng6ssg_BPnU25v-C9w/1796492087/3554/0x5000c500fad7be07/cfbb78a37cc14cd49b07875fdb09655a.mp4.m3u8?i=1920x1080_3333&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+https://river-4-440.rtbcdn.ru/hls-vod/lCag0p4aJ6szsNwjdh4rvA/1796584052/3554/0x5000c500fad7be07/cfbb78a37cc14cd49b07875fdb09655a.mp4.m3u8?i=1920x1080_3333&streams=v1a1
 #EXTINF:-1 group-title="Концерт+Клипы" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-21/e3/90/e3908378e35519e56d2dc34c9c82d41b.jpg", Nirvana - MTV Unplugged in New York (1993)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://river-4-427.rtbcdn.ru/hls-vod/egbRFiFlI-VB38WcDXdSGg/1796492089/3328/0x5000c500e9cf7741/6124b3eecd634eb8934c5f1afc1f5acc.mp4.m3u8?i=2840x2160_9519&streams=v1a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
+https://river-4-425.rtbcdn.ru/hls-vod/N7WbiS5j3_V3gH_A8mQUYg/1796584052/3328/0x5000c500e9cf7741/6124b3eecd634eb8934c5f1afc1f5acc.mp4.m3u8?i=2840x2160_9519&streams=v1a1
 
 
 
