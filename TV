@@ -753,10 +753,6 @@ https://fr-01.smotret-televizor.sbs/live/IQVufkg0D5tdOpEJ.m3u8
 https://fr-01.smotret-televizor.sbs/live/6NHvu4jEjKEUwVsZ.m3u8
 #EXTINF:-1 group-title="Antenna TV", Setanta Sports 2
 https://fr-01.smotret-televizor.sbs/live/V8q__taw0z-Txd1p.m3u8
-#EXTINF:-1 group-title="Antenna TV", Setanta Sports
-https://fr-01.smotret-televizor.sbs/live/oQS7Xwz5OB30EgdS.m3u8
-#EXTINF:-1 group-title="Antenna TV", Setanta Sports+
-https://fr-01.smotret-televizor.sbs/live/oWKLcA9Jh1E2pWT6.m3u8
 #EXTINF:-1 group-title="Antenna TV", Okko Эфир
 https://fr-01.smotret-televizor.sbs/live/RkH60GvcWLXsWPkI.m3u8
 #EXTINF:-1 group-title="Antenna TV", Окко.Спорт 2
@@ -4104,13 +4100,13 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_7/variant.m3u8
 #EXTINF:-1 group-title="Wink (VPN 🇷🇺)" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТНТ4
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
-#EXTINF:-1 group-title="Wink (VPN 🇷🇺)" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp},ТНТ4 (+2)
+#EXTINF:-1 group-title="Wink (VPN 🇷🇺)" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТНТ4 (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://s25617.cdn.ngenix.net/mdrm/CH_TNT4_2/variant.m3u8
-#EXTINF:-1 group-title="Wink (VPN 🇷🇺)" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp},ТНТ4 (+4)
+#EXTINF:-1 group-title="Wink (VPN 🇷🇺)" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТНТ4 (+4)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://s25617.cdn.ngenix.net/mdrm/CH_TNT4_4/variant.m3u8	
-#EXTINF:-1 group-title="Wink (VPN 🇷🇺)" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp},ТНТ4 (+7)
+#EXTINF:-1 group-title="Wink (VPN 🇷🇺)" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТНТ4 (+7)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://s25617.cdn.ngenix.net/mdrm/CH_TNT4_7/variant.m3u8
 #EXTINF:-1 group-title="Wink (VPN 🇷🇺)" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2x2
