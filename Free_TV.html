@@ -64,7 +64,6 @@
     button:disabled { opacity: 0.38; cursor: default; background: var(--bg); border-color: var(--border); }
     .icon-btn { width: 34px; padding: 0; font-weight: 700; flex-shrink: 0; }
 
-    /* Кнопка "Избранное" в шапке */
     .fav-toggle-btn {
       position: relative;
       background: var(--surface-2);
@@ -240,7 +239,8 @@
   const FAV_FILTER_KEY = 'denismf_iptv_fav_filter_v1';
   const STATUS_AUTOHIDE_MS = 4000;
 
-  const HIDDEN_NAME_PARTS = ['denismf.github.io/iptv'];
+  // Убираем эмодзи и спецсимволы для надежного поиска
+  const HIDDEN_NAME_PARTS = ['denismf', 'github.io/iptv', 'denismf.github.io'];
 
   const REPLACEMENT_CHANNEL = {
     name: 'Заставка',
@@ -348,9 +348,14 @@
   }
 
   function isHiddenChannel(ch) {
-    const name = (ch.name || '').toLowerCase();
-    const group = (ch.group || '').toLowerCase();
+    const clean = (str) => (str || '')
+      .toLowerCase()
+      .replace(/[^\w\sа-яё./:-]/gi, ''); // удаляем эмодзи и спецсимволы
+
+    const name = clean(ch.name);
+    const group = clean(ch.group);
     const url = (ch.url || '').toLowerCase();
+
     return HIDDEN_NAME_PARTS.some(part => {
       const p = part.toLowerCase();
       return name.includes(p) || group.includes(p) || url.includes(p);
