@@ -239,8 +239,8 @@
   const FAV_FILTER_KEY = 'denismf_iptv_fav_filter_v1';
   const STATUS_AUTOHIDE_MS = 4000;
 
-  // Убираем эмодзи и спецсимволы для надежного поиска
-  const HIDDEN_NAME_PARTS = ['denismf', 'github.io/iptv', 'denismf.github.io'];
+  // Фильтрация отключена — канал 👉denismf🟢github.io/iptv/ снова отображается
+  const HIDDEN_NAME_PARTS = [];
 
   const REPLACEMENT_CHANNEL = {
     name: 'Заставка',
@@ -348,9 +348,11 @@
   }
 
   function isHiddenChannel(ch) {
+    if (!HIDDEN_NAME_PARTS.length) return false;
+
     const clean = (str) => (str || '')
       .toLowerCase()
-      .replace(/[^\w\sа-яё./:-]/gi, ''); // удаляем эмодзи и спецсимволы
+      .replace(/[^\w\sа-яё./:-]/gi, '');
 
     const name = clean(ch.name);
     const group = clean(ch.group);
