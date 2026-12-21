@@ -110,7 +110,8 @@ https://jmp2.uk/stvp-USBA3400003IP
 https://jmp2.uk/stvp-KRBB500039Y5
 #EXTINF:-1 group-title="TEST ⓵" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_FARATAR_UHD.png/960px-IRIB_FARATAR_UHD.png" ,IRIB UHD
 https://ncdn.telewebion.ir/faratar/live/2160p/index.m3u8
-
+#EXTINF:-1 group-title="TEST ⓵" ,Home 4K
+http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
 
 
 
@@ -1571,6 +1572,52 @@ https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/tracks-v1a1/mono.t
 #EXTINF:-1 group-title="С сайтов (VPN)" ,ГИС Самара
 https://tv.samaragis.ru/new/new/tracks-v1a1/0/stream.m3u8
 
+
+
+#EXTINF:-1 group-title="ISATEL (VPN)",Охота и рыбалка
+http://185.121.1.163:8083/OhotaRybalka/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",Авто 24
+http://185.121.1.163:8083/Avto24/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",Дом Кино
+http://185.121.1.163:8083/DomKino/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",Кинеко
+http://185.121.1.163:8083/Kineko/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",Кинохит
+http://185.121.1.163:8083/Kinohit/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",Киноман
+http://185.121.1.163:8083/Kinoman/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",Киноужас
+http://185.121.1.163:8083/Kinouzhas/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",Киномикс
+http://185.121.1.163:8083/Kinomiks/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",Кинопремьера
+http://185.121.1.163:8083/Kinopremyera/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",Киносемья
+http://185.121.1.163:8083/Kinosemya/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",Мужское кино
+http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",Наше новое кино
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",Kinoteatr
+http://185.121.1.163:8083/Kinoteatr/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",Кино ТВ
+http://185.121.1.163:8083/KinoTV/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",Мосфильм. Золотая коллекция
+http://185.121.1.163:8083/Mosfilm/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",TV1000
+http://185.121.1.163:8083/TV1000/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",TV1000 Русское кино
+http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",Navo
+http://185.121.1.163:8083/Navo/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",RU.TV
+http://185.121.1.163:8083/RuTV/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",МузТВ
+http://185.121.1.163:8083/MUZTV/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",Safina
+http://185.121.1.163:8083/Safina/index.m3u8
+#EXTINF:-1 group-title="ISATEL (VPN)",ТНТ Music
+http://185.121.1.163:8083/THTMusic/index.m3u8
 
 
 
