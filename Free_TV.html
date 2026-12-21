@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="referrer" content="no-referrer">
   <title>IPTV Плеер • Panda Free TV</title>
   <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
   <script src="https://cdn.jsdelivr.net/npm/mpegts.js@latest/dist/mpegts.min.js"></script>
@@ -93,10 +94,6 @@
       font-weight: 700;
       line-height: 1;
     }
-    .fav-toggle-btn.active .fav-count {
-      background: var(--gold);
-      color: #111827;
-    }
 
     .main { display: flex; flex: 1; min-height: 0; overflow: hidden; }
     .sidebar {
@@ -126,16 +123,71 @@
       font-size: 0.72rem; color: var(--text-muted); white-space: nowrap;
       overflow: hidden; text-overflow: ellipsis; margin-top: 2px;
     }
+    .catchup-pill {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 0 5px;
+      border-radius: 4px;
+      font-size: 0.65rem;
+      color: #fde68a;
+      background: rgba(245, 158, 11, 0.16);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      vertical-align: middle;
+    }
     .fav-btn {
       background: transparent; border: none; color: #64748b;
       font-size: 1.05rem; padding: 4px; min-height: 28px; flex-shrink: 0;
     }
     .fav-btn.active { color: var(--gold); }
+
     .player-area {
       flex: 1; display: flex; flex-direction: column; background: #000;
       position: relative; min-width: 0; min-height: 0;
     }
+    .video-stage {
+      flex: 1; min-height: 0; position: relative; display: flex; background: #000;
+    }
     video { width: 100%; height: 100%; object-fit: contain; background: #000; }
+
+    .catchup-bar {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      padding: 7px 10px;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      font-size: 0.78rem;
+      flex-shrink: 0;
+    }
+    .catchup-bar.open { display: flex; }
+    .catchup-bar button {
+      min-height: 28px;
+      padding: 3px 7px;
+      font-size: 0.74rem;
+    }
+    .catchup-bar button.is-hidden { display: none; }
+    .catchup-bar button.active {
+      background: rgba(245, 158, 11, 0.22);
+      border-color: var(--gold);
+      color: #fde68a;
+    }
+    .catchup-slider {
+      flex: 1;
+      min-width: 120px;
+      min-height: 24px;
+      padding: 0;
+      accent-color: var(--gold);
+      background: transparent;
+      border: none;
+    }
+    .catchup-label {
+      color: var(--text-muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.73rem;
+      white-space: nowrap;
+    }
+
     .status-bar {
       position: absolute; top: 8px; left: 8px; right: 8px;
       background: rgba(11, 17, 32, 0.85);
@@ -181,11 +233,14 @@
       .header-filters input { flex: 1.2; min-width: 0; font-size: 0.8rem; padding: 5px 8px; min-height: 30px; }
       .header-filters .icon-btn { width: 30px; min-height: 30px; }
       .main { flex-direction: column; }
-      .player-area { width: 100%; height: 32vh; min-height: 185px; max-height: 260px; flex: none; }
+      .player-area { width: 100%; height: auto; min-height: 205px; max-height: 40vh; flex: none; }
+      .video-stage { min-height: 155px; }
       .status-bar { font-size: 0.75rem; padding: 4px 8px; top: 6px; left: 6px; right: 6px; }
       .sidebar { width: 100%; flex: 1; min-height: 0; border-right: none; }
       .channel-item { padding: 8px 10px; }
       .channel-logo { width: 30px; height: 30px; }
+      .catchup-bar { padding: 6px 8px; font-size: 0.72rem; }
+      .catchup-bar button { min-height: 26px; padding: 2px 6px; font-size: 0.7rem; }
     }
   </style>
 </head>
@@ -211,8 +266,21 @@
 
 <div class="main">
   <div class="player-area" id="playerArea">
-    <div class="status-bar" id="statusBar">Загрузка плейлиста...</div>
-    <video id="video" controls autoplay playsinline referrerpolicy="no-referrer"></video>
+    <div class="video-stage">
+      <div class="status-bar" id="statusBar">Загрузка плейлиста...</div>
+      <video id="video" controls autoplay playsinline referrerpolicy="no-referrer"></video>
+    </div>
+    <div class="catchup-bar" id="catchupBar" aria-label="Таймлайн архива">
+      <button type="button" id="catchupLiveBtn" class="active" title="Вернуться в прямой эфир">Эфир</button>
+      <button type="button" data-catchup-step="-900">-15м</button>
+      <button type="button" data-catchup-step="-3600">-1ч</button>
+      <button type="button" data-catchup-step="-10800">-3ч</button>
+      <button type="button" data-catchup-step="-86400">-1д</button>
+      <button type="button" data-catchup-step="-172800">-2д</button>
+      <button type="button" data-catchup-step="-259200">-3д</button>
+      <input type="range" id="catchupSlider" class="catchup-slider" min="0" max="259200" step="60" value="0" aria-label="Глубина архива в секундах">
+      <span class="catchup-label" id="catchupLabel">LIVE</span>
+    </div>
   </div>
   <div class="sidebar" id="channelList"></div>
 </div>
@@ -238,8 +306,8 @@
   const FAVORITES_KEY = 'denismf_iptv_favorites_v1';
   const FAV_FILTER_KEY = 'denismf_iptv_fav_filter_v1';
   const STATUS_AUTOHIDE_MS = 4000;
+  const CATCHUP_ARCHIVE_GROUP = '__CATCHUP__';
 
-  // Фильтрация отключена — канал 👉denismf🟢github.io/iptv/ снова отображается
   const HIDDEN_NAME_PARTS = [];
 
   const REPLACEMENT_CHANNEL = {
@@ -261,6 +329,7 @@
   let tsPlayer = null;
   let shakaPlayer = null;
   let currentChannel = null;
+  let currentCatchupOffsetSec = 0;
   let statusTimer = null;
 
   const video = document.getElementById('video');
@@ -275,6 +344,10 @@
   const legalBtn = document.getElementById('legalBtn');
   const legalModal = document.getElementById('legalModal');
   const closeLegalBtn = document.getElementById('closeLegalBtn');
+  const catchupBar = document.getElementById('catchupBar');
+  const catchupLiveBtn = document.getElementById('catchupLiveBtn');
+  const catchupSlider = document.getElementById('catchupSlider');
+  const catchupLabel = document.getElementById('catchupLabel');
 
   function showStatus(text, autoHide = true) {
     if (statusTimer) { clearTimeout(statusTimer); statusTimer = null; }
@@ -374,6 +447,97 @@
     return [...map.values()].filter(items => items.length > 1);
   }
 
+  // ===== Архив (catchup) =====
+
+  const hasCatchup = (ch) => Boolean(ch && (ch.catchup || ch.catchupSource));
+
+  function formatCatchupOffset(offsetSec) {
+    if (!offsetSec || offsetSec <= 0) return 'LIVE';
+    const timeStr = new Date(Date.now() - offsetSec * 1000).toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
+    const days = Math.floor(offsetSec / 86400);
+    const remHours = Math.floor((offsetSec % 86400) / 3600);
+    if (days >= 1) return `-${days}д${remHours ? ` ${remHours}ч` : ''} (${timeStr})`;
+    const mins = Math.round(offsetSec / 60);
+    if (mins < 60) return `-${mins}м (${timeStr})`;
+    const hrs = Math.floor(mins / 60);
+    const remMins = mins % 60;
+    return `-${hrs}ч${remMins ? ` ${remMins}м` : ''} (${timeStr})`;
+  }
+
+  function buildCatchupUrl(channel, offsetSec) {
+    const baseUrl = (channel && channel.url ? channel.url : '').trim();
+    if (!baseUrl || !offsetSec || offsetSec <= 0) return baseUrl;
+    const mode = (channel.catchup || 'append').toLowerCase();
+    const source = (channel.catchupSource || '').trim();
+    const nowSec = Math.floor(Date.now() / 1000);
+    const startSec = nowSec - offsetSec;
+    const isoStart = new Date(startSec * 1000).toISOString();
+    const isoEnd = new Date(nowSec * 1000).toISOString();
+
+    const applyTokens = (tpl) => tpl
+      .replace(/\$\{offset\}|\{offset\}/gi, String(offsetSec))
+      .replace(/\$\{timestamp\}|\$\{utc\}|\{utc\}/gi, String(startSec))
+      .replace(/\$\{start\}|\{start\}/gi, String(startSec))
+      .replace(/\$\{end\}|\{end\}/gi, String(nowSec))
+      .replace(/\$\{lutc\}|\{lutc\}/gi, String(startSec))
+      .replace(/\$\{iso_start\}|\{iso_start\}/gi, encodeURIComponent(isoStart))
+      .replace(/\$\{iso_end\}|\{iso_end\}/gi, encodeURIComponent(isoEnd));
+
+    if (source) {
+      const expanded = applyTokens(source);
+      if (/^https?:\/\//i.test(expanded)) return expanded;
+      if (mode === 'append' || expanded.startsWith('?') || expanded.startsWith('&')) {
+        const sep = baseUrl.includes('?') ? (expanded.startsWith('?') ? '&' : '') : (expanded.startsWith('&') ? '?' : '');
+        const normalized = expanded.startsWith('?') && baseUrl.includes('?') ? '&' + expanded.slice(1) : expanded;
+        return `${baseUrl}${sep}${normalized}`;
+      }
+      return `${baseUrl.replace(/\/+$/, '')}/${expanded.replace(/^\/+/, '')}`;
+    }
+
+    const sep = baseUrl.includes('?') ? '&' : '?';
+    if (mode === 'shift') return `${baseUrl}${sep}shift=${offsetSec}`;
+    if (mode === 'flussonic') return `${baseUrl.replace(/\/index\.m3u8.*$/i, '')}/archive-${startSec}-${offsetSec}.m3u8`;
+    return `${baseUrl}${sep}utc=${startSec}&lutc=${nowSec}`;
+  }
+
+  function syncCatchupBar() {
+    const enabled = hasCatchup(currentChannel);
+    catchupBar.classList.toggle('open', enabled);
+    if (!enabled) return;
+    const days = Math.max(1, Math.min(14, parseInt(currentChannel.catchupDays, 10) || 3));
+    const maxSec = days * 86400;
+    catchupSlider.max = String(maxSec);
+    const clamped = Math.max(0, Math.min(maxSec, currentCatchupOffsetSec));
+    catchupSlider.value = String(clamped);
+    catchupLiveBtn.classList.toggle('active', clamped === 0);
+    catchupLabel.textContent = formatCatchupOffset(clamped);
+    catchupBar.querySelectorAll('[data-catchup-step]').forEach(btn => {
+      const stepSec = Math.abs(Number(btn.dataset.catchupStep) || 0);
+      btn.classList.toggle('is-hidden', stepSec > maxSec);
+    });
+  }
+
+  function seekCatchupOffset(offsetSec) {
+    if (!currentChannel || !hasCatchup(currentChannel)) return;
+    const maxSec = Number(catchupSlider.max) || 259200;
+    currentCatchupOffsetSec = Math.max(0, Math.min(maxSec, Math.round(offsetSec)));
+    syncCatchupBar();
+    playChannel(currentChannel, null, { catchupOffsetSec: currentCatchupOffsetSec });
+  }
+
+  catchupLiveBtn.addEventListener('click', () => seekCatchupOffset(0));
+  catchupBar.querySelectorAll('[data-catchup-step]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const stepSec = Math.abs(Number(btn.dataset.catchupStep) || 0);
+      seekCatchupOffset(currentCatchupOffsetSec + stepSec);
+    });
+  });
+  catchupSlider.addEventListener('change', () => {
+    seekCatchupOffset(Number(catchupSlider.value) || 0);
+  });
+
+  // ===== Категории и список каналов =====
+
   function getGroupsFromChannels() {
     const seen = new Set();
     const groups = [];
@@ -410,6 +574,11 @@
     }
   }
 
+  function extractAttr(line, attrName) {
+    const m = line.match(new RegExp(`${attrName}="([^"]*)"`, 'i'));
+    return m ? m[1].trim() : '';
+  }
+
   function parseM3U(data) {
     const lines = data.split(/\r?\n/);
     const parsed = [];
@@ -423,8 +592,8 @@
         const idMatch = line.match(/tvg-id="([^"]*)"/i);
         const logoMatch = line.match(/tvg-logo="([^"]*)"/i);
         const groupMatch = line.match(/group-title="([^"]*)"/i);
-        const nameParts = line.split(',');
-        const name = nameParts[nameParts.length - 1].trim();
+        const commaIdx = line.indexOf(',');
+        const name = commaIdx >= 0 ? line.slice(commaIdx + 1).trim() : '';
         const tvgId = idMatch ? idMatch[1].trim() : '';
         const explicitLogo = logoMatch ? logoMatch[1].trim() : '';
         const group = groupMatch && groupMatch[1] ? groupMatch[1].trim() : 'Общие';
@@ -433,7 +602,10 @@
           name: name || 'Без названия',
           tvgId,
           logo: buildPiconUrl(tvgId, explicitLogo),
-          group
+          group,
+          catchup: extractAttr(line, 'catchup'),
+          catchupDays: extractAttr(line, 'catchup-days'),
+          catchupSource: extractAttr(line, 'catchup-source')
         };
       } else if (!line.startsWith('#')) {
         current.rawUrl = line;
@@ -448,7 +620,7 @@
 
     const exists = parsed.some(c => c.rawUrl === REPLACEMENT_CHANNEL.rawUrl || c.url === REPLACEMENT_CHANNEL.url);
     if (!exists) {
-      parsed.push({ ...REPLACEMENT_CHANNEL });
+      parsed.push({ ...REPLACEMENT_CHANNEL, catchup: '', catchupDays: '', catchupSource: '' });
     }
 
     channels = parsed;
@@ -472,9 +644,70 @@
       opt.textContent = g;
       groupFilter.appendChild(opt);
     });
+
+    const archiveCount = channels.filter(hasCatchup).length;
+    if (archiveCount > 0) {
+      const archOpt = document.createElement('option');
+      archOpt.value = CATCHUP_ARCHIVE_GROUP;
+      archOpt.textContent = `⏪ Архивы (${archiveCount})`;
+      groupFilter.appendChild(archOpt);
+    }
+
     if ([...groupFilter.options].some(o => o.value === prevVal)) {
       groupFilter.value = prevVal;
+    } else if (prevVal === '__FAV__' || prevVal === CATCHUP_ARCHIVE_GROUP) {
+      groupFilter.value = '';
     }
+  }
+
+  function createChannelElement(ch) {
+    const isFav = favorites.has(ch.url);
+    const el = document.createElement('div');
+    el.className = 'channel-item';
+    if (currentChannel && currentChannel.url === ch.url) el.classList.add('active');
+
+    if (ch.logo) {
+      const logoImg = document.createElement('img');
+      logoImg.className = 'channel-logo';
+      logoImg.src = ch.logo;
+      logoImg.loading = 'lazy';
+      logoImg.alt = '';
+      logoImg.addEventListener('error', () => { logoImg.style.display = 'none'; });
+      el.appendChild(logoImg);
+    }
+
+    const infoEl = document.createElement('div');
+    infoEl.className = 'channel-info';
+
+    const nameEl = document.createElement('div');
+    nameEl.className = 'channel-name';
+    nameEl.textContent = ch.name;
+    if (hasCatchup(ch)) {
+      const pill = document.createElement('span');
+      pill.className = 'catchup-pill';
+      pill.textContent = `архив${ch.catchupDays ? ` ${ch.catchupDays}д` : ''}`;
+      nameEl.appendChild(pill);
+    }
+
+    const groupEl = document.createElement('div');
+    groupEl.className = 'channel-group';
+    groupEl.textContent = ch.group;
+
+    infoEl.appendChild(nameEl);
+    infoEl.appendChild(groupEl);
+
+    const favBtn = document.createElement('button');
+    favBtn.type = 'button';
+    favBtn.className = `fav-btn ${isFav ? 'active' : ''}`;
+    favBtn.title = isFav ? 'Убрать из избранного' : 'В избранное';
+    favBtn.setAttribute('aria-label', 'Избранное');
+    favBtn.textContent = isFav ? '★' : '☆';
+    favBtn.addEventListener('click', (e) => toggleFavorite(ch.url, e));
+
+    el.appendChild(infoEl);
+    el.appendChild(favBtn);
+    el.addEventListener('click', () => playChannel(ch, el));
+    return el;
   }
 
   function renderChannels() {
@@ -489,7 +722,9 @@
       const matchesName = !query || ch.name.toLowerCase().includes(query);
       const matchesGroup =
         !selectedGroup ||
-        (selectedGroup === '__FAV__' ? isFav : ch.group === selectedGroup);
+        (selectedGroup === '__FAV__' ? isFav
+          : selectedGroup === CATCHUP_ARCHIVE_GROUP ? hasCatchup(ch)
+          : ch.group === selectedGroup);
       return matchesName && matchesGroup;
     });
 
@@ -500,6 +735,8 @@
         empty.textContent = favorites.size === 0
           ? 'В избранном пока пусто. Нажмите ★ у любого канала — он появится здесь.'
           : 'В избранном нет каналов, подходящих под фильтр.';
+      } else if (selectedGroup === CATCHUP_ARCHIVE_GROUP) {
+        empty.textContent = 'Каналов с поддержкой архива не найдено.';
       } else {
         empty.textContent = 'Каналы не найдены.';
       }
@@ -507,25 +744,7 @@
       return;
     }
 
-    visibleChannels.forEach(ch => {
-      const isFav = favorites.has(ch.url);
-      const el = document.createElement('div');
-      el.className = 'channel-item';
-      if (currentChannel && currentChannel.url === ch.url) el.classList.add('active');
-
-      el.innerHTML = `
-        ${ch.logo ? `<img class="channel-logo" src="${ch.logo}" loading="lazy" onerror="this.style.display='none'">` : ''}
-        <div class="channel-info">
-          <div class="channel-name">${ch.name}</div>
-          <div class="channel-group">${ch.group}</div>
-        </div>
-        <button type="button" class="fav-btn ${isFav ? 'active' : ''}" title="${isFav ? 'Убрать из избранного' : 'В избранное'}" aria-label="Избранное">${isFav ? '★' : '☆'}</button>
-      `;
-
-      el.querySelector('.fav-btn').addEventListener('click', (e) => toggleFavorite(ch.url, e));
-      el.addEventListener('click', () => playChannel(ch, el));
-      channelList.appendChild(el);
-    });
+    visibleChannels.forEach(ch => channelList.appendChild(createChannelElement(ch)));
   }
 
   async function destroyPlayers() {
@@ -541,7 +760,7 @@
   }
 
   async function playChannel(channel, element = null, options = {}) {
-    const { autoStartMuted = false } = options;
+    const { autoStartMuted = false, catchupOffsetSec = 0 } = options;
     currentChannel = channel;
 
     document.querySelectorAll('.channel-item').forEach(i => i.classList.remove('active'));
@@ -556,12 +775,18 @@
       }
     }
 
-    const streamUrl = normalizeUrl(channel.url, channel.noHttps);
-    channel.url = streamUrl;
+    currentCatchupOffsetSec = hasCatchup(channel) ? Math.max(0, catchupOffsetSec) : 0;
+    syncCatchupBar();
+
+    const liveUrl = normalizeUrl(channel.url, channel.noHttps);
+    channel.url = liveUrl;
+    const streamUrl = currentCatchupOffsetSec > 0
+      ? buildCatchupUrl(channel, currentCatchupOffsetSec)
+      : liveUrl;
 
     await destroyPlayers();
     video.muted = Boolean(autoStartMuted);
-    showStatus(`▶ ${channel.name}`);
+    showStatus(`▶ ${channel.name}${currentCatchupOffsetSec > 0 ? ` • архив ${formatCatchupOffset(currentCatchupOffsetSec)}` : ''}`);
 
     const tryPlayWithFallback = async (label) => {
       try {
