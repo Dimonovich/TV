@@ -30,6 +30,14 @@ https://183.giatvcdn.com/giatv/giatv-tvzovlivestream/tvzovlivestream/playlist.m3
 https://183.giatvcdn.com/giatv/giatv-tvzovBlackstream/tvzovBlackstream/playlist.m3u8
 #EXTINF:-1 group-title="TEST ⓵" tvg-logo="https://i.postimg.cc/SRzrR8Pt/1.png", ЗОВ ТВ RED
 https://183.giatvcdn.com/giatv/giatv-tvzov%20RED/tvzov%20RED/playlist.m3u8
+#EXTINF:-1 group-title="TEST ⓵",Феникс+Кино
+http://88.218.242.237:8001/feniks_plus_kino_HD
+#EXTINF:-1 group-title="TEST ⓵",Vesna
+http://88.218.242.237:8001/Romance_HD
+#EXTINF:-1 group-title="TEST ⓵",Scream HD
+http://88.218.242.237:8001/Scream_HD
+#EXTINF:-1 group-title="TEST ⓵",Detective Jam HD
+http://88.218.242.237:8001/DetectiveJam_HD
 #EXTINF:-1 group-title="TEST ⓵" tvg-logo="https://i.postimg.cc/0N8cnz6S/i.jpg" , CyberTV
 https://183.giatvcdn.com/ssh101/ssh101/cybertv/playlist.m3u8
 #EXTINF:-1 group-title="TEST ⓵" tvg-logo="https://i.postimg.cc/rmwZVDMW/1.png", VB Российские сериалы
