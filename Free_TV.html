@@ -5,914 +5,1363 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <meta name="referrer" content="no-referrer">
   <title>IPTV Плеер • Panda Free TV</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%231e3a8a'/%3E%3Cstop offset='100%25' stop-color='%230b1120'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Crect x='3' y='3' width='58' height='58' rx='13' fill='none' stroke='%233b82f6' stroke-opacity='0.65' stroke-width='2'/%3E%3Cpath d='M25 20.5 45.5 32 25 43.5z' fill='%23f8fafc'/%3E%3Cpath d='M48 15a22 22 0 0 1 0 34' fill='none' stroke='%2360a5fa' stroke-width='3.5' stroke-linecap='round' opacity='0.85'/%3E%3C/svg%3E">
   <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
   <script src="https://cdn.jsdelivr.net/npm/mpegts.js@latest/dist/mpegts.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/shaka-player@4/dist/shaka-player.compiled.js"></script>
   <style>
     :root {
-      --bg: #0b1120;
-      --surface: #162033;
-      --surface-2: #1e2d47;
-      --surface-hover: #293b5c;
-      --accent: #3b82f6;
-      --gold: #f59e0b;
-      --text: #f8fafc;
-      --text-muted: #94a3b8;
-      --border: #2c3e5e;
+      --bg: #0b1120; --surface: #162033; --surface-2: #1e2d47;
+      --surface-hover: #293b5c; --accent: #3b82f6; --gold: #f59e0b;
+      --text: #f8fafc; --text-muted: #94a3b8; --border: #2c3e5e;
+      --ctrl-h: 32px;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-    html, body {
-      height: 100%;
-      width: 100%;
-      overflow: hidden;
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    }
+    html, body { height: 100%; width: 100%; overflow: hidden; background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     body { display: flex; flex-direction: column; }
-    header {
-      background: var(--surface);
-      padding: 8px 12px;
-      display: flex;
-      gap: 8px;
-      align-items: center;
-      border-bottom: 1px solid var(--border);
-      flex-shrink: 0;
-      flex-wrap: wrap;
-    }
-    .brand { display: flex; align-items: center; gap: 7px; margin-right: auto; }
-    .brand h1 { font-size: 1.05rem; font-weight: 700; white-space: nowrap; }
-    .brand-badge {
-      font-size: 0.7rem; font-weight: 600; color: #93c5fd;
-      background: rgba(59, 130, 246, 0.16);
-      border: 1px solid rgba(59, 130, 246, 0.35);
-      padding: 1px 6px; border-radius: 999px;
-    }
-    .header-actions { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
-    .header-filters { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
-    input, select, button {
-      background: var(--bg); color: var(--text); border: 1px solid var(--border);
-      padding: 6px 9px; border-radius: 7px; font-size: 0.85rem; outline: none; min-height: 34px;
-    }
+    .ico { width: 15px; height: 15px; display: inline-block; flex-shrink: 0; }
+
+    header { background: var(--surface); padding: 7px 10px; display: flex; gap: 6px; align-items: center;
+      border-bottom: 1px solid var(--border); flex-shrink: 0; flex-wrap: wrap; position: relative; }
+    .brand { display: flex; align-items: center; gap: 6px; margin-right: auto; flex-wrap: wrap; min-width: 0; }
+    .brand h1 { font-size: 1rem; font-weight: 700; white-space: nowrap; }
+    .brand-badge { font-size: .7rem; font-weight: 600; min-height: 22px; color: #93c5fd;
+      background: rgba(59,130,246,.16); border: 1px solid rgba(59,130,246,.35); padding: 1px 8px;
+      border-radius: 999px; white-space: nowrap; cursor: pointer; }
+    .top-utility-actions { display: flex; gap: 5px; align-items: center; flex-shrink: 0; }
+    body:not(.playlist-bar-enabled) .header-actions { display: none; }
+    .stream-actions-group { display: contents; }
+
+    .header-actions { display: flex; gap: 5px; align-items: center; flex-wrap: wrap; position: relative; }
+    .header-filters { display: flex; gap: 5px; align-items: center; flex-wrap: wrap; position: relative; }
+    input, select, button { background: var(--bg); color: var(--text); border: 1px solid var(--border);
+      padding: 5px 8px; border-radius: 7px; font-size: .84rem; outline: none; min-height: var(--ctrl-h); }
     input:focus, select:focus { border-color: var(--accent); }
-    button {
-      cursor: pointer; background: var(--surface-2);
-      transition: background 0.14s, border-color 0.14s;
-      display: inline-flex; align-items: center; justify-content: center;
-      gap: 4px; white-space: nowrap;
+    button { cursor: pointer; background: var(--surface-2); transition: background .14s, border-color .14s;
+      display: inline-flex; align-items: center; justify-content: center; gap: 4px; white-space: nowrap; }
+    button.sort-active { background: rgba(59,130,246,.24); border-color: var(--accent); color: #bfdbfe; }
+    button:focus:not(:focus-visible) { background: var(--surface-2); border-color: var(--border); }
+    button.sort-active:focus:not(:focus-visible) { background: rgba(59,130,246,.24); border-color: var(--accent); }
+    button:disabled { opacity: .38; cursor: default; background: var(--bg); border-color: var(--border); }
+    @media (hover: hover) {
+      button:hover:not(:disabled) { background: var(--accent); border-color: var(--accent); }
+      .brand-badge:hover { background: rgba(59,130,246,.28); border-color: var(--accent); color: #dbeafe; }
+      .playlist-option:hover { background: var(--surface-hover); border-color: var(--border); }
+      .extra-toggle-btn:hover { background: var(--surface-hover); color: var(--text); border-color: var(--accent); }
+      .channel-item:hover { background: var(--surface-hover); }
     }
-    button:hover:not(:disabled) { background: var(--accent); border-color: var(--accent); }
-    button:disabled { opacity: 0.38; cursor: default; background: var(--bg); border-color: var(--border); }
-    .icon-btn { width: 34px; padding: 0; font-weight: 700; flex-shrink: 0; }
+    .icon-btn { width: var(--ctrl-h); min-width: var(--ctrl-h); height: var(--ctrl-h); padding: 0; font-weight: 700; flex-shrink: 0; }
 
-    .fav-toggle-btn {
-      position: relative;
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 0 10px;
-      min-height: 34px;
-      font-weight: 600;
-      font-size: 0.82rem;
-    }
-    .fav-toggle-btn.active {
-      background: rgba(245, 158, 11, 0.18);
-      border-color: var(--gold);
-      color: var(--gold);
-    }
-    .fav-toggle-btn .fav-count {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-width: 18px;
-      height: 18px;
-      padding: 0 4px;
-      border-radius: 999px;
-      background: var(--gold);
-      color: #111827;
-      font-size: 0.68rem;
-      font-weight: 700;
-      line-height: 1;
-    }
+    .playlist-menu { position: fixed; top: 54px; left: 12px; width: 368px; max-width: calc(100vw - 24px);
+      max-height: calc(100vh - 72px); overflow-y: auto; background: var(--surface); border: 1px solid #475569;
+      border-radius: 10px; padding: 6px; display: none; flex-direction: column; gap: 3px; z-index: 900;
+      box-shadow: 0 12px 30px rgba(2,6,23,.75); }
+    .playlist-menu.open { display: flex; }
+    .playlist-option { width: 100%; justify-content: flex-start; text-align: left; background: transparent;
+      border: 1px solid transparent; padding: 7px 9px; min-height: 34px; font-size: .82rem; border-radius: 7px;
+      white-space: normal; line-height: 1.3; word-break: break-word; display: flex; flex-direction: column;
+      align-items: flex-start; gap: 2px; }
+    .playlist-option small { color: var(--text-muted); font-size: .69rem; font-weight: 400;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; word-break: break-all; }
+    .playlist-option.active { background: rgba(59,130,246,.22); border-color: rgba(59,130,246,.5);
+      color: #bfdbfe; font-weight: 600; }
+    .playlist-option.active small { color: #93c5fd; }
+    .menu-heading { color: var(--text-muted); font-size: .75rem; padding: 5px 9px 3px; text-transform: uppercase;
+      letter-spacing: .04em; }
+    .custom-section { display: flex; flex-direction: column; gap: 5px; padding: 6px 4px; border-top: 1px solid var(--border); margin-top: 4px; }
+    .custom-info { font-size: .73rem; color: var(--text-muted); line-height: 1.35; word-break: break-all; }
+    .custom-url-box { display: flex; gap: 5px; align-items: center; }
+    .custom-url-box input { flex: 1; min-width: 0; font-size: .8rem; padding: 5px 8px; min-height: 32px; }
+    .custom-url-box button { padding: 5px 9px; min-height: 32px; font-size: .8rem; flex-shrink: 0; }
+    .extra-toggle-btn { width: 34px; min-width: 34px; padding: 0; font-size: .82rem; color: var(--text-muted); background: var(--bg); }
+    .extra-playlists { display: none; flex-direction: column; gap: 3px; margin-top: 4px; padding-top: 4px;
+      border-top: 1px dashed rgba(148,163,184,.22); }
+    .extra-playlists.open { display: flex; }
 
+    .playlist-main-btn { min-width: 122px; justify-content: flex-start; font-weight: 650; }
     .main { display: flex; flex: 1; min-height: 0; overflow: hidden; }
-    .sidebar {
-      width: 350px; background: var(--surface); border-right: 1px solid var(--border);
-      overflow-y: auto; -webkit-overflow-scrolling: touch;
-      display: flex; flex-direction: column; flex-shrink: 0;
-    }
-    .channel-item {
-      display: flex; align-items: center; gap: 10px; padding: 9px 12px;
-      cursor: pointer; border-bottom: 1px solid rgba(255,255,255,0.04);
-    }
-    .channel-item:hover { background: var(--surface-hover); }
-    .channel-item.active {
-      background: linear-gradient(90deg, rgba(59,130,246,0.32), rgba(59,130,246,0.14));
-      border-left: 3px solid var(--accent); padding-left: 9px;
-    }
-    .channel-logo {
-      width: 34px; height: 34px; object-fit: contain;
-      background: var(--bg); border-radius: 6px; padding: 2px; flex-shrink: 0;
-    }
+    .sidebar { width: 350px; background: var(--surface); border-right: 1px solid var(--border);
+      overflow-y: auto; -webkit-overflow-scrolling: touch; display: flex; flex-direction: column; flex-shrink: 0; }
+    .channel-item { display: flex; align-items: center; gap: 9px; padding: 8px 11px; cursor: pointer;
+      border-bottom: 1px solid rgba(255,255,255,.04); }
+    body.compact-list .channel-item, .channel-item.compact { padding-top: 4px; padding-bottom: 4px; gap: 8px; }
+    body.compact-list .channel-logo, .channel-item.compact .channel-logo { width: 26px; height: 26px; }
+    body.hide-channel-logos .channel-logo { display: none; }
+    .channel-item.active { background: linear-gradient(90deg, rgba(59,130,246,.32), rgba(59,130,246,.14));
+      border-left: 3px solid var(--accent); padding-left: 8px; }
+    .channel-item:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible {
+      outline: 2px solid #60a5fa; outline-offset: -2px; background: var(--surface-hover); }
+    .channel-logo { width: 34px; height: 34px; object-fit: contain; background: var(--bg);
+      border: 1px solid rgba(148,163,184,.14); border-radius: 6px; padding: 2px; flex-shrink: 0; }
+    .channel-logo.is-fallback { padding: 4px; background: rgba(30,45,71,.65); border-color: rgba(59,130,246,.25); }
     .channel-info { overflow: hidden; flex: 1; min-width: 0; }
-    .channel-name {
-      font-weight: 500; white-space: nowrap; overflow: hidden;
-      text-overflow: ellipsis; font-size: 0.9rem;
-    }
-    .channel-group {
-      font-size: 0.72rem; color: var(--text-muted); white-space: nowrap;
-      overflow: hidden; text-overflow: ellipsis; margin-top: 2px;
-    }
-    .catchup-pill {
-      display: inline-block;
-      margin-left: 6px;
-      padding: 0 5px;
-      border-radius: 4px;
-      font-size: 0.65rem;
-      color: #fde68a;
-      background: rgba(245, 158, 11, 0.16);
-      border: 1px solid rgba(245, 158, 11, 0.35);
-      vertical-align: middle;
-    }
-    .fav-btn {
-      background: transparent; border: none; color: #64748b;
-      font-size: 1.05rem; padding: 4px; min-height: 28px; flex-shrink: 0;
-    }
+    .channel-name { font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: .89rem; }
+    .channel-group { font-size: .71rem; color: var(--text-muted); white-space: nowrap; overflow: hidden;
+      text-overflow: ellipsis; margin-top: 1px; }
+    .catchup-pill { display: inline-block; margin-left: 6px; padding: 0 5px; border-radius: 4px; font-size: .65rem;
+      color: #fde68a; background: rgba(245,158,11,.16); border: 1px solid rgba(245,158,11,.35); vertical-align: middle; }
+    .fav-btn { background: transparent; border: none; color: #64748b; font-size: 1.05rem; padding: 4px 7px;
+      min-height: 30px; flex-shrink: 0; }
     .fav-btn.active { color: var(--gold); }
-
-    .player-area {
-      flex: 1; display: flex; flex-direction: column; background: #000;
-      position: relative; min-width: 0; min-height: 0;
-    }
-    .video-stage {
-      flex: 1; min-height: 0; position: relative; display: flex; background: #000;
-    }
+    .player-area { flex: 1; display: flex; flex-direction: column; background: #000; position: relative; min-width: 0; min-height: 0; }
+    .video-stage { flex: 1; min-height: 0; position: relative; display: flex; background: #000; }
     video { width: 100%; height: 100%; object-fit: contain; background: #000; }
-
-    .catchup-bar {
-      display: none;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
-      padding: 7px 10px;
-      background: var(--surface);
-      border-top: 1px solid var(--border);
-      font-size: 0.78rem;
-      flex-shrink: 0;
-    }
+    .catchup-bar { display: none; align-items: center; gap: 4px; flex-wrap: wrap; padding: 5px 8px;
+      background: var(--surface); border-top: 1px solid var(--border); font-size: .75rem; flex-shrink: 0; }
     .catchup-bar.open { display: flex; }
-    .catchup-bar button {
-      min-height: 28px;
-      padding: 3px 7px;
-      font-size: 0.74rem;
-    }
+    .catchup-bar button { min-height: 26px; padding: 2px 6px; font-size: .72rem; border-radius: 6px; }
     .catchup-bar button.is-hidden { display: none; }
-    .catchup-bar button.active {
-      background: rgba(245, 158, 11, 0.22);
-      border-color: var(--gold);
-      color: #fde68a;
-    }
-    .catchup-slider {
-      flex: 1;
-      min-width: 120px;
-      min-height: 24px;
-      padding: 0;
-      accent-color: var(--gold);
-      background: transparent;
-      border: none;
-    }
-    .catchup-label {
-      color: var(--text-muted);
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.73rem;
-      white-space: nowrap;
-    }
-
-    .status-bar {
-      position: absolute; top: 8px; left: 8px; right: 8px;
-      background: rgba(11, 17, 32, 0.85);
-      border: 1px solid rgba(148, 163, 184, 0.2);
-      padding: 6px 10px; border-radius: 7px; font-size: 0.8rem;
-      pointer-events: none; line-height: 1.35; z-index: 3;
-      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-      opacity: 1; transition: opacity 0.35s ease;
-    }
+    .catchup-bar button.active { background: rgba(245,158,11,.22); border-color: var(--gold); color: #fde68a; }
+    .catchup-slider { flex: 1; min-width: 110px; min-height: 20px; padding: 0; accent-color: var(--gold);
+      background: transparent; border: none; }
+    .catchup-label { color: var(--text-muted); font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: .7rem; white-space: nowrap; }
+    .status-bar { position: absolute; top: 8px; left: 8px; right: 8px; background: rgba(11,17,32,.85);
+      border: 1px solid rgba(148,163,184,.2); padding: 6px 10px; border-radius: 7px; font-size: .8rem;
+      pointer-events: none; line-height: 1.35; z-index: 3; white-space: nowrap; overflow: hidden;
+      text-overflow: ellipsis; opacity: 1; transition: opacity .2s ease; }
     .status-bar.hidden { opacity: 0; }
-    .modal-backdrop {
-      position: fixed; inset: 0; background: rgba(2, 6, 23, 0.78);
-      display: none; align-items: center; justify-content: center;
-      padding: 14px; z-index: 1000;
-    }
+    .pip-btn { position: absolute; z-index: 4; right: 9px; top: 9px; min-height: 29px; padding: 3px 8px;
+      font-size: .72rem; background: rgba(22,32,51,.88); }
+    .pip-btn:disabled { display: none; }
+    body.hide-pip-button .pip-btn { display: none; }
+
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(2,6,23,.78); display: none;
+      align-items: center; justify-content: center; padding: 14px; z-index: 1000; }
     .modal-backdrop.open { display: flex; }
-    .modal-card {
-      background: var(--surface); border: 1px solid #475569; border-radius: 12px;
-      max-width: 520px; width: 100%; max-height: 85vh; overflow-y: auto;
-      padding: 16px 18px; font-size: 0.88rem; line-height: 1.5; color: #e2e8f0;
-    }
-    .modal-header {
-      display: flex; align-items: center; justify-content: space-between;
-      margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid var(--border);
-    }
+    .modal-card { background: var(--surface); border: 1px solid #475569; border-radius: 12px; max-width: 520px;
+      width: 100%; max-height: 85vh; overflow-y: auto; padding: 16px 18px; font-size: .88rem; line-height: 1.5; color: #e2e8f0; }
+    .settings-card { max-width: 480px; }
+    .modal-header { position: sticky; top: -16px; background: var(--surface); z-index: 2; display: flex;
+      align-items: center; justify-content: space-between; margin-bottom: 10px; padding-bottom: 8px;
+      border-bottom: 1px solid var(--border); }
     .modal-header h2 { font-size: 1rem; color: var(--text); }
     .modal-close { padding: 2px 8px; min-height: 28px; }
     .modal-card p { margin-bottom: 10px; }
     .modal-card ul { padding-left: 18px; margin-bottom: 12px; color: var(--text-muted); }
     .modal-card li { margin-bottom: 6px; }
     .modal-card a { color: #60a5fa; text-decoration: none; }
-    .empty-list { padding: 20px 14px; text-align: center; color: var(--text-muted); font-size: 0.86rem; }
+    .about-section-title { color: #93c5fd; font-size: .76rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: .05em; margin: 10px 0 5px; }
+    .settings-group-title { color: #93c5fd; font-size: .76rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: .05em; margin: 15px 0 5px; }
+    .setting-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 10px 0;
+      border-bottom: 1px solid rgba(148,163,184,.12); cursor: pointer; }
+    .setting-row span { display: flex; flex-direction: column; gap: 3px; }
+    .setting-row b { font-size: .86rem; font-weight: 600; }
+    .setting-row small, .settings-note { color: var(--text-muted); font-size: .74rem; line-height: 1.4; }
+    .setting-row input { accent-color: var(--accent); width: 19px; height: 19px; min-height: 19px; flex-shrink: 0; }
+    .settings-footer { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 15px; }
+    .modal-footer { display: flex; justify-content: flex-end; align-items: center; gap: 10px; margin-top: 14px; }
+    .setting-row small .inline-ico { width: 13px; height: 13px; display: inline-block; flex-shrink: 0;
+      vertical-align: -2px; margin: 0 1px; color: #93c5fd; }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; padding: 6px 16px; }
+    .empty-list { padding: 20px 14px; text-align: center; color: var(--text-muted); font-size: .86rem; }
 
     @media (max-width: 768px) {
-      header { padding: 6px 8px; gap: 6px; }
-      .brand { width: 100%; margin-right: 0; justify-content: space-between; }
-      .header-actions { width: 100%; justify-content: space-between; }
-      .header-actions button { flex: 1; padding: 5px 6px; font-size: 0.78rem; min-height: 30px; }
-      .header-actions .icon-btn { flex: 0 0 32px; width: 32px; min-height: 30px; }
-      .header-actions .fav-toggle-btn { flex: 1; min-height: 30px; padding: 0 8px; }
-      .header-filters { width: 100%; }
-      .header-filters select { flex: 1; min-width: 0; font-size: 0.8rem; padding: 5px 7px; min-height: 30px; }
-      .header-filters input { flex: 1.2; min-width: 0; font-size: 0.8rem; padding: 5px 8px; min-height: 30px; }
-      .header-filters .icon-btn { width: 30px; min-height: 30px; }
+      :root { --ctrl-h: 31px; }
+      header { gap: 5px; padding: 6px 8px; }
+      .brand { flex: 1 1 auto; width: auto; margin-right: 0; gap: 5px; }
+      .brand h1 { font-size: .96rem; }
+      .brand-badge { font-size: .66rem; padding: 1px 7px; }
+      .top-utility-actions { margin-left: auto; gap: 4px; }
+      body.playlist-bar-enabled .header-actions { width: 100%; display: grid;
+        grid-template-columns: minmax(0,1fr) repeat(4, var(--ctrl-h)); gap: 4px; }
+      .header-actions .playlist-main-btn { min-width: 0; width: 100%; justify-content: flex-start;
+        font-size: .75rem; padding: 3px 6px; overflow: hidden; text-overflow: ellipsis; }
+      .header-actions .icon-btn { width: var(--ctrl-h); min-width: var(--ctrl-h); }
+      .header-filters { width: 100%; display: grid;
+        grid-template-columns: minmax(0,.86fr) minmax(0,1.1fr) repeat(4, var(--ctrl-h)); gap: 4px; }
+      .header-filters select, .header-filters input { min-width: 0; width: 100%; font-size: .75rem; padding: 3px 6px; }
+      .header-filters .icon-btn { width: var(--ctrl-h); min-width: var(--ctrl-h); }
+      .playlist-menu { left: 8px; right: 8px; width: auto; max-width: none; max-height: min(70vh,520px); overflow-y: auto; }
+      .playlist-option { min-height: 38px; }
       .main { flex-direction: column; }
-      .player-area { width: 100%; height: auto; min-height: 205px; max-height: 40vh; flex: none; }
-      .video-stage { min-height: 155px; }
-      .status-bar { font-size: 0.75rem; padding: 4px 8px; top: 6px; left: 6px; right: 6px; }
+      .player-area { width: 100%; height: auto; min-height: 196px; max-height: 39vh; flex: none; }
+      .video-stage { min-height: 148px; }
+      .status-bar { font-size: .74rem; padding: 4px 8px; top: 6px; left: 6px; right: 6px; }
+      .catchup-bar { padding: 4px 6px; gap: 3px; }
+      .catchup-bar button { min-height: 25px; padding: 2px 5px; font-size: .7rem; }
+      .catchup-slider { flex-basis: 100%; width: 100%; min-width: 0; order: 20; }
+      .catchup-label { order: 21; margin-left: auto; }
       .sidebar { width: 100%; flex: 1; min-height: 0; border-right: none; }
-      .channel-item { padding: 8px 10px; }
-      .channel-logo { width: 30px; height: 30px; }
-      .catchup-bar { padding: 6px 8px; font-size: 0.72rem; }
-      .catchup-bar button { min-height: 26px; padding: 2px 6px; font-size: 0.7rem; }
+      body.compact-list .sidebar { padding-top: 0; }
+      body.compact-list .channel-item:first-child { padding-top: 3px; }
+    }
+    @media (max-width: 380px) {
+      :root { --ctrl-h: 29px; }
+      .brand-badge { font-size: .62rem; padding: 1px 6px; }
     }
   </style>
 </head>
-<body>
-
-<header>
-  <div class="brand">
-    <h1>📺 IPTV Плеер</h1>
-    <span class="brand-badge">Panda Free TV</span>
-  </div>
-  <div class="header-actions">
-    <button id="refreshBtn" class="icon-btn" title="Обновить плейлист" aria-label="Обновить плейлист">🔄</button>
-    <button id="favoritesBtn" class="fav-toggle-btn" title="Показать только избранные каналы" aria-pressed="false">
-      ★ Избранное <span class="fav-count" id="favCount">0</span>
-    </button>
-  </div>
-  <div class="header-filters">
-    <select id="groupFilter"><option value="">Все категории</option></select>
-    <input type="text" id="searchInput" placeholder="Поиск... ( / )">
-    <button id="legalBtn" class="icon-btn" title="Правовая информация" aria-label="Правовая информация">?</button>
-  </div>
-</header>
-
-<div class="main">
-  <div class="player-area" id="playerArea">
-    <div class="video-stage">
-      <div class="status-bar" id="statusBar">Загрузка плейлиста...</div>
-      <video id="video" controls autoplay playsinline referrerpolicy="no-referrer"></video>
+<body class="compact-list">
+  <header>
+    <div class="brand">
+      <h1>📺 IPTV Плеер</h1>
+      <button type="button" class="brand-badge" id="aboutBtn" title="О плеере и авторство" aria-label="О плеере">Panda Free TV</button>
     </div>
-    <div class="catchup-bar" id="catchupBar" aria-label="Таймлайн архива">
-      <button type="button" id="catchupLiveBtn" class="active" title="Вернуться в прямой эфир">Эфир</button>
-      <button type="button" data-catchup-step="-900">-15м</button>
-      <button type="button" data-catchup-step="-3600">-1ч</button>
-      <button type="button" data-catchup-step="-10800">-3ч</button>
-      <button type="button" data-catchup-step="-86400">-1д</button>
-      <button type="button" data-catchup-step="-172800">-2д</button>
-      <button type="button" data-catchup-step="-259200">-3д</button>
-      <input type="range" id="catchupSlider" class="catchup-slider" min="0" max="259200" step="60" value="0" aria-label="Глубина архива в секундах">
-      <span class="catchup-label" id="catchupLabel">LIVE</span>
+    <div class="top-utility-actions" aria-label="Настройки и справка">
+      <button id="settingsBtn" class="icon-btn" title="Настройки плеера" aria-label="Настройки">⚙</button>
+      <button id="legalBtn" class="icon-btn" title="Правовая информация" aria-label="Правовая информация">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.8-2.5 2.2-2.5 4"/><circle cx="12" cy="17" r="1" fill="currentColor" stroke="none"/></svg>
+      </button>
+    </div>
+    <div class="header-actions" aria-label="Панель плейлиста и потока">
+      <button id="playlistBtn" class="playlist-main-btn" title="Выбрать источник IPTV" aria-label="Выбрать плейлист" aria-expanded="false">📂 <span id="activePlaylistLabel">Основной</span> ▾</button>
+      <span class="stream-actions-group" id="streamActionsGroup">
+        <button id="externalPlayerBtn" class="icon-btn stream-action-btn" disabled title="Открыть во внешнем плеере" aria-label="Открыть во внешнем плеере">
+          <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+        <button id="openDirectBtn" class="icon-btn stream-action-btn" disabled title="Открыть поток напрямую" aria-label="Открыть поток напрямую">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
+        </button>
+        <button id="copyBtn" class="icon-btn stream-action-btn" disabled title="Скопировать ссылку потока" aria-label="Скопировать ссылку потока">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        </button>
+      </span>
+      <button id="downloadBtn" class="icon-btn" title="Скачать плейлист (.m3u)" aria-label="Скачать плейлист">⬇</button>
+      <div class="playlist-menu" id="playlistMenu" role="menu">
+        <div class="menu-heading">Плейлист</div>
+        <button type="button" class="playlist-option active" data-preset="denismf">📺 Основной плейлист <small data-preset-url="denismf"></small></button>
+        <div class="custom-section">
+          <div class="custom-info" id="customPlaylistInfo">Свой плейлист: не задан</div>
+          <div class="custom-url-box">
+            <input type="url" id="customPlaylistInput" placeholder="https://.../playlist.m3u">
+            <button type="button" id="customActionBtn">OK</button>
+            <button type="button" id="extraToggleBtn" class="extra-toggle-btn" title="Показать дополнительные плейлисты" aria-label="Показать дополнительные плейлисты" aria-expanded="false">▾</button>
+          </div>
+        </div>
+        <div class="extra-playlists" id="extraPlaylists" aria-hidden="true">
+          <div class="menu-heading">Дополнительные источники</div>
+          <button type="button" class="playlist-option" data-preset="avb2055">📡 AVB2055 IPTV <small data-preset-url="avb2055"></small></button>
+          <button type="button" class="playlist-option" data-preset="dimonovich">📡 Dimonovich <small data-preset-url="dimonovich"></small></button>
+          <button type="button" class="playlist-option" data-preset="loganet">📡 LoganetTV <small data-preset-url="loganet"></small></button>
+          <button type="button" class="playlist-option" data-preset="ngrch">📡 Ngrch IPTV <small data-preset-url="ngrch"></small></button>
+        </div>
+      </div>
+    </div>
+    <div class="header-filters">
+      <select id="groupFilter"><option value="">Все категории</option></select>
+      <input type="text" id="searchInput" placeholder="Поиск... ( / )">
+      <button id="prevChannelBtn" class="icon-btn channel-nav-btn" title="Предыдущий канал" aria-label="Предыдущий канал">‹</button>
+      <button id="nextChannelBtn" class="icon-btn channel-nav-btn" title="Следующий канал" aria-label="Следующий канал">›</button>
+      <button id="sortBtn" class="icon-btn" title="Сортировка по алфавиту / как в плейлисте" aria-label="Сортировка каналов" aria-pressed="false">⇅</button>
+      <button id="refreshBtn" class="icon-btn" title="Обновить текущий плейлист" aria-label="Обновить плейлист">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="main">
+    <div class="player-area" id="playerArea">
+      <div class="video-stage">
+        <div class="status-bar" id="statusBar">Загрузка плейлиста...</div>
+        <button type="button" id="pipBtn" class="pip-btn" title="Картинка в картинке" aria-label="Картинка в картинке">▣ PiP</button>
+        <video id="video" controls autoplay playsinline></video>
+      </div>
+      <div class="catchup-bar" id="catchupBar" aria-label="Таймлайн архива">
+        <button type="button" id="catchupLiveBtn" class="active" title="Вернуться в прямой эфир">Эфир</button>
+        <button type="button" data-catchup-step="-3600">-1ч</button>
+        <button type="button" data-catchup-step="-10800">-3ч</button>
+        <button type="button" data-catchup-step="-21600">-6ч</button>
+        <button type="button" data-catchup-step="-43200">-12ч</button>
+        <button type="button" data-catchup-step="-86400">-1д</button>
+        <button type="button" data-catchup-step="-259200">-3д</button>
+        <button type="button" data-catchup-step="-604800">-7д</button>
+        <button type="button" data-catchup-step="-1209600">-14д</button>
+        <input type="range" id="catchupSlider" class="catchup-slider" min="0" max="3600" step="60" value="0" aria-label="Глубина архива в секундах">
+        <span class="catchup-label" id="catchupLabel">LIVE</span>
+      </div>
+    </div>
+    <div class="sidebar" id="channelList"></div>
+  </div>
+
+  <div class="modal-backdrop" id="aboutModal" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="aboutTitle">О плеере</h2>
+        <button id="closeAboutBtn" class="modal-close" aria-label="Закрыть">✕</button>
+      </div>
+      <p>Лёгкий IPTV-плеер для браузера в одном HTML-файле — без установки, регистрации и лишних серверов. Все настройки, избранное и кэш списков хранятся локально в вашем браузере.</p>
+      <div class="about-section-title">Что умеет</div>
+      <ul>
+        <li><b>Воспроизведение:</b> HLS, MPEG-TS и DASH через HLS.js, mpegts.js, Shaka Player и нативный <code>&lt;video&gt;</code> с резервным переключением.</li>
+        <li><b>Плейлисты и кэш:</b> основной список, дополнительные источники, свой URL и локальное кэширование с автообновлением.</li>
+        <li><b>Навигация:</b> категории, поиск, сортировка, избранное <code>★</code> и запоминание последнего канала.</li>
+        <li><b>Архив (catchup):</b> таймлайн под видео от <code>-1ч</code> до <code>-14д</code> и отдельная категория <code>⏪ Архивы</code>.</li>
+        <li><b>Управление:</b> картинка в картинке (PiP), отправка во внешний плеер и клавиши <code>↑</code>/<code>↓</code>, <code>/</code>, <code>F</code>, <code>M</code>, <code>Esc</code>.</li>
+      </ul>
+      <div class="about-section-title">Как пользоваться</div>
+      <ul>
+        <li><b>Свой плейлист:</b> включите «Панель плейлиста и действий» в настройках, откройте <code>📂</code>, вставьте ссылку на <code>.m3u</code> и нажмите <code>OK</code>.</li>
+        <li><b>Поиск и эфир:</b> выберите категорию, введите название через <code>/</code> и переключайтесь стрелками <code>↑</code>/<code>↓</code>.</li>
+        <li><b>Архив:</b> у каналов с пометкой <code>архив</code> под видео появляется таймлайн для отката назад.</li>
+      </ul>
+      <div class="modal-footer">
+        <button type="button" id="okAboutBtn" class="btn-primary">ОК</button>
+      </div>
     </div>
   </div>
-  <div class="sidebar" id="channelList"></div>
-</div>
 
-<div class="modal-backdrop" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="legalTitle">
-  <div class="modal-card">
-    <div class="modal-header">
-      <h2 id="legalTitle">Правовая информация</h2>
-      <button id="closeLegalBtn" class="modal-close" aria-label="Закрыть">✕</button>
+  <div class="modal-backdrop" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="legalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="legalTitle">Правовая информация</h2>
+        <button id="closeLegalBtn" class="modal-close" aria-label="Закрыть">✕</button>
+      </div>
+      <p>Плейлист носит информационный и ознакомительный характер и представляет собой список ссылок на внешние потоки.</p>
+      <ul>
+        <li>Автор не размещает, не хранит и не транслирует контент на собственных серверах — все потоки находятся на сторонних ресурсах.</li>
+        <li>Ссылки собраны из публично доступных источников без взлома и вмешательства в работу серверов.</li>
+        <li>Права на телеканалы, передачи и логотипы принадлежат их правообладателям; наличие ссылки не означает претензий на авторство.</li>
+      </ul>
+      <p style="margin-bottom:0;"" target="_blank" rel="noopener noreferrer"></a></p>
     </div>
-    <p>Плейлист носит информационный и ознакомительный характер и представляет собой список ссылок на внешние потоки.</p>
-    <ul>
-      <li>Автор не размещает, не хранит и не транслирует контент на собственных серверах — все потоки находятся на сторонних ресурсах.</li>
-      <li>Ссылки собраны из публично доступных источников без взлома и вмешательства в работу серверов.</li>
-      <li>Права на телеканалы, передачи и логотипы принадлежат их правообладателям; наличие ссылки не означает претензий на авторство.</li>
-    </ul>
   </div>
-</div>
 
-<script>
-  const PLAYLIST_URL = 'https://raw.githubusercontent.com/DenisMF/iptv/main/iptvrch.m3u';
-  const PICON_TEMPLATE = 'https://abc.doas.top/picons/{id}.png';
-  const FAVORITES_KEY = 'denismf_iptv_favorites_v1';
-  const FAV_FILTER_KEY = 'denismf_iptv_fav_filter_v1';
-  const STATUS_AUTOHIDE_MS = 4000;
-  const CATCHUP_ARCHIVE_GROUP = '__CATCHUP__';
-
-  const HIDDEN_NAME_PARTS = [];
-
-  const REPLACEMENT_CHANNEL = {
-    name: 'Заставка',
-    tvgId: 'zastavka',
-    logo: '',
-    group: 'Эфирные',
-    rawUrl: 'http://194.26.229.213/zastavka/index.m3u8',
-    url: 'http://194.26.229.213/zastavka/index.m3u8',
-    noHttps: true
-  };
-
-  let rawPlaylistText = '';
-  let channels = [];
-  let visibleChannels = [];
-  let favorites = new Set(JSON.parse(localStorage.getItem(FAVORITES_KEY) || '[]'));
-  let showOnlyFavorites = localStorage.getItem(FAV_FILTER_KEY) === '1';
-  let hls = null;
-  let tsPlayer = null;
-  let shakaPlayer = null;
-  let currentChannel = null;
-  let currentCatchupOffsetSec = 0;
-  let statusTimer = null;
-
-  const video = document.getElementById('video');
-  const playerArea = document.getElementById('playerArea');
-  const channelList = document.getElementById('channelList');
-  const groupFilter = document.getElementById('groupFilter');
-  const searchInput = document.getElementById('searchInput');
-  const statusBar = document.getElementById('statusBar');
-  const refreshBtn = document.getElementById('refreshBtn');
-  const favoritesBtn = document.getElementById('favoritesBtn');
-  const favCount = document.getElementById('favCount');
-  const legalBtn = document.getElementById('legalBtn');
-  const legalModal = document.getElementById('legalModal');
-  const closeLegalBtn = document.getElementById('closeLegalBtn');
-  const catchupBar = document.getElementById('catchupBar');
-  const catchupLiveBtn = document.getElementById('catchupLiveBtn');
-  const catchupSlider = document.getElementById('catchupSlider');
-  const catchupLabel = document.getElementById('catchupLabel');
-
-  function showStatus(text, autoHide = true) {
-    if (statusTimer) { clearTimeout(statusTimer); statusTimer = null; }
-    statusBar.textContent = text;
-    statusBar.classList.remove('hidden');
-    if (autoHide) {
-      statusTimer = setTimeout(() => statusBar.classList.add('hidden'), STATUS_AUTOHIDE_MS);
-    }
-  }
-
-  legalBtn.addEventListener('click', () => legalModal.classList.add('open'));
-  closeLegalBtn.addEventListener('click', () => legalModal.classList.remove('open'));
-  legalModal.addEventListener('click', (e) => {
-    if (e.target === legalModal) legalModal.classList.remove('open');
-  });
-
-  function saveFavorites() {
-    localStorage.setItem(FAVORITES_KEY, JSON.stringify(Array.from(favorites)));
-  }
-
-  function updateFavUi() {
-    favCount.textContent = String(favorites.size);
-    favoritesBtn.classList.toggle('active', showOnlyFavorites);
-    favoritesBtn.setAttribute('aria-pressed', showOnlyFavorites ? 'true' : 'false');
-  }
-
-  function toggleFavorite(url, event) {
-    event.stopPropagation();
-    if (favorites.has(url)) {
-      favorites.delete(url);
-    } else {
-      favorites.add(url);
-    }
-    saveFavorites();
-    updateFavUi();
-    populateGroups(getGroupsFromChannels());
-    renderChannels();
-    showStatus(favorites.has(url) ? '★ Канал добавлен в избранное' : '☆ Канал удалён из избранного');
-  }
-
-  function toggleFavoritesView() {
-    showOnlyFavorites = !showOnlyFavorites;
-    localStorage.setItem(FAV_FILTER_KEY, showOnlyFavorites ? '1' : '0');
-    if (showOnlyFavorites) {
-      groupFilter.value = '';
-    }
-    updateFavUi();
-    renderChannels();
-    showStatus(showOnlyFavorites
-      ? `★ Показаны только избранные каналы (${favorites.size})`
-      : 'Показаны все каналы');
-  }
-
-  favoritesBtn.addEventListener('click', toggleFavoritesView);
-
-  function toHttps(url) {
-    if (!url) return '';
-    return url.trim().replace(/^http:\/\//i, 'https://');
-  }
-
-  function normalizeUrl(url, noHttps) {
-    if (!url) return '';
-    return noHttps ? url.trim() : toHttps(url);
-  }
-
-  function buildPiconUrl(tvgId, explicitLogo) {
-    if (explicitLogo) return toHttps(explicitLogo);
-    if (!tvgId) return '';
-    const cleanId = encodeURIComponent(tvgId.trim());
-    return toHttps(PICON_TEMPLATE.replace(/\{id\}/g, cleanId));
-  }
-
-  function isHiddenChannel(ch) {
-    if (!HIDDEN_NAME_PARTS.length) return false;
-
-    const clean = (str) => (str || '')
-      .toLowerCase()
-      .replace(/[^\w\sа-яё./:-]/gi, '');
-
-    const name = clean(ch.name);
-    const group = clean(ch.group);
-    const url = (ch.url || '').toLowerCase();
-
-    return HIDDEN_NAME_PARTS.some(part => {
-      const p = part.toLowerCase();
-      return name.includes(p) || group.includes(p) || url.includes(p);
-    });
-  }
-
-  function findDuplicateUrls(list) {
-    const map = new Map();
-    list.forEach((ch, i) => {
-      if (!ch.rawUrl) return;
-      if (!map.has(ch.rawUrl)) map.set(ch.rawUrl, []);
-      map.get(ch.rawUrl).push({ index: i + 1, name: ch.name, group: ch.group, url: ch.rawUrl });
-    });
-    return [...map.values()].filter(items => items.length > 1);
-  }
-
-  // ===== Архив (catchup) =====
-
-  const hasCatchup = (ch) => Boolean(ch && (ch.catchup || ch.catchupSource));
-
-  function formatCatchupOffset(offsetSec) {
-    if (!offsetSec || offsetSec <= 0) return 'LIVE';
-    const timeStr = new Date(Date.now() - offsetSec * 1000).toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
-    const days = Math.floor(offsetSec / 86400);
-    const remHours = Math.floor((offsetSec % 86400) / 3600);
-    if (days >= 1) return `-${days}д${remHours ? ` ${remHours}ч` : ''} (${timeStr})`;
-    const mins = Math.round(offsetSec / 60);
-    if (mins < 60) return `-${mins}м (${timeStr})`;
-    const hrs = Math.floor(mins / 60);
-    const remMins = mins % 60;
-    return `-${hrs}ч${remMins ? ` ${remMins}м` : ''} (${timeStr})`;
-  }
-
-  function buildCatchupUrl(channel, offsetSec) {
-    const baseUrl = (channel && channel.url ? channel.url : '').trim();
-    if (!baseUrl || !offsetSec || offsetSec <= 0) return baseUrl;
-    const mode = (channel.catchup || 'append').toLowerCase();
-    const source = (channel.catchupSource || '').trim();
-    const nowSec = Math.floor(Date.now() / 1000);
-    const startSec = nowSec - offsetSec;
-    const isoStart = new Date(startSec * 1000).toISOString();
-    const isoEnd = new Date(nowSec * 1000).toISOString();
-
-    const applyTokens = (tpl) => tpl
-      .replace(/\$\{offset\}|\{offset\}/gi, String(offsetSec))
-      .replace(/\$\{timestamp\}|\$\{utc\}|\{utc\}/gi, String(startSec))
-      .replace(/\$\{start\}|\{start\}/gi, String(startSec))
-      .replace(/\$\{end\}|\{end\}/gi, String(nowSec))
-      .replace(/\$\{lutc\}|\{lutc\}/gi, String(startSec))
-      .replace(/\$\{iso_start\}|\{iso_start\}/gi, encodeURIComponent(isoStart))
-      .replace(/\$\{iso_end\}|\{iso_end\}/gi, encodeURIComponent(isoEnd));
-
-    if (source) {
-      const expanded = applyTokens(source);
-      if (/^https?:\/\//i.test(expanded)) return expanded;
-      if (mode === 'append' || expanded.startsWith('?') || expanded.startsWith('&')) {
-        const sep = baseUrl.includes('?') ? (expanded.startsWith('?') ? '&' : '') : (expanded.startsWith('&') ? '?' : '');
-        const normalized = expanded.startsWith('?') && baseUrl.includes('?') ? '&' + expanded.slice(1) : expanded;
-        return `${baseUrl}${sep}${normalized}`;
-      }
-      return `${baseUrl.replace(/\/+$/, '')}/${expanded.replace(/^\/+/, '')}`;
-    }
-
-    const sep = baseUrl.includes('?') ? '&' : '?';
-    if (mode === 'shift') return `${baseUrl}${sep}shift=${offsetSec}`;
-    if (mode === 'flussonic') return `${baseUrl.replace(/\/index\.m3u8.*$/i, '')}/archive-${startSec}-${offsetSec}.m3u8`;
-    return `${baseUrl}${sep}utc=${startSec}&lutc=${nowSec}`;
-  }
-
-  function syncCatchupBar() {
-    const enabled = hasCatchup(currentChannel);
-    catchupBar.classList.toggle('open', enabled);
-    if (!enabled) return;
-    const days = Math.max(1, Math.min(14, parseInt(currentChannel.catchupDays, 10) || 3));
-    const maxSec = days * 86400;
-    catchupSlider.max = String(maxSec);
-    const clamped = Math.max(0, Math.min(maxSec, currentCatchupOffsetSec));
-    catchupSlider.value = String(clamped);
-    catchupLiveBtn.classList.toggle('active', clamped === 0);
-    catchupLabel.textContent = formatCatchupOffset(clamped);
-    catchupBar.querySelectorAll('[data-catchup-step]').forEach(btn => {
-      const stepSec = Math.abs(Number(btn.dataset.catchupStep) || 0);
-      btn.classList.toggle('is-hidden', stepSec > maxSec);
-    });
-  }
-
-  function seekCatchupOffset(offsetSec) {
-    if (!currentChannel || !hasCatchup(currentChannel)) return;
-    const maxSec = Number(catchupSlider.max) || 259200;
-    currentCatchupOffsetSec = Math.max(0, Math.min(maxSec, Math.round(offsetSec)));
-    syncCatchupBar();
-    playChannel(currentChannel, null, { catchupOffsetSec: currentCatchupOffsetSec });
-  }
-
-  catchupLiveBtn.addEventListener('click', () => seekCatchupOffset(0));
-  catchupBar.querySelectorAll('[data-catchup-step]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const stepSec = Math.abs(Number(btn.dataset.catchupStep) || 0);
-      seekCatchupOffset(currentCatchupOffsetSec + stepSec);
-    });
-  });
-  catchupSlider.addEventListener('change', () => {
-    seekCatchupOffset(Number(catchupSlider.value) || 0);
-  });
-
-  // ===== Категории и список каналов =====
-
-  function getGroupsFromChannels() {
-    const seen = new Set();
-    const groups = [];
-    channels.forEach(ch => {
-      const g = ch.group || 'Общие';
-      if (!seen.has(g)) { seen.add(g); groups.push(g); }
-    });
-    return groups;
-  }
-
-  async function loadPlaylist(isManual = false) {
-    showStatus(isManual ? 'Обновление плейлиста...' : 'Загрузка плейлиста...', false);
-    try {
-      const response = await fetch(`${PLAYLIST_URL}?t=${Date.now()}`);
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      rawPlaylistText = await response.text();
-      parseM3U(rawPlaylistText);
-
-      const dupes = findDuplicateUrls(channels);
-      const timeStr = new Date().toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
-      if (dupes.length > 0) {
-        console.warn('Найдены точные дубликаты URL в плейлисте:', dupes);
-        showStatus(`Каналов: ${channels.length} • Точных дублей: ${dupes.length} (см. консоль) • ${timeStr}`);
-      } else {
-        showStatus(`Каналов: ${channels.length} • Точных дублей нет • ${timeStr}`);
-      }
-
-      if (channels.length > 0 && !currentChannel) {
-        const firstEl = channelList.querySelector('.channel-item');
-        await playChannel(channels[0], firstEl || null, { autoStartMuted: true });
-      }
-    } catch (err) {
-      showStatus('Ошибка загрузки плейлиста: ' + err.message, false);
-    }
-  }
-
-  function extractAttr(line, attrName) {
-    const m = line.match(new RegExp(`${attrName}="([^"]*)"`, 'i'));
-    return m ? m[1].trim() : '';
-  }
-
-  function parseM3U(data) {
-    const lines = data.split(/\r?\n/);
-    const parsed = [];
-    let current = {};
-
-    for (let line of lines) {
-      line = line.trim();
-      if (!line) continue;
-
-      if (line.startsWith('#EXTINF:')) {
-        const idMatch = line.match(/tvg-id="([^"]*)"/i);
-        const logoMatch = line.match(/tvg-logo="([^"]*)"/i);
-        const groupMatch = line.match(/group-title="([^"]*)"/i);
-        const commaIdx = line.indexOf(',');
-        const name = commaIdx >= 0 ? line.slice(commaIdx + 1).trim() : '';
-        const tvgId = idMatch ? idMatch[1].trim() : '';
-        const explicitLogo = logoMatch ? logoMatch[1].trim() : '';
-        const group = groupMatch && groupMatch[1] ? groupMatch[1].trim() : 'Общие';
-
-        current = {
-          name: name || 'Без названия',
-          tvgId,
-          logo: buildPiconUrl(tvgId, explicitLogo),
-          group,
-          catchup: extractAttr(line, 'catchup'),
-          catchupDays: extractAttr(line, 'catchup-days'),
-          catchupSource: extractAttr(line, 'catchup-source')
-        };
-      } else if (!line.startsWith('#')) {
-        current.rawUrl = line;
-        current.url = toHttps(line);
-
-        if (!isHiddenChannel(current)) {
-          parsed.push(current);
-        }
-        current = {};
-      }
-    }
-
-    const exists = parsed.some(c => c.rawUrl === REPLACEMENT_CHANNEL.rawUrl || c.url === REPLACEMENT_CHANNEL.url);
-    if (!exists) {
-      parsed.push({ ...REPLACEMENT_CHANNEL, catchup: '', catchupDays: '', catchupSource: '' });
-    }
-
-    channels = parsed;
-    populateGroups(getGroupsFromChannels());
-    renderChannels();
-    updateFavUi();
-  }
-
-  function populateGroups(groups) {
-    const prevVal = groupFilter.value;
-    groupFilter.innerHTML = '<option value="">Все категории</option>';
-    if (favorites.size > 0) {
-      const favOpt = document.createElement('option');
-      favOpt.value = '__FAV__';
-      favOpt.textContent = `★ Избранное (${favorites.size})`;
-      groupFilter.appendChild(favOpt);
-    }
-    groups.forEach(g => {
-      const opt = document.createElement('option');
-      opt.value = g;
-      opt.textContent = g;
-      groupFilter.appendChild(opt);
-    });
-
-    const archiveCount = channels.filter(hasCatchup).length;
-    if (archiveCount > 0) {
-      const archOpt = document.createElement('option');
-      archOpt.value = CATCHUP_ARCHIVE_GROUP;
-      archOpt.textContent = `⏪ Архивы (${archiveCount})`;
-      groupFilter.appendChild(archOpt);
-    }
-
-    if ([...groupFilter.options].some(o => o.value === prevVal)) {
-      groupFilter.value = prevVal;
-    } else if (prevVal === '__FAV__' || prevVal === CATCHUP_ARCHIVE_GROUP) {
-      groupFilter.value = '';
-    }
-  }
-
-  function createChannelElement(ch) {
-    const isFav = favorites.has(ch.url);
-    const el = document.createElement('div');
-    el.className = 'channel-item';
-    if (currentChannel && currentChannel.url === ch.url) el.classList.add('active');
-
-    if (ch.logo) {
-      const logoImg = document.createElement('img');
-      logoImg.className = 'channel-logo';
-      logoImg.src = ch.logo;
-      logoImg.loading = 'lazy';
-      logoImg.alt = '';
-      logoImg.addEventListener('error', () => { logoImg.style.display = 'none'; });
-      el.appendChild(logoImg);
-    }
-
-    const infoEl = document.createElement('div');
-    infoEl.className = 'channel-info';
-
-    const nameEl = document.createElement('div');
-    nameEl.className = 'channel-name';
-    nameEl.textContent = ch.name;
-    if (hasCatchup(ch)) {
-      const pill = document.createElement('span');
-      pill.className = 'catchup-pill';
-      pill.textContent = `архив${ch.catchupDays ? ` ${ch.catchupDays}д` : ''}`;
-      nameEl.appendChild(pill);
-    }
-
-    const groupEl = document.createElement('div');
-    groupEl.className = 'channel-group';
-    groupEl.textContent = ch.group;
-
-    infoEl.appendChild(nameEl);
-    infoEl.appendChild(groupEl);
-
-    const favBtn = document.createElement('button');
-    favBtn.type = 'button';
-    favBtn.className = `fav-btn ${isFav ? 'active' : ''}`;
-    favBtn.title = isFav ? 'Убрать из избранного' : 'В избранное';
-    favBtn.setAttribute('aria-label', 'Избранное');
-    favBtn.textContent = isFav ? '★' : '☆';
-    favBtn.addEventListener('click', (e) => toggleFavorite(ch.url, e));
-
-    el.appendChild(infoEl);
-    el.appendChild(favBtn);
-    el.addEventListener('click', () => playChannel(ch, el));
-    return el;
-  }
-
-  function renderChannels() {
-    const query = searchInput.value.toLowerCase().trim();
-    const selectedGroup = groupFilter.value;
-    channelList.innerHTML = '';
-
-    visibleChannels = channels.filter(ch => {
-      const isFav = favorites.has(ch.url);
-      if (showOnlyFavorites && !isFav) return false;
-
-      const matchesName = !query || ch.name.toLowerCase().includes(query);
-      const matchesGroup =
-        !selectedGroup ||
-        (selectedGroup === '__FAV__' ? isFav
-          : selectedGroup === CATCHUP_ARCHIVE_GROUP ? hasCatchup(ch)
-          : ch.group === selectedGroup);
-      return matchesName && matchesGroup;
-    });
-
-    if (!visibleChannels.length) {
-      const empty = document.createElement('div');
-      empty.className = 'empty-list';
-      if (showOnlyFavorites || selectedGroup === '__FAV__') {
-        empty.textContent = favorites.size === 0
-          ? 'В избранном пока пусто. Нажмите ★ у любого канала — он появится здесь.'
-          : 'В избранном нет каналов, подходящих под фильтр.';
-      } else if (selectedGroup === CATCHUP_ARCHIVE_GROUP) {
-        empty.textContent = 'Каналов с поддержкой архива не найдено.';
-      } else {
-        empty.textContent = 'Каналы не найдены.';
-      }
-      channelList.appendChild(empty);
-      return;
-    }
-
-    visibleChannels.forEach(ch => channelList.appendChild(createChannelElement(ch)));
-  }
-
-  async function destroyPlayers() {
-    if (hls) { hls.destroy(); hls = null; }
-    if (tsPlayer) {
-      tsPlayer.pause(); tsPlayer.unload();
-      tsPlayer.detachMediaElement(); tsPlayer.destroy(); tsPlayer = null;
-    }
-    if (shakaPlayer) { await shakaPlayer.destroy(); shakaPlayer = null; }
-    video.onerror = null;
-    video.removeAttribute('src');
-    video.load();
-  }
-
-  async function playChannel(channel, element = null, options = {}) {
-    const { autoStartMuted = false, catchupOffsetSec = 0 } = options;
-    currentChannel = channel;
-
-    document.querySelectorAll('.channel-item').forEach(i => i.classList.remove('active'));
-    if (element) {
-      element.classList.add('active');
-    } else {
-      const items = [...channelList.querySelectorAll('.channel-item')];
-      const idx = visibleChannels.findIndex(c => c.url === channel.url);
-      if (idx >= 0 && items[idx]) {
-        items[idx].classList.add('active');
-        items[idx].scrollIntoView({ block: 'nearest' });
-      }
-    }
-
-    currentCatchupOffsetSec = hasCatchup(channel) ? Math.max(0, catchupOffsetSec) : 0;
-    syncCatchupBar();
-
-    const liveUrl = normalizeUrl(channel.url, channel.noHttps);
-    channel.url = liveUrl;
-    const streamUrl = currentCatchupOffsetSec > 0
-      ? buildCatchupUrl(channel, currentCatchupOffsetSec)
-      : liveUrl;
-
-    await destroyPlayers();
-    video.muted = Boolean(autoStartMuted);
-    showStatus(`▶ ${channel.name}${currentCatchupOffsetSec > 0 ? ` • архив ${formatCatchupOffset(currentCatchupOffsetSec)}` : ''}`);
-
-    const tryPlayWithFallback = async (label) => {
-      try {
-        await video.play();
-        showStatus(
-          video.muted
-            ? `▶ ${channel.name} • ${label} (звук выключен до клика)`
-            : `▶ ${channel.name} • ${label}`
-        );
-      } catch {
-        if (!video.muted) {
-          video.muted = true;
-          try {
-            await video.play();
-            showStatus(`▶ ${channel.name} • ${label} (без звука из-за правил браузера)`);
-            return;
-          } catch {}
-        }
-        showStatus(`▶ ${channel.name} — нажмите Play для запуска`);
-      }
+  <div class="modal-backdrop" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="modal-card settings-card">
+      <div class="modal-header">
+        <h2 id="settingsTitle">⚙️ Настройки плеера</h2>
+        <button id="closeSettingsBtn" class="modal-close" aria-label="Закрыть настройки">✕</button>
+      </div>
+      <div class="settings-group-title">Воспроизведение</div>
+      <label class="setting-row"><span><b>Запоминать последний канал</b><small>Вернёт к нему при следующем открытии плеера</small></span><input type="checkbox" id="rememberChannelSetting"></label>
+      <label class="setting-row"><span><b>Автозапуск последнего канала</b><small>Сразу включает эфир после загрузки списка</small></span><input type="checkbox" id="autoPlaySetting"></label>
+      <div class="settings-group-title">Кэш и обновление плейлиста</div>
+      <label class="setting-row"><span><b>Автообновление плейлиста</b><small>Без галочки используется кэш, пока не нажмёте ↻</small></span><input type="checkbox" id="autoUpdatePlaylistSetting"></label>
+      <label class="setting-row"><span><b>Интервал автообновления</b><small>При сбое сети плеер остаётся на кэшированном списке</small></span>
+        <select id="autoUpdateIntervalSetting" aria-label="Интервал автообновления">
+          <option value="0">Вручную</option><option value="6">Раз в 6 ч</option><option value="24">Раз в 24 ч</option><option value="168">Раз в 7 д</option>
+        </select>
+      </label>
+      <div class="settings-group-title">Интерфейс</div>
+      <label class="setting-row"><span><b>Панель плейлиста и действий</b><small>Скрыта по умолчанию: 📂 выбор списка, внешний плеер, открыть напрямую, копировать ссылку, ⬇ скачать .m3u</small></span><input type="checkbox" id="showPlaylistBarSetting"></label>
+      <label class="setting-row"><span><b>Кнопка PiP (картинка в картинке)</b><small>Поверх окна, если её поддерживает браузер и поток</small></span><input type="checkbox" id="showPipButtonSetting"></label>
+      <label class="setting-row"><span><b>Компактный список каналов</b><small>Более плотные строки и аккуратный отступ у архива</small></span><input type="checkbox" id="compactListSetting"></label>
+      <label class="setting-row"><span><b>Показывать логотипы каналов</b><small>Если выключить — логотипы и заглушки скроются полностью</small></span><input type="checkbox" id="showLogosSetting"></label>
+      <div class="settings-footer">
+        <button type="button" id="resetSettingsBtn">Сбросить настройки</button>
+        <button type="button" id="okSettingsBtn" class="btn-primary">ОК</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const PLAYLIST_PRESETS = {
+      denismf:    { shortLabel: 'Основной',    label: 'Основной плейлист', url: 'https://denismf.github.io/iptv/iptvrch.m3u' },
+      avb2055:    { shortLabel: 'AVB2055 IPTV', label: 'AVB2055 IPTV',     url: 'https://raw.githubusercontent.com/AVB2055/IPTV1/refs/heads/main/AVBTV.m3u8' },
+      dimonovich: { shortLabel: 'Dimonovich',   label: 'Dimonovich',       url: 'https://dimonovich.github.io/TV/TV' },
+      loganet:    { shortLabel: 'LoganetTV',    label: 'LoganetTV',        url: 'https://loganettv.github.io/playlists/all.m3u' },
+      ngrch:      { shortLabel: 'Ngrch IPTV',   label: 'Ngrch IPTV',       url: 'https://ngrch.github.io/iptv/ru.m3u' }
+    };
+    const DEFAULT_PRESET = 'denismf';
+    const PICON_TEMPLATE = 'https://abc.doas.top/picons/{id}.png';
+    const DEFAULT_LOGO_SVG = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect x='3' y='7' width='30' height='21' rx='4' fill='none' stroke='%2393c5fd' stroke-width='2.2'/%3E%3Cpath d='M15 13.5 23.5 17.5 15 21.5z' fill='%2393c5fd'/%3E%3Cpath d='M12 32h12' stroke='%2364748b' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E";
+    const CATCHUP_ARCHIVE_GROUP = '__CATCHUP__';
+    const FAVORITES_KEY = 'denismf_iptv_favorites_v1';
+    const PLAYLIST_STATE_KEY = 'denismf_iptv_playlist_source_v1';
+    const SETTINGS_KEY = 'denismf_iptv_settings_v1';
+    const LAST_CHANNEL_KEY = 'denismf_iptv_last_channel_v1';
+    const MUTE_STATE_KEY = 'denismf_iptv_muted_v1';
+    const PLAYLIST_CACHE_KEY = 'denismf_iptv_playlist_cache_v1';
+    const STATUS_AUTOHIDE_MS = 3000;
+    const DIAG_THROTTLE_MS = 2500;
+    const NATIVE_TIMEOUT_MS = 2200;
+    const HLS_SESSION_TIMEOUT_MS = 3800;
+
+    // ---------- localStorage и URL ----------
+    const readJson = (key, fallback) => {
+      try { const raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; }
+      catch { return fallback; }
+    };
+    const writeJson = (key, value) => {
+      try { localStorage.setItem(key, JSON.stringify(value)); } catch {}
+    };
+    const loadFavorites = () => {
+      const parsed = readJson(FAVORITES_KEY, []);
+      return new Set(Array.isArray(parsed) ? parsed.filter(v => typeof v === 'string' && v.trim()) : []);
+    };
+    const cleanUrl = (url) => (typeof url === 'string' ? url.trim() : '');
+    const upgradeToHttps = (url) => cleanUrl(url).replace(/^http:\/\//i, 'https://');
+    const isHttpsPage = () => typeof location !== 'undefined' && location.protocol === 'https:';
+    const isIpv4Literal = (url) => {
+      try { const host = new URL(url).hostname; return /^\d{1,3}(\.\d{1,3}){3}$/.test(host); }
+      catch { return false; }
+    };
+    const getStreamCandidates = (url) => {
+      const original = cleanUrl(url);
+      if (!original) return [];
+      if (!/^http:\/\//i.test(original)) return [original];
+      const httpsUrl = upgradeToHttps(original);
+      if (httpsUrl === original) return [original];
+      if (isHttpsPage()) return [httpsUrl, original];
+      return [original, httpsUrl];
+    };
+    const maskSecretParams = (url) => (typeof url === 'string'
+      ? url.replace(/([?&](token|key|auth|sig|sign|token_id)=)[^&]+/gi, '$1***') : url);
+    const buildPiconUrl = (tvgId, explicitLogo) => {
+      const chosen = cleanUrl(explicitLogo) || (tvgId ? PICON_TEMPLATE.replace(/{id}/g, encodeURIComponent(tvgId.trim())) : '');
+      if (!chosen) return '';
+      return isHttpsPage() ? upgradeToHttps(chosen) : chosen;
+    };
+    const getLogoHost = (url) => { try { return url ? new URL(url).hostname.toLowerCase() : ''; } catch { return ''; } };
+    const getChannelKey = (ch) => (ch ? (ch.rawUrl || ch.url || '') : '');
+    const isFavoriteChannel = (ch) => {
+      if (!ch) return false;
+      const key = getChannelKey(ch);
+      return favorites.has(key) || (ch.url && favorites.has(ch.url));
     };
 
-    const lowerUrl = streamUrl.toLowerCase();
-
-    if (lowerUrl.includes('.mpd')) {
-      if (window.shaka && shaka.Player.isBrowserSupported()) {
-        shakaPlayer = new shaka.Player();
-        await shakaPlayer.attach(video);
-        try {
-          await shakaPlayer.load(streamUrl);
-          await tryPlayWithFallback('DASH');
-          return;
-        } catch {
-          await shakaPlayer.destroy();
-          shakaPlayer = null;
-        }
+    // ---------- Кэш плейлистов ----------
+    const getPlaylistCacheKey = (src) => {
+      if (!src) return '';
+      return src.mode === 'custom' ? `custom:${cleanUrl(src.customUrl)}` : `preset:${src.mode}`;
+    };
+    const isPrimarySource = (src) => Boolean(src && src.mode === DEFAULT_PRESET);
+    const normalizeCacheEntry = (entry) => {
+      if (!entry || typeof entry !== 'object') return null;
+      if (typeof entry.text !== 'string' || !entry.text.trim()) return null;
+      return { key: String(entry.key || ''), url: cleanUrl(entry.url), text: entry.text,
+        fetchedAt: Number(entry.fetchedAt) || 0, channelCount: Number(entry.channelCount) || 0 };
+    };
+    const readPlaylistCacheStore = () => {
+      const raw = readJson(PLAYLIST_CACHE_KEY, null);
+      if (!raw || typeof raw !== 'object') return { primary: null, secondary: null };
+      if ('primary' in raw || 'secondary' in raw) {
+        return { primary: normalizeCacheEntry(raw.primary), secondary: normalizeCacheEntry(raw.secondary) };
       }
-      video.src = streamUrl;
-      await tryPlayWithFallback('Нативный');
-      return;
+      const legacy = normalizeCacheEntry(raw);
+      if (!legacy) return { primary: null, secondary: null };
+      return legacy.key === `preset:${DEFAULT_PRESET}`
+        ? { primary: legacy, secondary: null } : { primary: null, secondary: legacy };
+    };
+    const loadPlaylistCache = (src, targetUrl) => {
+      const store = readPlaylistCacheStore();
+      const entry = isPrimarySource(src) ? store.primary : store.secondary;
+      if (!entry) return null;
+      if (entry.key !== getPlaylistCacheKey(src) || cleanUrl(entry.url) !== cleanUrl(targetUrl)) return null;
+      return entry;
+    };
+    const savePlaylistCache = (src, targetUrl, text, channelCount) => {
+      const store = readPlaylistCacheStore();
+      const nextEntry = { key: getPlaylistCacheKey(src), url: cleanUrl(targetUrl), text,
+        fetchedAt: Date.now(), channelCount: Number(channelCount) || 0 };
+      if (isPrimarySource(src)) store.primary = nextEntry; else store.secondary = nextEntry;
+      writeJson(PLAYLIST_CACHE_KEY, store);
+    };
+    const loadPlaylistSource = () => {
+      const p = readJson(PLAYLIST_STATE_KEY, null);
+      if (!p || typeof p !== 'object') return { mode: DEFAULT_PRESET, customUrl: '' };
+      const mode = typeof p.mode === 'string' && (PLAYLIST_PRESETS[p.mode] || p.mode === 'custom') ? p.mode : DEFAULT_PRESET;
+      return { mode, customUrl: typeof p.customUrl === 'string' ? p.customUrl.trim() : '' };
+    };
+
+    // ---------- Диагностика ----------
+    const diagSeenAt = new Map();
+    const logDiag = (name, payload) => {
+      const now = Date.now();
+      for (const [k, ts] of diagSeenAt.entries()) if (now - ts > DIAG_THROTTLE_MS * 4) diagSeenAt.delete(k);
+      const safePayload = payload && typeof payload === 'object'
+        ? { ...payload, ...(payload.url ? { url: maskSecretParams(payload.url) } : {}) } : payload;
+      const sig = `${name}|${safePayload?.event || ''}|${safePayload?.engine || ''}|${safePayload?.details || safePayload?.code || safePayload?.httpStatus || ''}|${safePayload?.url || ''}`;
+      const last = diagSeenAt.get(sig) || 0;
+      if (now - last < DIAG_THROTTLE_MS) return;
+      diagSeenAt.set(sig, now);
+      console.log(`[IPTV][Diag][${name}]`, safePayload);
+    };
+
+    // ---------- Состояние ----------
+    let playlistSource = loadPlaylistSource();
+    let activeSource = { ...playlistSource };
+    const defaultSettings = {
+      rememberChannel: true, autoPlay: true, autoUpdatePlaylist: false,
+      autoUpdateIntervalHours: 24, showPlaylistBar: false, showPipButton: false,
+      compactList: true, showLogos: true
+    };
+    let settings = { ...defaultSettings, ...readJson(SETTINGS_KEY, {}) };
+    if (typeof settings.rememberChannel !== 'boolean') settings.rememberChannel = true;
+    if (typeof settings.autoPlay !== 'boolean') settings.autoPlay = true;
+    if (typeof settings.autoUpdatePlaylist !== 'boolean') settings.autoUpdatePlaylist = false;
+    if (![0, 6, 24, 168].includes(Number(settings.autoUpdateIntervalHours))) settings.autoUpdateIntervalHours = 24;
+    if (typeof settings.showPlaylistBar !== 'boolean') settings.showPlaylistBar = false;
+    if (typeof settings.showPipButton !== 'boolean') settings.showPipButton = false;
+    if (typeof settings.compactList !== 'boolean') settings.compactList = true;
+    if (typeof settings.showLogos !== 'boolean') settings.showLogos = true;
+    let sortAlphabetical = false;
+    let rawPlaylistText = '';
+    let channels = [];
+    let visibleChannels = [];
+    let favorites = loadFavorites();
+    let hls = null, tsPlayer = null, shakaPlayer = null;
+    let currentChannel = null;
+    let currentCatchupOffsetSec = 0;
+    let currentCatchupWindowSec = 3600;
+    let statusTimer = null;
+    let playSessionId = 0;
+    let playlistLoadId = 0;
+    let playlistAbortController = null;
+    let isAutoMuteFallback = false;
+    let pendingUnmuteOnGesture = false;
+    const deadLogoHosts = new Set();
+    let logoProbeController = { aborted: false, imgs: [], timers: [] };
+    function cancelLogoProbes() {
+      logoProbeController.aborted = true;
+      logoProbeController.timers.forEach(t => clearTimeout(t));
+      logoProbeController.imgs.forEach(img => {
+        img.onload = null; img.onerror = null;
+        try { img.src = ''; } catch {}
+      });
+      logoProbeController = { aborted: false, imgs: [], timers: [] };
     }
 
-    if (lowerUrl.includes('.ts') && !lowerUrl.includes('.m3u8')) {
-      if (window.mpegts && mpegts.isSupported()) {
-        tsPlayer = mpegts.createPlayer({ type: 'mse', isLive: true, url: streamUrl }, {
-          enableWorker: true, liveBufferLatencyChasing: true
-        });
-        tsPlayer.attachMediaElement(video);
-        tsPlayer.load();
-        await tryPlayWithFallback('MPEG-TS');
+    // ---------- DOM ----------
+    const $ = (id) => document.getElementById(id);
+    const aboutBtn = $('aboutBtn');
+    const aboutModal = $('aboutModal');
+    const closeAboutBtn = $('closeAboutBtn');
+    const okAboutBtn = $('okAboutBtn');
+    const video = $('video');
+    const playerArea = $('playerArea');
+    const catchupBar = $('catchupBar');
+    const catchupLiveBtn = $('catchupLiveBtn');
+    const catchupSlider = $('catchupSlider');
+    const catchupLabel = $('catchupLabel');
+    const channelList = $('channelList');
+    const groupFilter = $('groupFilter');
+    const searchInput = $('searchInput');
+    const sortBtn = $('sortBtn');
+    const playlistBtn = $('playlistBtn');
+    const playlistMenu = $('playlistMenu');
+    const customPlaylistInfo = $('customPlaylistInfo');
+    const customPlaylistInput = $('customPlaylistInput');
+    const customActionBtn = $('customActionBtn');
+    const extraToggleBtn = $('extraToggleBtn');
+    const extraPlaylists = $('extraPlaylists');
+    const statusBar = $('statusBar');
+    const refreshBtn = $('refreshBtn');
+    const downloadBtn = $('downloadBtn');
+    const externalPlayerBtn = $('externalPlayerBtn');
+    const copyBtn = $('copyBtn');
+    const openDirectBtn = $('openDirectBtn');
+    const legalBtn = $('legalBtn');
+    const legalModal = $('legalModal');
+    const closeLegalBtn = $('closeLegalBtn');
+    const settingsBtn = $('settingsBtn');
+    const settingsModal = $('settingsModal');
+    const closeSettingsBtn = $('closeSettingsBtn');
+    const rememberChannelSetting = $('rememberChannelSetting');
+    const autoPlaySetting = $('autoPlaySetting');
+    const autoUpdatePlaylistSetting = $('autoUpdatePlaylistSetting');
+    const autoUpdateIntervalSetting = $('autoUpdateIntervalSetting');
+    const showPlaylistBarSetting = $('showPlaylistBarSetting');
+    const showPipButtonSetting = $('showPipButtonSetting');
+    const compactListSetting = $('compactListSetting');
+    const showLogosSetting = $('showLogosSetting');
+    const resetSettingsBtn = $('resetSettingsBtn');
+    const okSettingsBtn = $('okSettingsBtn');
+    const activePlaylistLabel = $('activePlaylistLabel');
+    const prevChannelBtn = $('prevChannelBtn');
+    const nextChannelBtn = $('nextChannelBtn');
+    const pipBtn = $('pipBtn');
 
-        tsPlayer.on(mpegts.Events.ERROR, async () => {
-          if (tsPlayer) { tsPlayer.destroy(); tsPlayer = null; }
-          video.src = streamUrl;
-          await tryPlayWithFallback('Нативный');
-        });
+    customPlaylistInput.value = playlistSource.customUrl;
+    video.muted = Boolean(readJson(MUTE_STATE_KEY, false));
+
+    // ---------- Статус ----------
+    const getSourceShortLabel = (src) => (src.mode === 'custom' ? 'Свой' : (PLAYLIST_PRESETS[src.mode] || PLAYLIST_PRESETS[DEFAULT_PRESET]).shortLabel);
+    const getSourceUrl = (src) => (src.mode === 'custom' ? src.customUrl : (PLAYLIST_PRESETS[src.mode] || PLAYLIST_PRESETS[DEFAULT_PRESET]).url);
+    const getActivePlaylistUrl = () => getSourceUrl(activeSource);
+
+    function scheduleStatusTimer(fn, delayMs) {
+      if (statusTimer) { clearTimeout(statusTimer); statusTimer = null; }
+      statusTimer = setTimeout(() => { statusTimer = null; fn(); }, delayMs);
+    }
+    function showStatus(text, options = {}) {
+      const { holdBannerMs = 0 } = options;
+      statusBar.textContent = text;
+      statusBar.classList.remove('hidden');
+      const duration = holdBannerMs > 0 ? holdBannerMs : STATUS_AUTOHIDE_MS;
+      scheduleStatusTimer(() => statusBar.classList.add('hidden'), duration);
+    }
+    async function copyTextSafe(text, okMsg) {
+      if (!text) { showStatus('Нет ссылки для копирования'); return; }
+      try {
+        if (navigator.clipboard && window.isSecureContext && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(text); showStatus(okMsg); return;
+        }
+      } catch {}
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text; ta.setAttribute('readonly', '');
+        ta.style.cssText = 'position:fixed;top:-9999px;left:-9999px;';
+        document.body.appendChild(ta); ta.focus(); ta.select(); ta.setSelectionRange(0, ta.value.length);
+        const ok = document.execCommand('copy'); ta.remove();
+        if (ok) { showStatus(okMsg); return; }
+      } catch {}
+      showStatus('Не удалось скопировать ссылку');
+    }
+
+    // ---------- Catchup ----------
+    const hasCatchup = (ch) => Boolean(ch && (ch.catchup || ch.catchupSource));
+    function formatCatchupOffset(offsetSec) {
+      if (!offsetSec || offsetSec <= 0) return 'LIVE';
+      const targetDate = new Date(Date.now() - offsetSec * 1000);
+      const timeStr = targetDate.toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
+      const dateStr = targetDate.toLocaleDateString('ru-RU', { day: '2-digit', month: '2-digit' });
+      const days = Math.floor(offsetSec / 86400);
+      const remHours = Math.floor((offsetSec % 86400) / 3600);
+      if (days >= 1) return `-${days}д${remHours ? ` ${remHours}ч` : ''} (${dateStr} ${timeStr})`;
+      const mins = Math.round(offsetSec / 60);
+      if (mins < 60) return `-${mins}м (${timeStr})`;
+      const hrs = Math.floor(mins / 60);
+      const remMins = mins % 60;
+      return `-${hrs}ч${remMins ? ` ${remMins}м` : ''} (${timeStr})`;
+    }
+    const getCatchupMaxSec = (ch) => Math.max(1, Math.min(14, parseInt(ch?.catchupDays, 10) || 3)) * 86400;
+    function syncCatchupBar() {
+      const enabled = hasCatchup(currentChannel);
+      catchupBar.classList.toggle('open', enabled);
+      if (!enabled) return;
+      const maxSec = getCatchupMaxSec(currentChannel);
+      if (!currentCatchupWindowSec || currentCatchupWindowSec > maxSec) currentCatchupWindowSec = Math.min(3600, maxSec);
+      if (currentCatchupOffsetSec > currentCatchupWindowSec) currentCatchupWindowSec = Math.min(maxSec, currentCatchupOffsetSec);
+      const clamped = Math.max(0, Math.min(maxSec, currentCatchupOffsetSec));
+      currentCatchupOffsetSec = clamped;
+      catchupSlider.min = '0'; catchupSlider.max = String(currentCatchupWindowSec); catchupSlider.value = String(clamped);
+      catchupLiveBtn.classList.toggle('active', clamped === 0);
+      catchupLabel.textContent = formatCatchupOffset(clamped);
+      catchupBar.querySelectorAll('[data-catchup-step]').forEach(btn => {
+        const stepSec = Math.abs(Number(btn.dataset.catchupStep) || 0);
+        btn.classList.toggle('is-hidden', stepSec > maxSec);
+        btn.classList.toggle('active', clamped > 0 && stepSec === currentCatchupWindowSec);
+      });
+    }
+    function seekCatchupOffset(offsetSec, windowSec = null) {
+      if (!currentChannel || !hasCatchup(currentChannel)) return;
+      const maxSec = getCatchupMaxSec(currentChannel);
+      if (offsetSec <= 0) { currentCatchupOffsetSec = 0; currentCatchupWindowSec = Math.min(3600, maxSec); }
+      else {
+        if (windowSec) currentCatchupWindowSec = Math.max(60, Math.min(maxSec, Math.round(windowSec)));
+        currentCatchupOffsetSec = Math.max(0, Math.min(maxSec, Math.round(offsetSec)));
+      }
+      syncCatchupBar();
+      playChannel(currentChannel, null, { catchupOffsetSec: currentCatchupOffsetSec });
+    }
+    function buildCatchupUrl(channel, offsetSec) {
+      const baseUrl = cleanUrl(channel?.url);
+      if (!baseUrl || !offsetSec || offsetSec <= 0) return baseUrl;
+      const mode = (channel.catchup || 'append').toLowerCase();
+      const source = cleanUrl(channel.catchupSource);
+      const nowSec = Math.floor(Date.now() / 1000);
+      const startSec = nowSec - offsetSec;
+      const isoStart = new Date(startSec * 1000).toISOString();
+      const isoEnd = new Date(nowSec * 1000).toISOString();
+      const applyTokens = (tpl) => tpl
+        .replace(/\$\{offset\}|\{offset\}/gi, String(offsetSec))
+        .replace(/\$\{timestamp\}|\$\{utc\}|\{utc\}/gi, String(startSec))
+        .replace(/\$\{start\}|\{start\}/gi, String(startSec))
+        .replace(/\$\{end\}|\{end\}/gi, String(nowSec))
+        .replace(/\$\{lutc\}|\{lutc\}/gi, String(startSec))
+        .replace(/\$\{iso_start\}|\{iso_start\}/gi, encodeURIComponent(isoStart))
+        .replace(/\$\{iso_end\}|\{iso_end\}/gi, encodeURIComponent(isoEnd));
+      if (source) {
+        const expanded = applyTokens(source);
+        if (/^https?:\/\//i.test(expanded)) return expanded;
+        if (mode === 'append' || expanded.startsWith('?') || expanded.startsWith('&')) {
+          const sep = baseUrl.includes('?') ? (expanded.startsWith('?') ? '&' : '') : (expanded.startsWith('&') ? '?' : '');
+          const normalized = expanded.startsWith('?') && baseUrl.includes('?') ? '&' + expanded.slice(1) : expanded;
+          return `${baseUrl}${sep}${normalized}`;
+        }
+        return `${baseUrl.replace(/\/+$/, '')}/${expanded.replace(/^\/+/, '')}`;
+      }
+      const sep = baseUrl.includes('?') ? '&' : '?';
+      if (mode === 'shift') return `${baseUrl}${sep}shift=${offsetSec}`;
+      if (mode === 'flussonic') return `${baseUrl.replace(/\/index\.m3u8.*$/i, '')}/archive-${startSec}-${offsetSec}.m3u8`;
+      return `${baseUrl}${sep}utc=${startSec}&lutc=${nowSec}`;
+    }
+
+    // ---------- Меню плейлиста ----------
+    function positionPlaylistMenu() {
+      if (!playlistMenu.classList.contains('open')) return;
+      const pad = 8;
+      const btnRect = playlistBtn.getBoundingClientRect();
+      const top = Math.max(pad, Math.round(btnRect.bottom + 6));
+      if (window.innerWidth <= 768) {
+        playlistMenu.style.left = `${pad}px`; playlistMenu.style.right = `${pad}px`;
+        playlistMenu.style.width = 'auto'; playlistMenu.style.top = `${top}px`;
+        playlistMenu.style.maxHeight = `${Math.max(180, window.innerHeight - top - pad)}px`;
         return;
       }
-      video.src = streamUrl;
-      await tryPlayWithFallback('Нативный');
-      return;
+      const desiredWidth = 368;
+      const width = Math.min(desiredWidth, window.innerWidth - pad * 2);
+      const left = Math.min(Math.max(pad, Math.round(btnRect.left)), Math.max(pad, window.innerWidth - width - pad));
+      playlistMenu.style.right = 'auto';
+      playlistMenu.style.left = `${left}px`;
+      playlistMenu.style.top = `${top}px`;
+      playlistMenu.style.width = `${width}px`;
+      playlistMenu.style.maxHeight = `${Math.max(180, window.innerHeight - top - pad)}px`;
+    }
+    function closePlaylistMenu() {
+      playlistMenu.classList.remove('open');
+      playlistBtn.setAttribute('aria-expanded', 'false');
+    }
+    function syncPlaylistMenuUI() {
+      document.querySelectorAll('.playlist-option').forEach(btn => {
+        const preset = btn.dataset.preset;
+        if (!preset) return;
+        const info = PLAYLIST_PRESETS[preset];
+        const small = btn.querySelector(`[data-preset-url="${preset}"]`);
+        if (small && info) small.textContent = info.url;
+        btn.classList.toggle('active', activeSource.mode === preset);
+      });
+      const isCustomActive = activeSource.mode === 'custom';
+      customPlaylistInfo.textContent = isCustomActive
+        ? `Свой плейлист: ${activeSource.customUrl}`
+        : 'Свой плейлист: не задан';
+      activePlaylistLabel.textContent = getSourceShortLabel(activeSource);
+    }
+    async function selectSourceAndLoad(source) {
+      activeSource = { ...source };
+      playlistSource = { ...source };
+      writeJson(PLAYLIST_STATE_KEY, playlistSource);
+      syncPlaylistMenuUI();
+      closePlaylistMenu();
+      await loadPlaylist(true);
+    }
+    async function applyCustomPlaylist() {
+      const url = cleanUrl(customPlaylistInput.value);
+      if (!url) { showStatus('Введите ссылку на плейлист'); return; }
+      if (!/^https?:\/\//i.test(url)) { showStatus('Ссылка должна начинаться с http:// или https://'); return; }
+      playlistSource = { mode: 'custom', customUrl: url };
+      writeJson(PLAYLIST_STATE_KEY, playlistSource);
+      await selectSourceAndLoad(playlistSource);
+      customPlaylistInput.value = url;
+      syncPlaylistMenuUI();
     }
 
-    if (Hls.isSupported()) {
-      hls = new Hls({ enableWorker: true, lowLatencyMode: true });
-      hls.loadSource(streamUrl);
-      hls.attachMedia(video);
-      hls.on(Hls.Events.MANIFEST_PARSED, async () => {
-        await tryPlayWithFallback('HLS');
-      });
-      hls.on(Hls.Events.ERROR, async (e, data) => {
-        if (data.fatal) {
-          hls.destroy();
-          hls = null;
-          video.src = streamUrl;
-          await tryPlayWithFallback('Нативный');
+    // ---------- Настройки ----------
+    function applySettings() {
+      document.body.classList.toggle('playlist-bar-enabled', settings.showPlaylistBar);
+      document.body.classList.toggle('hide-pip-button', !settings.showPipButton);
+      document.body.classList.toggle('compact-list', settings.compactList);
+      document.body.classList.toggle('hide-channel-logos', !settings.showLogos);
+      rememberChannelSetting.checked = settings.rememberChannel;
+      autoPlaySetting.checked = settings.autoPlay;
+      autoUpdatePlaylistSetting.checked = settings.autoUpdatePlaylist;
+      autoUpdateIntervalSetting.value = String(settings.autoUpdateIntervalHours);
+      showPlaylistBarSetting.checked = settings.showPlaylistBar;
+      showPipButtonSetting.checked = settings.showPipButton;
+      compactListSetting.checked = settings.compactList;
+      showLogosSetting.checked = settings.showLogos;
+      updatePipButton();
+    }
+    function saveSettings() {
+      writeJson(SETTINGS_KEY, settings);
+      applySettings();
+    }
+    function updatePipButton() {
+      const canPip = Boolean(document.pictureInPictureEnabled || (video.webkitSetPresentationMode));
+      pipBtn.disabled = !(settings.showPipButton && canPip && currentChannel);
+    }
+
+    // ---------- Модальные окна ----------
+    function openModal(m) { m.classList.add('open'); }
+    function closeModal(m) { m.classList.remove('open'); }
+    aboutBtn.addEventListener('click', () => openModal(aboutModal));
+    closeAboutBtn.addEventListener('click', () => closeModal(aboutModal));
+    okAboutBtn.addEventListener('click', () => closeModal(aboutModal));
+    aboutModal.addEventListener('click', (e) => { if (e.target === aboutModal) closeModal(aboutModal); });
+    legalBtn.addEventListener('click', () => openModal(legalModal));
+    closeLegalBtn.addEventListener('click', () => closeModal(legalModal));
+    legalModal.addEventListener('click', (e) => { if (e.target === legalModal) closeModal(legalModal); });
+    settingsBtn.addEventListener('click', () => { applySettings(); openModal(settingsModal); });
+    closeSettingsBtn.addEventListener('click', () => closeModal(settingsModal));
+    okSettingsBtn.addEventListener('click', () => {
+      settings.rememberChannel = rememberChannelSetting.checked;
+      settings.autoPlay = autoPlaySetting.checked;
+      settings.autoUpdatePlaylist = autoUpdatePlaylistSetting.checked;
+      settings.autoUpdateIntervalHours = Number(autoUpdateIntervalSetting.value);
+      settings.showPlaylistBar = showPlaylistBarSetting.checked;
+      settings.showPipButton = showPipButtonSetting.checked;
+      settings.compactList = compactListSetting.checked;
+      settings.showLogos = showLogosSetting.checked;
+      saveSettings();
+      closeModal(settingsModal);
+      showStatus('Настройки сохранены');
+    });
+    resetSettingsBtn.addEventListener('click', () => {
+      settings = { ...defaultSettings };
+      saveSettings();
+      showStatus('Настройки сброшены');
+    });
+    settingsModal.addEventListener('click', (e) => { if (e.target === settingsModal) closeModal(settingsModal); });
+
+    // ---------- Избранное ----------
+    function saveFavorites() { writeJson(FAVORITES_KEY, Array.from(favorites)); }
+    function toggleFavorite(ch, event) {
+      event.stopPropagation();
+      const key = getChannelKey(ch);
+      if (favorites.has(key)) favorites.delete(key);
+      else favorites.add(key);
+      saveFavorites();
+      populateGroups(getGroupsFromChannels());
+      renderChannels();
+      showStatus(favorites.has(key) ? '★ Канал добавлен в избранное' : '☆ Канал удалён из избранного');
+    }
+
+    // ---------- Группы и список ----------
+    function getGroupsFromChannels() {
+      const seen = new Set(); const groups = [];
+      channels.forEach(ch => { const g = ch.group || 'Общие'; if (!seen.has(g)) { seen.add(g); groups.push(g); } });
+      return groups;
+    }
+    function populateGroups(groups) {
+      const prevVal = groupFilter.value;
+      groupFilter.innerHTML = '<option value="">Все категории</option>';
+      if (favorites.size > 0) {
+        const favOpt = document.createElement('option');
+        favOpt.value = '__FAV__'; favOpt.textContent = `★ Избранное (${favorites.size})`;
+        groupFilter.appendChild(favOpt);
+      }
+      groups.forEach(g => { const opt = document.createElement('option'); opt.value = g; opt.textContent = g; groupFilter.appendChild(opt); });
+      const archiveCount = channels.filter(hasCatchup).length;
+      if (archiveCount > 0) {
+        const archOpt = document.createElement('option');
+        archOpt.value = CATCHUP_ARCHIVE_GROUP; archOpt.textContent = `⏪ Архивы (${archiveCount})`;
+        groupFilter.appendChild(archOpt);
+      }
+      if ([...groupFilter.options].some(o => o.value === prevVal)) groupFilter.value = prevVal;
+      else if (prevVal === '__FAV__' || prevVal === CATCHUP_ARCHIVE_GROUP) groupFilter.value = '';
+    }
+    function createChannelElement(ch) {
+      const isFav = isFavoriteChannel(ch);
+      const el = document.createElement('div');
+      el.className = 'channel-item';
+      if (currentChannel && getChannelKey(currentChannel) === getChannelKey(ch)) el.classList.add('active');
+      el.tabIndex = 0;
+
+      const logoHost = getLogoHost(ch.logo);
+      if (settings.showLogos) {
+        const logoImg = document.createElement('img');
+        logoImg.className = 'channel-logo';
+        logoImg.loading = 'lazy'; logoImg.alt = '';
+        if (logoHost && deadLogoHosts.has(logoHost)) {
+          logoImg.src = DEFAULT_LOGO_SVG; logoImg.classList.add('is-fallback');
+        } else {
+          logoImg.src = ch.logo || DEFAULT_LOGO_SVG;
+          if (!ch.logo) logoImg.classList.add('is-fallback');
+          logoImg.addEventListener('error', () => {
+            if (logoHost) deadLogoHosts.add(logoHost);
+            logoImg.src = DEFAULT_LOGO_SVG; logoImg.classList.add('is-fallback');
+          });
         }
+        el.appendChild(logoImg);
+      }
+
+      const infoEl = document.createElement('div'); infoEl.className = 'channel-info';
+      const nameEl = document.createElement('div'); nameEl.className = 'channel-name';
+      nameEl.textContent = ch.name;
+      if (hasCatchup(ch)) {
+        const pill = document.createElement('span'); pill.className = 'catchup-pill';
+        pill.textContent = `архив${ch.catchupDays ? ` ${ch.catchupDays}д` : ''}`;
+        nameEl.appendChild(pill);
+      }
+      const groupEl = document.createElement('div'); groupEl.className = 'channel-group';
+      groupEl.textContent = ch.group;
+      infoEl.appendChild(nameEl); infoEl.appendChild(groupEl);
+
+      const favBtn = document.createElement('button');
+      favBtn.type = 'button'; favBtn.className = `fav-btn ${isFav ? 'active' : ''}`;
+      favBtn.title = isFav ? 'Убрать из избранного' : 'В избранное';
+      favBtn.setAttribute('aria-label', 'Избранное');
+      favBtn.textContent = isFav ? '★' : '☆';
+      favBtn.addEventListener('click', (e) => toggleFavorite(ch, e));
+
+      el.appendChild(infoEl); el.appendChild(favBtn);
+      el.addEventListener('click', () => playChannel(ch, el));
+      el.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); playChannel(ch, el); } });
+      return el;
+    }
+    function renderChannels() {
+      const query = searchInput.value.toLowerCase().trim();
+      const selectedGroup = groupFilter.value;
+      channelList.innerHTML = '';
+      let list = channels.filter(ch => {
+        const isFav = isFavoriteChannel(ch);
+        const matchesName = !query || ch.name.toLowerCase().includes(query);
+        const matchesGroup = !selectedGroup ||
+          (selectedGroup === '__FAV__' ? isFav
+            : selectedGroup === CATCHUP_ARCHIVE_GROUP ? hasCatchup(ch)
+            : ch.group === selectedGroup);
+        return matchesName && matchesGroup;
       });
-    } else {
-      video.src = streamUrl;
-      await tryPlayWithFallback('Нативный');
+      if (sortAlphabetical) list = [...list].sort((a, b) => a.name.localeCompare(b.name, 'ru'));
+      visibleChannels = list;
+      sortBtn.classList.toggle('sort-active', sortAlphabetical);
+      sortBtn.setAttribute('aria-pressed', sortAlphabetical ? 'true' : 'false');
+
+      if (!list.length) {
+        const empty = document.createElement('div'); empty.className = 'empty-list';
+        if (selectedGroup === '__FAV__') empty.textContent = favorites.size === 0
+          ? 'В избранном пока пусто. Нажмите ★ у любого канала — он появится здесь.'
+          : 'В избранном нет каналов, подходящих под фильтр.';
+        else if (selectedGroup === CATCHUP_ARCHIVE_GROUP) empty.textContent = 'Каналов с поддержкой архива не найдено.';
+        else empty.textContent = 'Каналы не найдены.';
+        channelList.appendChild(empty); return;
+      }
+      list.forEach(ch => channelList.appendChild(createChannelElement(ch)));
+      updatePipButton();
     }
-  }
 
-  function stepChannel(delta) {
-    if (!visibleChannels.length) return;
-    if (!currentChannel) { playChannel(visibleChannels[0]); return; }
-    const idx = visibleChannels.findIndex(c => c.url === currentChannel.url);
-    const nextIdx = idx === -1 ? 0 : (idx + delta + visibleChannels.length) % visibleChannels.length;
-    playChannel(visibleChannels[nextIdx]);
-  }
+    // ---------- Загрузка плейлиста ----------
+    async function loadPlaylist(isManual = false) {
+      const loadId = ++playlistLoadId;
+      if (playlistAbortController) playlistAbortController.abort();
+      playlistAbortController = new AbortController();
+      const targetUrl = getSourceUrl(activeSource);
+      if (!targetUrl) { showStatus('Не задан адрес плейлиста'); return; }
 
-  refreshBtn.addEventListener('click', () => loadPlaylist(true));
+      cancelLogoProbes();
+      showStatus(isManual ? 'Обновление плейлиста...' : 'Загрузка плейлиста...', { holdBannerMs: 2000 });
 
-  searchInput.addEventListener('input', renderChannels);
-  groupFilter.addEventListener('change', () => {
-    if (groupFilter.value !== '') {
-      showOnlyFavorites = false;
-      localStorage.setItem(FAV_FILTER_KEY, '0');
-      updateFavUi();
+      if (!isManual) {
+        const cached = loadPlaylistCache(activeSource, targetUrl);
+        if (cached && cached.text) {
+          parseM3U(cached.text);
+          showStatus(`Из кэша: ${channels.length} каналов • ${new Date(cached.fetchedAt).toLocaleString('ru-RU')}`);
+          await maybeRestoreLastChannel();
+          return;
+        }
+      }
+
+      try {
+        const response = await fetch(`${targetUrl}?t=${Date.now()}`, { signal: playlistAbortController.signal });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const text = await response.text();
+        if (loadId !== playlistLoadId) return;
+        rawPlaylistText = text;
+        parseM3U(text);
+        savePlaylistCache(activeSource, targetUrl, text, channels.length);
+        const timeStr = new Date().toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
+        showStatus(`Каналов: ${channels.length} • ${timeStr}`);
+        await maybeRestoreLastChannel();
+      } catch (err) {
+        if (err.name === 'AbortError') return;
+        const cached = loadPlaylistCache(activeSource, targetUrl);
+        if (cached && cached.text) {
+          parseM3U(cached.text);
+          showStatus(`Сеть недоступна, показан кэш (${channels.length} каналов)`);
+          await maybeRestoreLastChannel();
+        } else {
+          showStatus('Ошибка загрузки плейлиста: ' + err.message);
+        }
+      }
     }
-    renderChannels();
-  });
 
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') { legalModal.classList.remove('open'); return; }
-    const tag = document.activeElement && document.activeElement.tagName;
-    const isTyping = tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA';
-
-    if (!isTyping && e.key === '/') { e.preventDefault(); searchInput.focus(); return; }
-    if (isTyping) return;
-
-    if (e.key === 'ArrowDown') { e.preventDefault(); stepChannel(1); }
-    else if (e.key === 'ArrowUp') { e.preventDefault(); stepChannel(-1); }
-    else if (e.key.toLowerCase() === 'f') {
-      e.preventDefault();
-      if (!document.fullscreenElement) playerArea.requestFullscreen?.().catch(() => {});
-      else document.exitFullscreen?.().catch(() => {});
-    } else if (e.key.toLowerCase() === 'm') {
-      e.preventDefault();
-      video.muted = !video.muted;
+    function extractAttr(line, attrName) {
+      const m = line.match(new RegExp(`${attrName}="([^"]*)"`, 'i'));
+      return m ? m[1].trim() : '';
     }
-  });
+    function parseM3U(data) {
+      const lines = data.split(/\r?\n/);
+      const parsed = [];
+      let current = {};
+      for (let line of lines) {
+        line = line.trim(); if (!line) continue;
+        if (line.startsWith('#EXTINF:')) {
+          const idMatch = line.match(/tvg-id="([^"]*)"/i);
+          const logoMatch = line.match(/tvg-logo="([^"]*)"/i);
+          const groupMatch = line.match(/group-title="([^"]*)"/i);
+          const commaIdx = line.indexOf(',');
+          const name = commaIdx >= 0 ? line.slice(commaIdx + 1).trim() : '';
+          const tvgId = idMatch ? idMatch[1].trim() : '';
+          const explicitLogo = logoMatch ? logoMatch[1].trim() : '';
+          const group = groupMatch && groupMatch[1] ? groupMatch[1].trim() : 'Общие';
+          current = {
+            name: name || 'Без названия', tvgId,
+            logo: buildPiconUrl(tvgId, explicitLogo),
+            group,
+            catchup: extractAttr(line, 'catchup'),
+            catchupDays: extractAttr(line, 'catchup-days'),
+            catchupSource: extractAttr(line, 'catchup-source')
+          };
+        } else if (line.startsWith('#EXTVLCOPT:')) {
+          // уже покрыто
+        } else if (!line.startsWith('#')) {
+          current.rawUrl = line;
+          current.url = isHttpsPage() ? upgradeToHttps(line) : line;
+          parsed.push(current);
+          current = {};
+        }
+      }
+      channels = parsed;
+      populateGroups(getGroupsFromChannels());
+      renderChannels();
+      probeLogoHosts(channels);
+    }
 
-  updateFavUi();
-  loadPlaylist();
-</script>
+    // ---------- Пробник логотипов ----------
+    function probeLogoHosts(list) {
+      cancelLogoProbes();
+      const ctrl = logoProbeController;
+      const seen = new Map();
+      for (const ch of list) {
+        const host = getLogoHost(ch?.logo);
+        if (host && !deadLogoHosts.has(host) && !seen.has(host)) seen.set(host, ch.logo);
+        if (seen.size >= 16) break;
+      }
+      if (!seen.size) return;
+      const run = () => {
+        if (ctrl.aborted) return;
+        seen.forEach((src, host) => {
+          const img = new Image(); img.decoding = 'async';
+          ctrl.imgs.push(img);
+          const timer = setTimeout(() => {
+            if (ctrl.aborted) return;
+            img.onload = null; img.onerror = null;
+            try { img.src = ''; } catch {}
+            deadLogoHosts.add(host);
+          }, 1200);
+          ctrl.timers.push(timer);
+          const finish = (ok) => { clearTimeout(timer); if (ctrl.aborted) return; if (!ok) deadLogoHosts.add(host); };
+          img.onload = () => finish(true);
+          img.onerror = () => finish(false);
+          img.src = src;
+        });
+      };
+      if (typeof requestIdleCallback === 'function') {
+        const id = requestIdleCallback(run, { timeout: 600 });
+        ctrl.timers.push(id);
+      } else {
+        ctrl.timers.push(setTimeout(run, 120));
+      }
+    }
+
+    // ---------- Восстановление последнего канала ----------
+    async function maybeRestoreLastChannel() {
+      if (!channels.length) return;
+      if (settings.rememberChannel) {
+        const savedKey = readJson(LAST_CHANNEL_KEY, '');
+        if (savedKey) {
+          const found = channels.find(ch => getChannelKey(ch) === savedKey || ch.url === savedKey);
+          if (found) {
+            const idx = visibleChannels.findIndex(c => getChannelKey(c) === getChannelKey(found));
+            const el = idx >= 0 ? channelList.children[idx] : null;
+            await playChannel(found, el || null, { autoStartMuted: !settings.autoPlay });
+            return;
+          }
+        }
+      }
+      if (settings.autoPlay) {
+        const first = visibleChannels[0] || channels[0];
+        await playChannel(first, null, { autoStartMuted: true });
+      }
+    }
+
+    // ---------- Воспроизведение ----------
+    async function destroyPlayers() {
+      if (hls) { hls.destroy(); hls = null; }
+      if (tsPlayer) { try { tsPlayer.pause(); tsPlayer.unload(); tsPlayer.detachMediaElement(); tsPlayer.destroy(); } catch {} tsPlayer = null; }
+      if (shakaPlayer) { try { await shakaPlayer.destroy(); } catch {} shakaPlayer = null; }
+      video.onerror = null;
+      video.removeAttribute('src');
+      video.load();
+    }
+
+    function detectStreamInfo(url) {
+      const lower = url.toLowerCase();
+      if (lower.includes('.mpd')) return 'dash';
+      if (lower.includes('.ts') && !lower.includes('.m3u8')) return 'mpegts';
+      if (lower.includes('.m3u8')) return 'hls';
+      return 'native';
+    }
+
+    async function playChannel(channel, element = null, options = {}) {
+      const { autoStartMuted = false, catchupOffsetSec = 0 } = options;
+      const sessionId = ++playSessionId;
+      currentChannel = channel;
+      writeJson(LAST_CHANNEL_KEY, getChannelKey(channel));
+
+      document.querySelectorAll('.channel-item').forEach(i => i.classList.remove('active'));
+      if (element) element.classList.add('active');
+      else {
+        const items = [...channelList.querySelectorAll('.channel-item')];
+        const idx = visibleChannels.findIndex(c => getChannelKey(c) === getChannelKey(channel));
+        if (idx >= 0 && items[idx]) {
+          items[idx].classList.add('active');
+          items[idx].scrollIntoView({ block: 'nearest' });
+        }
+      }
+
+      currentCatchupOffsetSec = hasCatchup(channel) ? Math.max(0, catchupOffsetSec) : 0;
+      syncCatchupBar();
+      updatePipButton();
+
+      const liveUrl = cleanUrl(channel.url);
+      const streamUrl = currentCatchupOffsetSec > 0
+        ? buildCatchupUrl(channel, currentCatchupOffsetSec)
+        : liveUrl;
+
+      await destroyPlayers();
+      video.muted = autoStartMuted ? true : Boolean(readJson(MUTE_STATE_KEY, false));
+      showStatus(`▶ ${channel.name}${currentCatchupOffsetSec > 0 ? ` • архив ${formatCatchupOffset(currentCatchupOffsetSec)}` : ''}`);
+
+      const candidates = getStreamCandidates(streamUrl);
+      const primaryUrl = candidates[0] || streamUrl;
+
+      const tryPlayWithFallback = async (label) => {
+        try {
+          await video.play();
+          if (sessionId !== playSessionId) return;
+          writeJson(MUTE_STATE_KEY, video.muted);
+          showStatus(video.muted
+            ? `▶ ${channel.name} • ${label} (звук выключен до клика)`
+            : `▶ ${channel.name} • ${label}`);
+        } catch {
+          if (!video.muted) {
+            video.muted = true;
+            try {
+              await video.play();
+              if (sessionId !== playSessionId) return;
+              isAutoMuteFallback = true;
+              pendingUnmuteOnGesture = true;
+              showStatus(`▶ ${channel.name} • ${label} (без звука из-за правил браузера)`);
+              return;
+            } catch {}
+          }
+          showStatus(`▶ ${channel.name} — нажмите Play для запуска`);
+        }
+      };
+
+      const kind = detectStreamInfo(primaryUrl);
+      logDiag('play', { channel: channel.name, url: primaryUrl, engine: kind });
+
+      if (kind === 'dash') {
+        if (window.shaka && shaka.Player.isBrowserSupported()) {
+          try {
+            shakaPlayer = new shaka.Player();
+            await shakaPlayer.attach(video);
+            await shakaPlayer.load(primaryUrl);
+            await tryPlayWithFallback('DASH');
+            return;
+          } catch {
+            try { await shakaPlayer?.destroy(); } catch {}
+            shakaPlayer = null;
+          }
+        }
+        video.src = primaryUrl;
+        await tryPlayWithFallback('Нативный');
+        return;
+      }
+
+      if (kind === 'mpegts') {
+        if (window.mpegts && mpegts.isSupported()) {
+          tsPlayer = mpegts.createPlayer({ type: 'mse', isLive: true, url: primaryUrl }, {
+            enableWorker: true, liveBufferLatencyChasing: true
+          });
+          tsPlayer.attachMediaElement(video);
+          tsPlayer.load();
+          await tryPlayWithFallback('MPEG-TS');
+          tsPlayer.on(mpegts.Events.ERROR, async () => {
+            if (sessionId !== playSessionId) return;
+            if (tsPlayer) { try { tsPlayer.destroy(); } catch {} tsPlayer = null; }
+            video.src = primaryUrl;
+            await tryPlayWithFallback('Нативный');
+          });
+          return;
+        }
+        video.src = primaryUrl;
+        await tryPlayWithFallback('Нативный');
+        return;
+      }
+
+      if (Hls.isSupported()) {
+        hls = new Hls({ enableWorker: true, lowLatencyMode: true });
+        let started = false;
+        const sessionTimeout = setTimeout(() => {
+          if (started || sessionId !== playSessionId) return;
+          logDiag('hls-timeout', { channel: channel.name, url: primaryUrl });
+          try { hls?.destroy(); } catch {}
+          hls = null;
+          video.src = primaryUrl;
+          tryPlayWithFallback('Нативный');
+        }, HLS_SESSION_TIMEOUT_MS);
+        hls.loadSource(primaryUrl);
+        hls.attachMedia(video);
+        hls.on(Hls.Events.MANIFEST_PARSED, async () => {
+          started = true; clearTimeout(sessionTimeout);
+          if (sessionId !== playSessionId) return;
+          await tryPlayWithFallback('HLS');
+        });
+        hls.on(Hls.Events.ERROR, async (e, data) => {
+          if (sessionId !== playSessionId) return;
+          if (data.fatal) {
+            clearTimeout(sessionTimeout);
+            try { hls?.destroy(); } catch {}
+            hls = null;
+            video.src = primaryUrl;
+            await tryPlayWithFallback('Нативный');
+          }
+        });
+      } else {
+        video.src = primaryUrl;
+        await tryPlayWithFallback('Нативный');
+      }
+    }
+
+    // ---------- Навигация и хоткеи ----------
+    function stepChannel(delta) {
+      if (!visibleChannels.length) return;
+      if (!currentChannel) { playChannel(visibleChannels[0]); return; }
+      const idx = visibleChannels.findIndex(c => getChannelKey(c) === getChannelKey(currentChannel));
+      const nextIdx = idx === -1 ? 0 : (idx + delta + visibleChannels.length) % visibleChannels.length;
+      playChannel(visibleChannels[nextIdx]);
+    }
+
+    // ---------- Кнопки ----------
+    sortBtn.addEventListener('click', () => {
+      sortAlphabetical = !sortAlphabetical;
+      renderChannels();
+      showStatus(sortAlphabetical ? 'Сортировка: по алфавиту' : 'Сортировка: как в плейлисте');
+    });
+    refreshBtn.addEventListener('click', () => loadPlaylist(true));
+    prevChannelBtn.addEventListener('click', () => stepChannel(-1));
+    nextChannelBtn.addEventListener('click', () => stepChannel(1));
+    downloadBtn.addEventListener('click', () => {
+      const url = getActivePlaylistUrl();
+      if (!url) { showStatus('Нет ссылки для скачивания'); return; }
+      const a = document.createElement('a');
+      a.href = url; a.download = 'playlist.m3u'; a.target = '_blank'; a.rel = 'noopener';
+      document.body.appendChild(a); a.click(); a.remove();
+      showStatus('Скачивание плейлиста...');
+    });
+    externalPlayerBtn.addEventListener('click', () => {
+      const url = getActivePlaylistUrl();
+      if (!url) return;
+      window.open(`vlc://${url}`, '_blank');
+      showStatus('Открытие во внешнем плеере...');
+    });
+    openDirectBtn.addEventListener('click', () => {
+      if (!currentChannel) return;
+      window.open(currentChannel.url, '_blank', 'noopener');
+    });
+    copyBtn.addEventListener('click', () => {
+      if (!currentChannel) return;
+      copyTextSafe(currentChannel.url, 'Ссылка потока скопирована');
+    });
+    pipBtn.addEventListener('click', async () => {
+      try {
+        if (document.pictureInPictureElement) await document.exitPictureInPicture();
+        else if (document.pictureInPictureEnabled) await video.requestPictureInPicture();
+        else if (video.webkitSetPresentationMode) {
+          video.webkitSetPresentationMode(video.webkitPresentationMode === 'picture-in-picture' ? 'inline' : 'picture-in-picture');
+        }
+      } catch { showStatus('PiP недоступен для этого потока'); }
+    });
+
+    playlistBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const willOpen = !playlistMenu.classList.contains('open');
+      if (willOpen) {
+        positionPlaylistMenu();
+        playlistMenu.classList.add('open');
+        playlistBtn.setAttribute('aria-expanded', 'true');
+        syncPlaylistMenuUI();
+      } else {
+        closePlaylistMenu();
+      }
+    });
+    playlistMenu.addEventListener('click', (e) => e.stopPropagation());
+    document.addEventListener('click', () => closePlaylistMenu());
+    window.addEventListener('resize', positionPlaylistMenu);
+
+    document.querySelectorAll('.playlist-option[data-preset]').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const preset = btn.dataset.preset;
+        if (!PLAYLIST_PRESETS[preset]) return;
+        await selectSourceAndLoad({ mode: preset, customUrl: '' });
+        customPlaylistInput.value = '';
+        syncPlaylistMenuUI();
+      });
+    });
+    customActionBtn.addEventListener('click', applyCustomPlaylist);
+    customPlaylistInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') applyCustomPlaylist(); });
+    extraToggleBtn.addEventListener('click', () => {
+      const willOpen = !extraPlaylists.classList.contains('open');
+      extraPlaylists.classList.toggle('open', willOpen);
+      extraPlaylists.setAttribute('aria-hidden', willOpen ? 'false' : 'true');
+      extraToggleBtn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+      extraToggleBtn.textContent = willOpen ? '▴' : '▾';
+    });
+
+    searchInput.addEventListener('input', renderChannels);
+    groupFilter.addEventListener('change', () => { renderChannels(); });
+
+    // ---------- Catchup-кнопки ----------
+    catchupLiveBtn.addEventListener('click', () => seekCatchupOffset(0));
+    catchupBar.querySelectorAll('[data-catchup-step]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const stepSec = Math.abs(Number(btn.dataset.catchupStep) || 0);
+        seekCatchupOffset(stepSec, stepSec);
+      });
+    });
+    catchupSlider.addEventListener('change', () => {
+      seekCatchupOffset(Number(catchupSlider.value) || 0);
+    });
+
+    // ---------- Автообновление плейлиста ----------
+    let autoUpdateTimer = null;
+    function scheduleAutoUpdate() {
+      if (autoUpdateTimer) { clearInterval(autoUpdateTimer); autoUpdateTimer = null; }
+      if (!settings.autoUpdatePlaylist) return;
+      const hours = Number(settings.autoUpdateIntervalHours) || 24;
+      if (hours <= 0) return;
+      autoUpdateTimer = setInterval(() => loadPlaylist(true), hours * 3600 * 1000);
+    }
+
+    // ---------- Горячие клавиши ----------
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (aboutModal.classList.contains('open')) { closeModal(aboutModal); return; }
+        if (legalModal.classList.contains('open')) { closeModal(legalModal); return; }
+        if (settingsModal.classList.contains('open')) { closeModal(settingsModal); return; }
+        if (playlistMenu.classList.contains('open')) { closePlaylistMenu(); return; }
+      }
+      const tag = document.activeElement && document.activeElement.tagName;
+      const isTyping = tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA';
+
+      if (!isTyping && e.key === '/') { e.preventDefault(); searchInput.focus(); return; }
+      if (isTyping) return;
+
+      if (e.key === 'ArrowDown') { e.preventDefault(); stepChannel(1); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); stepChannel(-1); }
+      else if (e.key.toLowerCase() === 'f') {
+        e.preventDefault();
+        if (!document.fullscreenElement) playerArea.requestFullscreen?.().catch(() => {});
+        else document.exitFullscreen?.().catch(() => {});
+      } else if (e.key.toLowerCase() === 'm') {
+        e.preventDefault();
+        video.muted = !video.muted;
+        writeJson(MUTE_STATE_KEY, video.muted);
+      }
+    });
+
+    document.addEventListener('pointerdown', () => {
+      if (pendingUnmuteOnGesture && isAutoMuteFallback && video.muted) {
+        video.muted = false;
+        pendingUnmuteOnGesture = false;
+        writeJson(MUTE_STATE_KEY, false);
+        showStatus('Звук включён');
+      }
+    }, { passive: true });
+
+    // ---------- Старт ----------
+    applySettings();
+    syncPlaylistMenuUI();
+    scheduleAutoUpdate();
+    loadPlaylist(false);
+  </script>
 </body>
 </html>
