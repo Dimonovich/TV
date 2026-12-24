@@ -690,6 +690,52 @@ https://river-4-453.rtbcdn.ru/hls-vod/LNSSJDCqWnZI_Eba5iEt4A/1798659152/2656/0x5
 
 
 
+#EXTINF:-1 group-title="Кавкасус Онлайн",ТНТ
+http://85.117.61.84/tnt/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",ТНТ4
+http://85.117.61.84/tnt4/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",Планета
+http://85.117.61.84/planeta/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",Amedia 1
+http://85.117.61.84/amedia1/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",Amedia 2
+http://85.117.61.84/amedia2/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",Arirang
+http://85.117.61.84/arirang/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",.black
+http://85.117.61.84/black/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",Cinema
+http://85.117.61.84/cinema/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",Мир
+http://85.117.61.84/mir/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",Мир сериала
+http://85.117.61.84/mirseriala/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",Мосфильм.Золотая коллекция
+http://85.117.61.84/mosfilm/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",СТС
+http://85.117.61.84/sts/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",Пятница 
+http://85.117.61.84/piatnica/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",TV XII
+http://85.117.61.84/tv21/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",TV 25
+http://85.117.61.84/tv25/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",Зоо ТВ
+http://85.117.61.84/zoo/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",Русский роман
+http://85.117.61.84/rusroman/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",RU.TV
+http://85.117.61.84/rutv/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",Шансон ТВ
+http://85.117.61.84/shanson/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",Tiji
+http://85.117.61.84/tiji/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",Мульт
+http://85.117.61.84/mult/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",KHL
+http://85.117.61.84/khl/index.m3u8
+#EXTINF:-1 group-title="Кавкасус Онлайн",Setanta Sports 2
+http://85.117.61.84/setanta2/index.m3u8
 
 
 
@@ -710,9 +756,6 @@ https://str5.tvcom.uz/121/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 https://str2.tvcom.uz/151/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="TVPLUS LLC",365 Дней
 https://str2.tvcom.uz/48/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-
-#EXTINF:-1 group-title="TVPLUS LLC",Бобёр
-https://str5.tvcom.uz/128/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="TVPLUS LLC",Загородный
 https://str2.tvcom.uz/97/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="TVPLUS LLC",Наша сибирь
@@ -871,6 +914,8 @@ https://str2.tvcom.uz/122/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 https://str2.tvcom.uz/98/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="TVPLUS LLC",СТС kids
 https://str2.tvcom.uz/135/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Бобёр
+https://str5.tvcom.uz/128/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="TVPLUS LLC",Da Vinci
 https://str5.tvcom.uz/109/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="TVPLUS LLC",TiJi
