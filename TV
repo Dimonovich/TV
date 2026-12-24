@@ -34,14 +34,6 @@ https://183.giatvcdn.com/giatv/giatv-tvzov%20RED/tvzov%20RED/playlist.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/cybertv/playlist.m3u8
 #EXTINF:-1 group-title="TEST ⓵" tvg-logo="https://i.postimg.cc/rmwZVDMW/1.png", VB Российские сериалы
 https://183.giatvcdn.com/ssh101/ssh101/russerials/playlist.m3u8
-#EXTINF:-1 group-title="TEST ⓵",Феникс+Кино
-http://88.218.242.237:8001/feniks_plus_kino_HD
-#EXTINF:-1 group-title="TEST ⓵",Vesna
-http://88.218.242.237:8001/Romance_HD
-#EXTINF:-1 group-title="TEST ⓵",Scream HD
-http://88.218.242.237:8001/Scream_HD
-#EXTINF:-1 group-title="TEST ⓵",Detective Jam HD
-http://88.218.242.237:8001/DetectiveJam_HD
 #EXTINF:-1 group-title="TEST ⓵",Дорама
 https://fs.uplink.kz/dorama/tracks-v1a1/mono.ts.m3u8?token=onlinetv
 #EXTINF:-1 group-title="TEST ⓵",Матч ТВ
@@ -168,6 +160,26 @@ https://fs.uplink.kz/qazaqstan/mono.m3u8?token=onlinetv
 https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="TEST (VPN)",Киносерия
 https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="TEST (VPN)",Феникс+Кино
+http://88.218.242.237:8001/feniks_plus_kino_HD
+#EXTINF:-1 group-title="TEST (VPN)",Vesna
+http://88.218.242.237:8001/Romance_HD
+#EXTINF:-1 group-title="TEST (VPN)",Scream HD
+http://88.218.242.237:8001/Scream_HD
+#EXTINF:-1 group-title="TEST (VPN)",Detective Jam HD
+http://88.218.242.237:8001/DetectiveJam_HD
+#EXTINF:-1 group-title="TEST (VPN)",Киноман
+http://88.218.242.237:8001/kinoman
+#EXTINF:-1 group-title="TEST (VPN)",Магнат
+http://88.218.242.237:8001/Magnat_HD
+#EXTINF:-1 group-title="TEST (VPN)",Пёс и Ко
+http://88.218.242.237:8001/pes-i-ko
+#EXTINF:-1 group-title="TEST (VPN)",The Explorers
+http://88.218.242.237:8001/The_Explorers_HD
+#EXTINF:-1 group-title="TEST (VPN)",Еда
+http://88.218.242.237:8001/eda
+#EXTINF:-1 group-title="TEST (VPN)",Старт Триумф
+http://88.218.242.237:8001/Start_Triumf_HD
 #EXTINF:-1 group-title="TEST (VPN)",Супергерои
 http://109.94.1.3:8080/132/index.m3u8
 #EXTINF:-1 group-title="TEST (VPN)" tvg-logo="https://light.tvp.pp.ru/picons/4fab7cdee25052675035e1f7d6c265260536bfa18b2d3ee055508e88783602fc.png", IPTVPLAY ВЕДЬМАК
