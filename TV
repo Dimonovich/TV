@@ -722,11 +722,13 @@ http://91.205.196.18:8000/play/a02e
 http://91.205.196.18:8000/play/a02f
 #EXTINF:-1 group-title="SMAYL",НТВ СЕРИАЛ 
 http://91.205.196.18:8000/play/a02g
+#EXTINF:-1 group-title="SMAYL",НТВ-Мир
+http://91.205.196.18:8000/play/a03b
 #EXTINF:-1 group-title="SMAYL",РЕН ТВ 
 http://91.205.196.18:8000/play/a016
 #EXTINF:-1 group-title="SMAYL",ТНТ HD 
 http://91.205.196.18:8000/play/a017
-#EXTINF:-1 group-title="SMAYL",THT4 
+#EXTINF:-1 group-title="SMAYL",ТНТ4
 http://91.205.196.18:8000/play/a018
 #EXTINF:-1 group-title="SMAYL",РТР ПЛАНЕТА 
 http://91.205.196.18:8000/play/a00c
@@ -734,7 +736,7 @@ http://91.205.196.18:8000/play/a00c
 http://91.205.196.18:8000/play/a013
 #EXTINF:-1 group-title="SMAYL",РОССИЯ К 
 http://91.205.196.18:8000/play/a01j
-#EXTINF:-1 group-title="SMAYL",DISCOVERY CHANEL HD 
+#EXTINF:-1 group-title="SMAYL", Discovery Channel
 http://91.205.196.18:8000/play/a023
 #EXTINF:-1 group-title="SMAYL",NATIONAL GEOGRAPHIC 
 http://91.205.196.18:8000/play/a024
@@ -776,8 +778,6 @@ http://91.205.196.18:8000/play/a01g
 http://91.205.196.18:8000/play/a039
 #EXTINF:-1 group-title="SMAYL",Домашний international
 http://91.205.196.18:8000/play/a037
-#EXTINF:-1 group-title="SMAYL",НТВ-Мир
-http://91.205.196.18:8000/play/a03b
 #EXTINF:-1 group-title="SMAYL",Рен ТВ International
 http://91.205.196.18:8000/play/a038
 #EXTINF:-1 group-title="SMAYL",СТС International
